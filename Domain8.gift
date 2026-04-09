@@ -1,0 +1,801 @@
+// Soal 1
+::D8Q1:: Apa tujuan utama dari "Security by Design"? {
+    ~Menambahkan firewall setelah aplikasi selesai dibuat.
+    =Mengintegrasikan prinsip dan kontrol keamanan sejak awal tahap perancangan perangkat lunak.
+    ~Memastikan tampilan aplikasi terlihat aman bagi pengguna.
+    ~Menulis kode secepat mungkin agar bisa segera diuji.
+}
+
+// Soal 2
+::D8Q2:: Manakah dari berikut ini yang merupakan fase pertama dalam Software Development Life Cycle (SDLC)? {
+    ~Coding
+    ~Testing
+    =Planning and Requirements Analysis
+    ~Deployment
+}
+
+// Soal 3
+::D8Q3:: "Cross-Site Scripting" (XSS) terjadi ketika aplikasi... {
+    ~Gagal mengenkripsi database.
+    =Menerima data yang tidak tepercaya dan mengirimkannya ke browser web tanpa validasi yang tepat, memungkinkan eksekusi skrip berbahaya.
+    ~Menggunakan password yang terlalu pendek.
+    ~Mengalami crash karena terlalu banyak pengguna.
+}
+
+// Soal 4
+::D8Q4:: Apa cara terbaik untuk mencegah serangan "SQL Injection"? {
+    ~Menghapus database setiap minggu.
+    =Menggunakan Parameterized Queries (Prepared Statements) dan validasi input.
+    ~Menggunakan server yang lebih mahal.
+    ~Menonaktifkan JavaScript di browser.
+}
+
+// Soal 5
+::D8Q5:: Dalam model pengembangan "Waterfall", keamanan biasanya diuji pada... {
+    ~Setiap hari.
+    =Di akhir siklus pengembangan, sebelum rilis.
+    ~Hanya di pikiran pengembang.
+    ~Sebelum fase perencanaan dimulai.
+}
+
+// Soal 6
+::D8Q6:: Apa karakteristik utama dari metodologi pengembangan "Agile"? {
+    ~Dokumentasi yang sangat tebal dan kaku.
+    =Pengembangan iteratif, kolaboratif, dan responsif terhadap perubahan kebutuhan.
+    ~Hanya boleh dikerjakan oleh satu orang.
+    ~Tidak memerlukan pengujian keamanan sama sekali.
+}
+
+// Soal 7
+::D8Q7:: "Buffer Overflow" terjadi ketika... {
+    ~Koneksi internet terlalu lambat.
+    =Program menulis data melampaui batas memori yang dialokasikan, sehingga menimpa data di lokasi memori yang berdekatan.
+    ~Hard drive penuh dengan file gambar.
+    ~Pengguna menekan tombol "Submit" terlalu sering.
+}
+
+// Soal 8
+::D8Q8:: Apa tujuan dari "Input Validation"? {
+    ~Meningkatkan warna tampilan aplikasi.
+    =Memastikan bahwa data yang masuk ke aplikasi sesuai dengan format, tipe, dan panjang yang diharapkan untuk mencegah serangan.
+    ~Menghitung jumlah kata dalam dokumen.
+    ~Mempercepat proses pengiriman email.
+}
+
+// Soal 9
+::D8Q9:: "DevSecOps" adalah praktik yang bertujuan untuk... {
+    ~Memisahkan tim keamanan dari tim pengembang.
+    =Mengintegrasikan keamanan secara otomatis ke dalam seluruh alur kerja DevOps (CI/CD).
+    ~Mengurangi jumlah pengembang di perusahaan.
+    ~Menghapus kebutuhan akan dokumentasi kode.
+}
+
+// Soal 10
+::D8Q10:: Apa yang dimaksud dengan "Time of Check to Time of Use" (TOCTOU)? {
+    ~Waktu yang dibutuhkan untuk login.
+    =Jenis kondisi balapan (race condition) di mana keadaan sistem berubah antara waktu pengecekan keamanan dan waktu data tersebut digunakan.
+    ~Waktu istirahat pengembang.
+    ~Waktu yang dibutuhkan untuk mengunduh aplikasi.
+}
+
+// Soal 11
+::D8Q11:: Manakah dari berikut ini yang merupakan bahasa pemrograman "Managed" yang memiliki manajemen memori otomatis (Garbage Collection)? {
+    ~C
+    ~C++
+    =Java
+    ~Assembly
+}
+
+// Soal 12
+::D8Q12:: "Object-Oriented Programming" (OOP) menggunakan konsep "Encapsulation" untuk... {
+    ~Membuat kode berjalan lebih lambat.
+    =Menyembunyikan detail internal objek dan membatasi akses langsung ke data.
+    ~Menampilkan semua data ke publik.
+    ~Menghapus virus di dalam kelas.
+}
+
+// Soal 13
+::D8Q13:: Apa itu "API Security"? {
+    ~Keamanan fisik gedung kantor.
+    =Perlindungan terhadap antarmuka pemrograman aplikasi agar tidak disalahgunakan atau dieksploitasi.
+    ~Cara membuat password yang mudah diingat.
+    ~Sistem pendingin untuk server API.
+}
+
+// Soal 14
+::D8Q14:: Serangan "Insecure Direct Object Reference" (IDOR) memungkinkan penyerang untuk... {
+    ~Mengubah tampilan CSS website.
+    =Mengakses sumber daya (seperti akun user lain) hanya dengan mengganti nilai ID di URL atau parameter.
+    ~Mematikan server database secara permanen.
+    ~Meningkatkan kecepatan download file.
+}
+
+// Soal 15
+::D8Q15:: "Static Analysis" dalam pengujian keamanan perangkat lunak dilakukan dengan cara... {
+    ~Menjalankan aplikasi di komputer lokal.
+    =Memeriksa kode sumber tanpa mengeksekusi program tersebut.
+    ~Mewawancarai pengguna aplikasi.
+    ~Melakukan serangan DDoS ke server.
+}
+
+// Soal 16
+::D8Q16:: Apa fokus utama dari "Dynamic Analysis"? {
+    ~Membaca dokumentasi teknis.
+    =Mengamati perilaku aplikasi saat sedang berjalan (runtime) untuk menemukan kerentanan.
+    ~Melihat desain logo aplikasi.
+    ~Menghitung jumlah baris kode.
+}
+
+// Soal 17
+::D8Q17:: "Fuzzing" adalah teknik pengujian yang mengirimkan... {
+    ~Pesan motivasi ke pengembang.
+    =Input acak, malformed, atau tidak valid ke aplikasi untuk mencari crash atau kebocoran memori.
+    ~Email promosi ke pelanggan.
+    ~Instruksi manual ke admin.
+}
+
+// Soal 18
+::D8Q18:: Apa itu "Regression Testing" dalam konteks keamanan? {
+    ~Menguji aplikasi di komputer tua.
+    =Memastikan bahwa perbaikan bug atau fitur baru tidak memunculkan kembali kerentanan lama.
+    ~Menghapus semua fitur yang tidak berguna.
+    ~Membeli lisensi perangkat lunak baru.
+}
+
+// Soal 19
+::D8Q19:: Manakah dari berikut ini yang merupakan contoh "Logic Bomb"? {
+    ~Virus yang menyebar lewat email.
+    =Kode berbahaya yang tetap tidak aktif sampai kondisi tertentu terpenuhi (misal: tanggal tertentu atau user tertentu dihapus).
+    ~Iklan pop-up yang mengganggu.
+    ~Email phishing yang meminta password.
+}
+
+// Soal 20
+::D8Q20:: Apa tujuan dari "Software Configuration Management" (SCM)? {
+    ~Membeli komputer dengan spesifikasi tertinggi.
+    =Mengelola perubahan pada kode sumber, dokumentasi, dan aset lainnya secara terorganisir (version control).
+    ~Menghapus semua file yang tidak penting di server.
+    ~Mengganti wallpaper desktop secara otomatis.
+}
+
+// Soal 21
+::D8Q21:: "Threat Modeling" sebaiknya dilakukan pada tahap... {
+    ~Setelah aplikasi rilis ke publik.
+    =Fase desain sistem untuk mengidentifikasi potensi ancaman sejak awal.
+    ~Hanya saat terjadi peretasan.
+    ~Saat menghapus kode yang sudah lama.
+}
+
+// Soal 22
+::D8Q22:: Apa itu "Least Privilege" dalam pengembangan aplikasi? {
+    ~Memberikan akses admin ke semua developer.
+    =Aplikasi harus berjalan dengan hak akses paling rendah yang diperlukan untuk menjalankan fungsinya.
+    ~Membatasi jumlah baris kode yang boleh ditulis.
+    ~Menghapus semua akses internet dari aplikasi.
+}
+
+// Soal 23
+::D8Q23:: Serangan "Race Condition" terjadi ketika... {
+    ~Dua pengembang berlomba menulis kode.
+    =Dua atau lebih proses mengakses sumber daya yang sama secara bersamaan dan hasil akhirnya tergantung pada urutan eksekusi.
+    ~Sistem operasi berjalan terlalu cepat.
+    ~Pengguna menekan tombol "Enter" berkali-kali.
+}
+
+// Soal 24
+::D8Q24:: Apa fungsi dari "Digital Signature" pada kode perangkat lunak? {
+    ~Mempercantik tampilan installer.
+    =Menjamin integritas kode dan memverifikasi identitas pengembang (bahwa kode belum dimodifikasi).
+    ~Mengompres ukuran file aplikasi.
+    ~Menghapus virus saat instalasi.
+}
+
+// Soal 25
+::D8Q25:: "Software Escrow" digunakan untuk melindungi pembeli perangkat lunak jika... {
+    ~Aplikasi terkena virus.
+    =Vendor perangkat lunak bangkrut atau gagal memberikan dukungan, sehingga kode sumber dapat diakses oleh pembeli.
+    ~Harga perangkat lunak turun drastis.
+    ~Pengguna lupa password aplikasi.
+}
+
+// Soal 26
+::D8Q26:: Manakah yang merupakan risiko dari penggunaan "Third-party Libraries" atau Open Source? {
+    ~Harganya terlalu mahal.
+    =Mungkin mengandung kerentanan keamanan yang tidak diketahui atau "supply chain attack".
+    ~Tidak bisa dijalankan di Linux.
+    ~Membutuhkan banyak ruang penyimpanan.
+}
+
+// Soal 27
+::D8Q27:: Apa itu "COTS" (Commercial Off-The-Shelf) software? {
+    ~Perangkat lunak yang dibuat khusus untuk satu perusahaan.
+    =Perangkat lunak standar yang siap pakai dan dibeli dari vendor publik.
+    ~Sistem operasi buatan sendiri.
+    ~Perangkat lunak yang hanya bisa digunakan di rak toko.
+}
+
+// Soal 28
+::D8Q28:: "Cross-Site Request Forgery" (CSRF) memaksa pengguna untuk... {
+    ~Mengunduh virus secara tidak sengaja.
+    =Melakukan tindakan yang tidak diinginkan pada aplikasi web di mana mereka sedang terautentikasi.
+    ~Menghapus database mereka sendiri.
+    ~Membagikan password mereka di media sosial.
+}
+
+// Soal 29
+::D8Q29:: Apa tujuan dari "Code Obfuscation"? {
+    ~Menghapus bug secara otomatis.
+    =Membuat kode sumber sulit dibaca oleh manusia untuk mempersulit reverse engineering tanpa mengubah fungsinya.
+    ~Mempercepat eksekusi program.
+    ~Memperkecil ukuran file executable.
+}
+
+// Soal 30
+::D8Q30:: Dalam database, "Polyinstantiation" digunakan untuk mencegah... {
+    ~Database penuh.
+    =Inference attacks (serangan inferensi) dengan mengizinkan adanya beberapa versi data yang sama untuk tingkat klasifikasi yang berbeda.
+    ~Duplikasi data yang tidak sengaja.
+    ~Kecepatan query yang lambat.
+}
+
+// Soal 31
+::D8Q31:: Apa itu "NoSQL" database? {
+    ~Database yang tidak memerlukan password.
+    =Database non-relasional yang dirancang untuk skalabilitas dan model data yang fleksibel (seperti dokumen atau grafik).
+    ~Database yang hanya bisa diakses lewat perintah SQL.
+    ~Sistem penyimpanan file teks biasa.
+}
+
+// Soal 32
+::D8Q32:: "Capability Maturity Model Integration" (CMMI) digunakan untuk... {
+    ~Mengukur kecepatan internet di kantor.
+    =Menilai dan meningkatkan kematangan proses pengembangan perangkat lunak dalam suatu organisasi.
+    ~Menentukan gaji pengembang.
+    ~Menghitung jumlah bug per bulan.
+}
+
+// Soal 33
+::D8Q33:: Apa yang dimaksud dengan "Software Diversity"? {
+    ~Menggunakan berbagai jenis font di aplikasi.
+    =Menggunakan berbagai jenis sistem operasi, bahasa pemrograman, atau compiler untuk mengurangi dampak kerentanan tunggal.
+    ~Mempekerjakan pengembang dari berbagai negara.
+    ~Menyediakan aplikasi dalam banyak bahasa.
+}
+
+// Soal 34
+::D8Q34:: Manakah dari berikut ini yang merupakan contoh "Database Inference"? {
+    ~Hacker mencuri kunci enkripsi.
+    =Kemampuan untuk menyimpulkan informasi rahasia dari sekumpulan data non-rahasia.
+    ~Menghapus tabel database secara tidak sengaja.
+    ~Meningkatkan ukuran kolom database.
+}
+
+// Soal 35
+::D8Q35:: "Patch Management" untuk aplikasi bertujuan untuk... {
+    ~Menambah gambar latar belakang baru.
+    =Memperbaiki kerentanan keamanan yang ditemukan setelah aplikasi dirilis.
+    ~Menjual versi terbaru aplikasi kepada user.
+    ~Menghapus riwayat pencarian pengguna.
+}
+
+// Soal 36
+::D8Q36:: Apa itu "Unit Testing"? {
+    ~Menguji seluruh sistem secara bersamaan.
+    =Menguji komponen atau fungsi terkecil dari perangkat lunak secara terisolasi.
+    ~Menguji aplikasi di satu unit komputer saja.
+    ~Menguji kemampuan mengetik pengembang.
+}
+
+// Soal 37
+::D8Q37:: "Integration Testing" dilakukan untuk memastikan... {
+    ~Warna antar menu sudah serasi.
+    =Berbagai modul perangkat lunak dapat bekerja sama dengan benar saat digabungkan.
+    ~Aplikasi bisa terhubung ke internet.
+    ~Printer bisa mencetak laporan dari aplikasi.
+}
+
+// Soal 38
+::D8Q38:: Apa risiko dari "Hardcoded Credentials"? {
+    ~Kredensial tersebut mudah diubah oleh user.
+    =Sangat mudah ditemukan oleh penyerang melalui reverse engineering karena tertanam di dalam kode.
+    ~Membuat aplikasi berjalan lebih lambat.
+    ~Aplikasi tidak bisa diinstal di ponsel.
+}
+
+// Soal 39
+::D8Q39:: "Service-Oriented Architecture" (SOA) menggunakan... {
+    ~Satu program besar yang tidak bisa dipisahkan.
+    =Layanan-layanan kecil yang independen yang berkomunikasi melalui jaringan (seringkali via web services).
+    ~Layanan pengantaran makanan untuk pengembang.
+    ~Hanya satu server untuk seluruh dunia.
+}
+
+// Soal 40
+::D8Q40:: Apa tujuan dari "Data Sanitization" pada aplikasi web? {
+    ~Membersihkan monitor dari kuman.
+    =Membersihkan atau menetralkan input pengguna (seperti karakter khusus) untuk mencegah XSS atau SQL Injection.
+    ~Menghapus data pengguna yang sudah lama.
+    ~Mengubah data menjadi format gambar.
+}
+
+// Soal 41
+::D8Q41:: "Mobile Code" (seperti JavaScript atau ActiveX) memiliki risiko karena... {
+    ~Dijalankan di server perusahaan.
+    =Diterima dari server jarak jauh dan dieksekusi di komputer lokal pengguna.
+    ~Hanya bisa berjalan di ponsel mahal.
+    ~Menghabiskan kuota internet dengan sangat cepat.
+}
+
+// Soal 42
+::D8Q42:: Apa itu "Side-channel Attack" pada perangkat lunak? {
+    ~Serangan melalui pesan chat.
+    =Serangan berdasarkan informasi yang diperoleh dari implementasi fisik sistem (misal: waktu eksekusi, penggunaan daya).
+    ~Serangan yang datang dari samping komputer.
+    ~Mengubah frekuensi radio komputer.
+}
+
+// Soal 43
+::D8Q43:: "Software Development Kit" (SDK) adalah... {
+    ~Kotak peralatan fisik untuk memperbaiki laptop.
+    =Kumpulan alat pengembangan, library, dan dokumentasi yang digunakan untuk membuat aplikasi bagi platform tertentu.
+    ~Daftar password untuk pengembang.
+    ~Program untuk menghapus virus di kode.
+}
+
+// Soal 44
+::D8Q44:: Apa fokus utama dari "White Box Testing"? {
+    ~Hanya menguji tampilan luar aplikasi.
+    =Menguji struktur internal, logika, dan alur kerja kode dengan pengetahuan penuh tentang kode tersebut.
+    ~Menguji aplikasi di ruangan berwarna putih.
+    ~Menguji aplikasi tanpa menggunakan komputer.
+}
+
+// Soal 45
+::D8Q45:: "Black Box Testing" menguji aplikasi berdasarkan... {
+    ~Kode sumbernya secara detail.
+    =Spesifikasi dan persyaratan fungsional tanpa mengetahui struktur internal kode.
+    ~Warna casing komputer yang digunakan.
+    ~Jumlah baris perintah di terminal.
+}
+
+// Soal 46
+::D8Q46:: Apa itu "Zero-day Exploit" dalam pengembangan perangkat lunak? {
+    ~Serangan yang terjadi pada hari pertama libur.
+    =Eksploitasi terhadap kerentanan yang belum diketahui oleh vendor atau belum memiliki patch.
+    ~Program yang dibuat dalam waktu 24 jam.
+    ~Penghapusan data yang dilakukan di hari Minggu.
+}
+
+// Soal 47
+::D8Q47:: "Refactoring" kode bertujuan untuk... {
+    ~Menambah fitur baru secara massal.
+    =Meningkatkan struktur dan efisiensi kode internal tanpa mengubah perilaku eksternalnya.
+    ~Mengubah nama aplikasi agar lebih keren.
+    ~Menghapus seluruh database dan memulai dari awal.
+}
+
+// Soal 48
+::D8Q48:: Apa fungsi dari "Middleware"? {
+    ~Perangkat keras yang diletakkan di tengah ruangan.
+    =Perangkat lunak yang bertindak sebagai jembatan atau perantara antar aplikasi atau database yang berbeda.
+    ~Pakaian pelindung bagi pengembang server.
+    ~Antivirus yang bekerja di lapisan tengah OSI.
+}
+
+// Soal 49
+::D8Q49:: "Application Security Groups" (ASG) biasanya digunakan di lingkungan cloud untuk... {
+    ~Mengatur jadwal rapat pengembang.
+    =Mengontrol lalu lintas jaringan masuk dan keluar ke instance aplikasi berdasarkan kebijakan keamanan.
+    ~Membagi pengembang menjadi beberapa tim kecil.
+    ~Menyimpan foto-foto kegiatan kantor.
+}
+
+// Soal 50
+::D8Q50:: Langkah terakhir sebelum merilis perangkat lunak adalah... {
+    ~Menghapus semua komentar di kode.
+    =Final Security Review dan mendapatkan persetujuan operasional (Acceptance).
+    ~Mematikan semua server pengujian.
+    ~Membeli kado untuk tim pengembang.
+}
+
+// Soal 51
+::D8Q51:: Apa yang dimaksud dengan "Software Component Inventory" (SBOM)? {
+    ~Daftar nama programmer yang mengerjakan proyek.
+    =Daftar formal dari semua komponen, library, dan modul pihak ketiga yang digunakan dalam perangkat lunak.
+    ~Daftar harga perangkat keras server.
+    ~Jumlah baris kode dalam aplikasi.
+}
+
+// Soal 52
+::D8Q52:: Serangan "Clickjacking" menipu pengguna untuk... {
+    ~Mengklik iklan yang tidak sengaja muncul.
+    =Mengklik sesuatu yang berbeda dari apa yang terlihat di layar melalui penggunaan lapisan transparan (iframes).
+    ~Menekan tombol keyboard secara acak.
+    ~Mematikan komputer secara tiba-tiba.
+}
+
+// Soal 53
+::D8Q53:: Apa fungsi utama dari "Web Application Firewall" (WAF)? {
+    ~Mempercepat koneksi internet pengguna.
+    =Memantau dan menyaring lalu lintas HTTP/HTTPS untuk melindungi aplikasi web dari serangan seperti SQLi dan XSS.
+    ~Menyimpan cadangan database secara otomatis.
+    ~Mengganti kata sandi admin secara berkala.
+}
+
+// Soal 54
+::D8Q54:: "Heap Spraying" adalah teknik yang digunakan untuk mempermudah eksploitasi... {
+    ~Kelemahan pada kabel jaringan.
+    =Buffer Overflow dengan mengisi memori (heap) dengan kode berbahaya agar eksekusi lebih mudah diarahkan.
+    ~Password yang sangat panjang.
+    ~Sistem pendingin server yang buruk.
+}
+
+// Soal 55
+::D8Q55:: Dalam keamanan database, "Data Aggregation" menjadi masalah keamanan jika... {
+    ~Data tersebut terlalu besar untuk disimpan.
+    =Penggabungan beberapa data non-sensitif dapat mengungkapkan informasi sensitif yang seharusnya tersembunyi.
+    ~Database tidak memiliki indeks yang tepat.
+    ~Data tersebut dienkripsi dengan algoritma lama.
+}
+
+// Soal 56
+::D8Q56:: Apa itu "Shadow Code"? {
+    ~Kode yang ditulis di malam hari.
+    =Kode atau skrip (seringkali pihak ketiga) yang berjalan di aplikasi tanpa persetujuan atau pengawasan tim keamanan.
+    ~Kode yang sudah dihapus tetapi masih ada di backup.
+    ~Komentar di dalam kode sumber.
+}
+
+// Soal 57
+::D8Q57:: Manakah dari berikut ini yang merupakan contoh "Client-side Validation"? {
+    ~Pengecekan format email di server pusat.
+    =Pengecekan input formulir menggunakan JavaScript langsung di browser pengguna sebelum dikirim.
+    ~Audit log akses database.
+    ~Enkripsi data di hard drive server.
+}
+
+// Soal 58
+::D8Q58:: "Broken Authentication" dalam aplikasi web sering kali disebabkan oleh... {
+    ~Penggunaan firewall yang terlalu ketat.
+    =Manajemen sesi yang lemah, seperti Session ID yang tidak berubah setelah login.
+    ~Terlalu banyak pengguna yang login bersamaan.
+    ~Warna tombol login yang salah.
+}
+
+// Soal 59
+::D8Q59:: Apa tujuan dari "Secure Coding Standards" (seperti OWASP)? {
+    ~Menentukan gaji pengembang berdasarkan kualitas kode.
+    =Menyediakan panduan bagi pengembang untuk menulis kode yang tahan terhadap serangan umum.
+    ~Membuat aplikasi berjalan di semua jenis komputer.
+    ~Menghapus kebutuhan akan pengujian manual.
+}
+
+// Soal 60
+::D8Q60:: "Insecure Deserialization" dapat menyebabkan... {
+    ~Hard drive penuh secara tiba-tiba.
+    =Eksekusi kode jarak jauh (Remote Code Execution) atau serangan replay dengan memanipulasi objek yang diserialkan.
+    ~Layar monitor berkedip.
+    ~Kecepatan mengetik pengguna menurun.
+}
+
+// Soal 61
+::D8Q61:: Apa itu "Integrated Development Environment" (IDE) Security? {
+    ~Keamanan fisik ruang kerja programmer.
+    =Penggunaan plugin atau alat di dalam editor kode untuk mendeteksi kerentanan saat kode sedang ditulis.
+    ~Cara mengunci laptop saat ditinggalkan.
+    ~Penggunaan monitor ganda untuk coding.
+}
+
+// Soal 62
+::D8Q62:: "Race Condition" paling baik dicegah dengan menggunakan... {
+    ~Prosesor yang lebih lambat.
+    =Mekanisme penguncian (locking) atau semaphores untuk mengelola akses ke sumber daya bersama.
+    ~Menambah jumlah memori RAM.
+    ~Menonaktifkan fitur multitasking.
+}
+
+// Soal 63
+::D8Q63:: Apa risiko utama dari "Hardcoded API Keys"? {
+    ~Membuat aplikasi sulit dijalankan.
+    =Kunci tersebut dapat ditemukan oleh siapa saja yang memiliki akses ke kode sumber atau installer.
+    ~Meningkatkan biaya penggunaan API.
+    ~Menghapus data di sisi server secara otomatis.
+}
+
+// Soal 64
+::D8Q64:: "Object Request Broker" (ORB) dalam arsitektur terdistribusi berfungsi untuk... {
+    ~Menghapus objek yang tidak terpakai.
+    =Memungkinkan objek perangkat lunak untuk berkomunikasi dan bertukar data melintasi jaringan.
+    ~Mengenkripsi seluruh hard drive.
+    ~Mempercepat proses kompilasi kode.
+}
+
+// Soal 65
+::D8Q65:: Apa yang dimaksud dengan "Information Leakage" dalam pesan error aplikasi? {
+    ~Pesan error yang terlalu singkat.
+    =Pesan error yang menampilkan detail teknis (seperti versi database atau path file) yang bisa membantu penyerang.
+    ~Pesan error yang muncul dengan suara keras.
+    ~Pesan error yang berwarna merah.
+}
+
+// Soal 66
+::D8Q66:: "Container Security" berfokus pada perlindungan... {
+    ~Kotak pengiriman fisik server.
+    =Teknologi virtualisasi tingkat sistem operasi seperti Docker dan Kubernetes.
+    ~Ruang penyimpanan arsip kertas.
+    ~Keamanan email perusahaan.
+}
+
+// Soal 67
+::D8Q67:: Apa itu "Server-Side Request Forgery" (SSRF)? {
+    ~Pengguna memalsukan identitas mereka.
+    =Penyerang memaksa server aplikasi untuk membuat permintaan ke sumber daya internal atau eksternal yang tidak sah.
+    ~Server berhenti merespon permintaan pengguna.
+    ~Database mengirimkan data ke orang yang salah.
+}
+
+// Soal 68
+::D8Q68:: "Static Application Security Testing" (SAST) sering disebut sebagai pengujian... {
+    ~Inside-out (Melihat ke dalam dari dalam).
+    =White-box testing (karena memiliki akses ke kode sumber).
+    ~Outside-in (Melihat dari perspektif penyerang luar).
+    ~Gray-box testing.
+}
+
+// Soal 69
+::D8Q69:: Manakah dari berikut ini yang merupakan contoh "Behavioral Monitoring" pada aplikasi? {
+    ~Membaca kode sumber secara manual.
+    =Mendeteksi ketika aplikasi tiba-tiba mencoba mengakses file sistem yang tidak relevan dengan fungsinya.
+    ~Menghitung jumlah klik pada menu utama.
+    ~Mengganti ikon aplikasi setiap minggu.
+}
+
+// Soal 70
+::D8Q70:: Apa tujuan dari "Code Signing"? {
+    ~Mengetahui berapa banyak pengembang yang bekerja.
+    =Memberikan jaminan kepada pengguna bahwa perangkat lunak berasal dari sumber tepercaya dan belum diubah.
+    ~Menghapus bug secara otomatis setelah rilis.
+    ~Mempercepat proses download aplikasi.
+}
+
+// Soal 71
+::D8Q71:: "Microservices Security" menuntut keamanan yang kuat pada lapisan... {
+    ~Hanya di firewall utama perusahaan.
+    =Komunikasi antar layanan (API) dan otentikasi antar modul.
+    ~Hanya pada komputer masing-masing pengembang.
+    ~Pada kabel fisik di bawah laut.
+}
+
+// Soal 72
+::D8Q72:: Apa itu "Binary Analysis"? {
+    ~Menganalisis angka 0 dan 1 secara manual.
+    =Memeriksa file executable atau compiled code untuk mencari kerentanan tanpa akses ke kode sumber asli.
+    ~Mengubah teks menjadi file zip.
+    ~Menghapus program yang tidak terpakai.
+}
+
+// Soal 73
+::D8Q73:: "Session Hijacking" dapat dicegah dengan... {
+    ~Menggunakan password yang lebih panjang.
+    =Menggunakan enkripsi SSL/TLS (HTTPS) dan memastikan Session ID bersifat acak serta aman.
+    ~Mematikan fitur cookies di browser.
+    ~Menggunakan monitor dengan filter privasi.
+}
+
+// Soal 74
+::D8Q74:: Apa yang dimaksud dengan "Technical Debt" dalam pengembangan perangkat lunak? {
+    ~Hutang uang kepada vendor hardware.
+    =Konsekuensi dari memilih solusi yang cepat dan kotor sekarang, yang akan memperumit perbaikan atau keamanan di masa depan.
+    ~Jumlah pajak yang harus dibayar perusahaan IT.
+    ~Biaya lisensi yang belum dibayar.
+}
+
+// Soal 75
+::D8Q75:: "Input Sanitization" berbeda dengan "Input Validation" karena... {
+    ~Validation lebih cepat dari Sanitization.
+    =Validation mengecek apakah data benar, Sanitization membersihkan atau mengubah data berbahaya menjadi aman.
+    ~Sanitization hanya dilakukan di database.
+    ~Validation hanya dilakukan untuk angka.
+}
+
+// Soal 76
+::D8Q76:: Apa itu "Man-in-the-Browser" (MitB) attack? {
+    ~Seseorang melihat layar monitor dari belakang.
+    =Malware yang menginfeksi browser untuk memodifikasi transaksi atau mencuri data secara real-time saat pengguna browsing.
+    ~Hacker yang masuk ke ruang server secara fisik.
+    ~Iklan yang muncul secara terus-menerus di browser.
+}
+
+// Soal 77
+::D8Q77:: "Least Privilege" pada database berarti memberikan izin... {
+    ~Hanya 'SELECT' jika pengguna hanya perlu membaca data.
+    =Izin minimum yang diperlukan untuk tugas spesifik, menghindari pemberian peran 'db_owner' jika tidak perlu.
+    ~Akses penuh selama jam kerja saja.
+    ~Hanya kepada admin utama perusahaan.
+}
+
+// Soal 78
+::D8Q78:: Apa tujuan dari "User Acceptance Testing" (UAT) dari perspektif keamanan? {
+    ~Menemukan bug teknis di dalam kode.
+    =Memastikan bahwa kontrol keamanan tidak menghalangi alur kerja bisnis yang diperlukan.
+    ~Menguji kekuatan server terhadap serangan DDoS.
+    ~Menghitung jumlah kesalahan pengetikan pengguna.
+}
+
+// Soal 79
+::D8Q79:: "Dynamic Link Library" (DLL) Hijacking terjadi ketika... {
+    ~Seseorang mencuri file DLL dari folder sistem.
+    =Aplikasi memuat file DLL berbahaya dari path yang tidak seharusnya karena pencarian path yang tidak aman.
+    ~Windows menghapus file DLL secara otomatis.
+    ~Ukuran file DLL menjadi terlalu besar.
+}
+
+// Soal 80
+::D8Q80:: Apa itu "Software-defined Security"? {
+    ~Keamanan yang hanya ditulis di atas kertas.
+    =Model keamanan di mana kontrol keamanan dikelola secara otomatis melalui perangkat lunak (sering kali di cloud).
+    ~Antivirus yang dibuat oleh AI.
+    ~Kebijakan keamanan yang tidak pernah berubah.
+}
+
+// Soal 81
+::D8Q81:: "Directory Traversal" memungkinkan penyerang untuk... {
+    ~Melihat daftar direktori di komputer mereka sendiri.
+    =Mengakses file atau folder di server yang seharusnya tidak dapat diakses melalui manipulasi path URL.
+    ~Mempercepat pencarian file di Windows.
+    ~Membuat folder baru di cloud.
+}
+
+// Soal 82
+::D8Q82:: Apa peran "Compiler" dalam keamanan? {
+    ~Mendeteksi virus di komputer pengguna.
+    =Dapat dikonfigurasi untuk menyertakan fitur keamanan seperti 'Stack Canaries' atau 'ASLR' pada file executable.
+    ~Mengubah kode menjadi bahasa manusia.
+    ~Menyimpan kode sumber di server pusat.
+}
+
+// Soal 83
+::D8Q83:: "Zero Trust Architecture" (ZTA) dalam SDLC berarti... {
+    ~Tidak percaya pada pengembang baru.
+    =Verifikasi setiap komunikasi antar modul aplikasi, tidak peduli apakah mereka berada di jaringan yang sama.
+    ~Menghapus semua fitur login otomatis.
+    ~Hanya menggunakan software berbayar.
+}
+
+// Soal 84
+::D8Q84:: Manakah yang merupakan kerentanan "Logic Flaw"? {
+    ~Buffer Overflow di memori.
+    =Kesalahan dalam alur bisnis, seperti kemampuan untuk membeli barang dengan harga negatif.
+    ~SQL Injection pada form pencarian.
+    ~Lupa memasang patch keamanan sistem operasi.
+}
+
+// Soal 85
+::D8Q85:: Apa itu "Application Whitelisting"? {
+    ~Daftar aplikasi yang sudah tidak digunakan.
+    =Kebijakan yang hanya mengizinkan aplikasi tertentu yang telah disetujui untuk dijalankan di sistem.
+    ~Memberikan warna putih pada latar belakang aplikasi.
+    ~Daftar pengembang yang memiliki performa baik.
+}
+
+// Soal 86
+::D8Q86:: "Side-loading" aplikasi pada perangkat mobile berisiko karena... {
+    ~Menghabiskan baterai dengan cepat.
+    =Aplikasi diinstal dari sumber luar (bukan store resmi) yang mungkin belum diverifikasi keamanannya.
+    ~Membuat layar ponsel menjadi kusam.
+    ~Membutuhkan memori RAM yang sangat besar.
+}
+
+// Soal 87
+::D8Q87:: Apa tujuan dari "Code Review" oleh rekan sejawat (Peer Review)? {
+    ~Mencari alasan untuk memecat rekan kerja.
+    =Menemukan kesalahan, bug, atau celah keamanan yang mungkin terlewatkan oleh penulis kode asli.
+    ~Menghitung jumlah baris kode yang ditulis setiap hari.
+    ~Memastikan semua kode ditulis dengan font yang sama.
+}
+
+// Soal 88
+::D8Q88:: "Software-as-a-Service" (SaaS) mengalihkan tanggung jawab keamanan perangkat lunak kepada... {
+    ~Pengguna akhir secara penuh.
+    =Penyedia layanan (Vendor SaaS).
+    ~Pemerintah setempat.
+    ~Departemen keuangan perusahaan.
+}
+
+// Soal 89
+::D8Q89:: Apa itu "Privacy by Design" dalam pengembangan perangkat lunak? {
+    ~Menyembunyikan aplikasi dari pandangan orang lain.
+    =Mengintegrasikan perlindungan data pribadi ke dalam setiap tahap pengembangan produk dan layanan.
+    ~Menghapus semua data pengguna setiap hari.
+    ~Menggunakan kata sandi yang hanya diketahui oleh satu orang.
+}
+
+// Soal 90
+::D8Q90:: "SQL Map" adalah alat yang sering digunakan untuk... {
+    ~Melihat peta dunia di database.
+    =Melakukan pengujian penetrasi otomatis untuk mendeteksi dan mengeksploitasi celah SQL Injection.
+    ~Mempercepat query database yang lambat.
+    ~Mengubah struktur tabel database secara massal.
+}
+
+// Soal 91
+::D8Q91:: "Infrastructure as Code" (IaC) membantu keamanan dengan cara... {
+    ~Menghilangkan kebutuhan akan kabel fisik.
+    =Memungkinkan konfigurasi infrastruktur yang konsisten, dapat diulang, dan diaudit melalui kode.
+    ~Meningkatkan kecepatan koneksi Wi-Fi.
+    ~Menghapus virus di lapisan hardware.
+}
+
+// Soal 92
+::D8Q92:: Apa yang dimaksud dengan "Security Misconfiguration" pada server web? {
+    ~Server yang terlalu tua untuk dijalankan.
+    =Pengaturan default yang tidak aman, folder yang terbuka, atau fitur yang tidak perlu yang tetap aktif.
+    ~Kabel power server yang kendor.
+    ~Keyboard admin yang rusak.
+}
+
+// Soal 93
+::D8Q93:: "Race Condition" paling sering terjadi pada sistem yang menggunakan... {
+    ~Satu prosesor tunggal tanpa multitasking.
+    =Multithreading atau akses simultan ke database bersama.
+    ~Hanya file teks biasa tanpa database.
+    ~Komputer tanpa koneksi internet.
+}
+
+// Soal 94
+::D8Q94:: Apa kegunaan "Honey-client"? {
+    ~Memberikan diskon kepada pelanggan setia.
+    =Sistem yang dirancang untuk berinteraksi dengan server berbahaya guna mendeteksi ancaman terhadap klien (seperti drive-by downloads).
+    ~Menyimpan data password pengguna di tempat yang manis.
+    ~Meningkatkan loyalitas pengguna aplikasi.
+}
+
+// Soal 95
+::D8Q95:: "Application Lifecycle Management" (ALM) mencakup... {
+    ~Hanya tahap coding.
+    =Keseluruhan proses mulai dari perencanaan, pengembangan, pengujian, hingga pemeliharaan dan pensiunnya aplikasi.
+    ~Hanya saat aplikasi sedang dijual.
+    ~Proses pembelian komputer untuk pengembang.
+}
+
+// Soal 96
+::D8Q96:: Apa risiko utama dari "Automatic Updates" pada software kritis? {
+    ~Membutuhkan kuota internet yang besar.
+    =Pembaruan tersebut mungkin mengandung bug yang merusak sistem atau bahkan disusupi oleh penyerang (supply chain).
+    ~Warna aplikasi bisa berubah secara tiba-tiba.
+    ~Membuat komputer menjadi terlalu cepat.
+}
+
+// Soal 97
+::D8Q97:: "Parameterized Queries" mencegah SQLi karena... {
+    ~Menghapus semua kata 'SELECT' dari input.
+    =Memisahkan kode perintah SQL dari data input pengguna, sehingga input tidak dapat dieksekusi sebagai perintah.
+    ~Mengubah input pengguna menjadi gambar.
+    ~Mengenkripsi seluruh database secara real-time.
+}
+
+// Soal 98
+::D8Q98:: Apa itu "Software Integrity"? {
+    ~Kejujuran tim pengembang.
+    =Jaminan bahwa perangkat lunak tidak dimodifikasi secara tidak sah selama distribusi atau penyimpanan.
+    ~Kemampuan software untuk berjalan tanpa crash.
+    ~Harga software yang sesuai dengan kualitasnya.
+}
+
+// Soal 99
+::D8Q99:: "Container Orchestration" (seperti Kubernetes) perlu diamankan karena... {
+    ~Mengontrol ribuan instance aplikasi yang jika bocor dapat berdampak luas secara otomatis.
+    =Mengelola konfigurasi, rahasia (secrets), dan jaringan antar kontainer.
+    ~Ukurannya terlalu besar untuk layar monitor.
+    ~Menghasilkan banyak panas di ruang server.
+}
+
+// Soal 100
+::D8Q100:: Apa langkah terakhir yang harus dilakukan saat aplikasi "Pensiun" (Decommissioning)? {
+    ~Mematikan monitor server.
+    =Penghapusan data sensitif secara aman dan pencabutan semua akses/kredensial yang terkait dengan aplikasi tersebut.
+    ~Mengucapkan selamat tinggal kepada tim pengembang.
+    ~Menjual komputer server di pasar bekas.
+}
+
+

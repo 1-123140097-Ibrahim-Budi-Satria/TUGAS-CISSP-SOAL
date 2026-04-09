@@ -1,0 +1,799 @@
+// Soal 1
+::D3Q1:: Model keamanan mana yang berfokus pada kerahasiaan (Confidentiality) dan menggunakan aturan "no read up" serta "no write down"? {
+    ~Biba Model
+    =Bell-LaPadula Model
+    ~Clark-Wilson Model
+    ~Brewer-Nash Model
+}
+
+// Soal 2
+::D3Q2:: Apa fokus utama dari model keamanan Biba? {
+    ~Kerahasiaan data
+    =Integritas data
+    ~Ketersediaan sistem
+    ~Pencegahan konflik kepentingan
+}
+
+// Soal 3
+::D3Q3:: Manakah dari berikut ini yang merupakan karakteristik utama dari model Brewer-Nash (juga dikenal sebagai Chinese Wall)? {
+    ~Memastikan integritas komersial
+    ~Mencegah akses tidak sah ke data militer
+    =Mencegah konflik kepentingan dengan membatasi akses berdasarkan aktivitas sebelumnya
+    ~Menggunakan tanda tangan digital untuk verifikasi
+}
+
+// Soal 4
+::D3Q4:: Dalam model Clark-Wilson, subjek hanya dapat mengakses objek melalui program perantara yang disebut... {
+    ~Access Control List (ACL)
+    =Transformation Procedures (TP)
+    ~Unconstrained Data Items (UDI)
+    ~Reference Monitor
+}
+
+// Soal 5
+::D3Q5:: Komponen perangkat keras atau perangkat lunak yang memvalidasi semua akses antara subjek dan objek berdasarkan kebijakan keamanan disebut... {
+    ~Security Kernel
+    =Reference Monitor
+    ~Trusted Computing Base (TCB)
+    ~Access Matrix
+}
+
+// Soal 6
+::D3Q6:: Apa yang dimaksud dengan Trusted Computing Base (TCB)? {
+    ~Hanya sistem operasi yang aman
+    ~Hanya perangkat keras yang dienkripsi
+    =Seluruh komponen perangkat keras, perangkat lunak, dan firmware yang bertanggung jawab menjaga keamanan sistem
+    ~Database yang berisi semua username dan password
+}
+
+// Soal 7
+::D3Q7:: Manakah dari kriteria Common Criteria (CC) yang mewakili tingkat "Formally Verified Design and Tested"? {
+    ~EAL 4
+    ~EAL 5
+    ~EAL 6
+    =EAL 7
+}
+
+// Soal 8
+::D3Q8:: Apa perbedaan utama antara enkripsi simetris dan asimetris? {
+    ~Simetris lebih lambat dari asimetris
+    =Simetris menggunakan satu kunci yang sama untuk enkripsi dan dekripsi, asimetris menggunakan sepasang kunci (publik dan privat)
+    ~Simetris hanya untuk tanda tangan digital
+    ~Asimetris tidak memerlukan kunci
+}
+
+// Soal 9
+::D3Q9:: Jika Alice ingin mengirim pesan rahasia kepada Bob menggunakan kriptografi asimetris, kunci mana yang harus ia gunakan untuk mengenkripsi pesan? {
+    ~Kunci privat Alice
+    ~Kunci publik Alice
+    =Kunci publik Bob
+    ~Kunci privat Bob
+}
+
+// Soal 10
+::D3Q10:: Apa tujuan utama dari penggunaan fungsi Hash? {
+    ~Memberikan kerahasiaan
+    =Memastikan integritas data (tidak ada perubahan)
+    ~Melakukan otentikasi dua faktor
+    ~Mengirim pesan secara aman melalui internet
+}
+
+// Soal 11
+::D3Q11:: Kerentanan "Side-channel attack" pada prosesor modern seperti Spectre dan Meltdown memanfaatkan fitur... {
+    ~Virtual memory
+    =Speculative execution
+    ~Hyper-threading
+    ~Direct Memory Access (DMA)
+}
+
+// Soal 12
+::D3Q12:: "Ring 0" dalam arsitektur perlindungan sistem operasi biasanya disediakan untuk... {
+    ~Aplikasi pengguna
+    ~Driver perangkat yang tidak kritis
+    =Kernel sistem operasi
+    ~Antarmuka grafis (GUI)
+}
+
+// Soal 13
+::D3Q13:: Apa yang dimaksud dengan sistem "Closed Source"? {
+    ~Sistem yang kodenya dapat dilihat oleh publik
+    =Sistem yang kode sumbernya dirahasiakan oleh pengembang
+    ~Sistem yang tidak terhubung ke internet
+    ~Sistem yang hanya berjalan di lingkungan virtual
+}
+
+// Soal 14
+::D3Q14:: Manakah dari algoritma berikut yang merupakan algoritma enkripsi asimetris? {
+    ~AES
+    ~DES
+    =RSA
+    ~Blowfish
+}
+
+// Soal 15
+::D3Q15:: Apa tujuan dari "Salting" pada penyimpanan kata sandi? {
+    ~Mempercepat proses hashing
+    =Mencegah penggunaan Rainbow Tables untuk menebak kata sandi
+    ~Mengenkripsi kata sandi dengan AES
+    ~Menghapus kata sandi secara otomatis setelah 90 hari
+}
+
+// Soal 16
+::D3Q16:: Konsep "Defense in Depth" dalam arsitektur keamanan fisik berarti... {
+    ~Hanya mengandalkan satu satpam yang sangat kuat
+    =Menggunakan beberapa lapisan kontrol keamanan (pagar, kunci, CCTV, alarm)
+    ~Menyimpan server di bawah tanah (deep underground)
+    ~Menggunakan enkripsi pada semua disk
+}
+
+// Soal 17
+::D3Q17:: Manakah dari berikut ini yang merupakan jenis sistem pemadam kebakaran yang paling aman untuk pusat data? {
+    ~Sistem air (Wet pipe)
+    ~Sistem busa (Foam)
+    =Sistem gas inert atau bahan kimia bersih (FM-200)
+    ~Sistem serbuk kimia kering
+}
+
+// Soal 18
+::D3Q18:: Apa itu "Trusted Platform Module" (TPM)? {
+    ~Program antivirus bawaan
+    =Chip perangkat keras yang menyediakan fungsi terkait keamanan di tingkat hardware
+    ~Protokol enkripsi jaringan
+    ~Layanan cloud untuk menyimpan kunci
+}
+
+// Soal 19
+::D3Q19:: Manakah dari berikut ini yang merupakan ancaman "Emanation" (pancaran)? {
+    ~Hacker menebak password
+    =Penyadapan sinyal elektromagnetik dari kabel atau monitor (TEMPEST)
+    ~Virus yang menyebar lewat email
+    ~Pencurian fisik server
+}
+
+// Soal 20
+::D3Q20:: Apa kegunaan utama dari "Digital Certificate"? {
+    ~Mengompresi data
+    =Mengaitkan kunci publik dengan identitas pemiliknya secara terpercaya
+    ~Menggantikan penggunaan password
+    ~Mempercepat koneksi VPN
+}
+
+// Soal 21
+::D3Q21:: Dalam model Biba, aturan "no write up" disebut juga dengan... {
+    ~Simple Integrity Property
+    =Integrity Axiom (Star Property)
+    ~Discretionary Property
+    ~Confidentiality Axiom
+}
+
+// Soal 22
+::D3Q22:: Sistem deteksi kebakaran "Photoelectric" paling baik dalam mendeteksi... {
+    ~Api yang berkobar cepat
+    =Api yang berasap perlahan (smoldering)
+    ~Panas ekstrem tanpa asap
+    ~Gas karbon monoksida saja
+}
+
+// Soal 23
+::D3Q23:: Manakah dari berikut ini yang merupakan contoh arsitektur "Client-Server"? {
+    ~Peer-to-peer file sharing
+    =Web browser yang mengakses situs web
+    ~Aplikasi kalkulator pada PC lokal
+    ~Sistem operasi mainframe tanpa terminal
+}
+
+// Soal 24
+::D3Q24:: Apa itu "Abstraction" dalam desain keamanan? {
+    ~Menghapus data yang tidak perlu
+    =Menyembunyikan detail implementasi yang kompleks di balik antarmuka yang sederhana
+    ~Membagi sistem menjadi banyak server kecil
+    ~Enkripsi data pada level aplikasi
+}
+
+// Soal 25
+::D3Q25:: "Multilevel Security" adalah kemampuan sistem untuk... {
+    ~Berjalan di beberapa sistem operasi sekaligus
+    =Menangani data dengan berbagai tingkat klasifikasi secara bersamaan bagi pengguna dengan berbagai tingkat izin
+    ~Memiliki banyak lapisan firewall
+    ~Menggunakan lebih dari satu algoritma enkripsi
+}
+
+// Soal 26
+::D3Q26:: Manakah yang merupakan contoh "Covert Channel"? {
+    ~Mengirim file lewat FTP
+    =Menggunakan waktu respons sistem untuk membocorkan informasi rahasia
+    ~Melakukan browsing lewat VPN
+    ~Mengirim email terenkripsi
+}
+
+// Soal 27
+::D3Q27:: Apa tujuan dari "Kandungan Listrik Statis" (ESD) di pusat data? {
+    ~Dapat meningkatkan performa server
+    =Dapat merusak komponen elektronik sensitif jika tidak dikontrol
+    ~Membantu proses pendinginan ruangan
+    ~Diperlukan untuk operasional monitor CRT
+}
+
+// Soal 28
+::D3Q28:: Dalam arsitektur Cloud Computing, model mana yang memberikan kontrol paling besar kepada pengguna atas sistem operasi? {
+    ~SaaS (Software as a Service)
+    ~PaaS (Platform as a Service)
+    =IaaS (Infrastructure as a Service)
+    ~DaaS (Desktop as a Service)
+}
+
+// Soal 29
+::D3Q29:: Apa keunggulan utama dari algoritma kriptografi kurva eliptik (ECC) dibanding RSA? {
+    ~Lebih mudah dipahami
+    =Memberikan tingkat keamanan yang sama dengan ukuran kunci yang jauh lebih kecil
+    ~Tidak memerlukan kunci publik
+    ~Merupakan algoritma yang sudah sangat tua dan teruji
+}
+
+// Soal 30
+::D3Q30:: Manakah dari berikut ini yang merupakan ancaman bagi "IoT Devices" (Internet of Things)? {
+    ~Kurangnya dukungan pembaruan (patching)
+    ~Penggunaan kata sandi default yang sulit diubah
+    ~Keterbatasan daya komputasi untuk enkripsi berat
+    =Semua jawaban di atas benar
+}
+
+// Soal 31
+::D3Q31:: Apa yang dimaksud dengan "Cold Site" dalam pemulihan bencana? {
+    ~Pusat data yang selalu berada di suhu di bawah nol derajat
+    =Lokasi cadangan yang memiliki infrastruktur dasar (listrik, AC) tapi tanpa peralatan komputer
+    ~Lokasi yang sudah memiliki data terbaru dan siap digunakan dalam hitungan menit
+    ~Kantor pusat yang sedang libur operasional
+}
+
+// Soal 32
+::D3Q32:: Teknik "Microsegmentation" dalam pusat data bertujuan untuk... {
+    ~Mengurangi penggunaan kabel
+    =Membatasi pergerakan lateral ancaman di dalam jaringan dengan isolasi tingkat workload
+    ~Meningkatkan kecepatan transfer data antar server
+    ~Mengurangi jumlah alamat IP yang digunakan
+}
+
+// Soal 33
+::D3Q33:: Apa fungsi dari "Diffie-Hellman" algorithm? {
+    ~Enkripsi data at rest
+    =Pertukaran kunci aman melalui saluran yang tidak aman
+    ~Membuat tanda tangan digital
+    ~Menghancurkan data secara permanen
+}
+
+// Soal 34
+::D3Q34:: Manakah dari berikut ini yang merupakan contoh kontrol keamanan fisik "Deterrent"? {
+    ~Pintu besi yang tebal
+    =Tanda peringatan "Area Dipantau Kamera 24 Jam"
+    ~Satpam yang menahan penyusup
+    ~Lubang perangkap (man-trap)
+}
+
+// Soal 35
+::D3Q35:: "Homomorphic Encryption" memungkinkan... {
+    ~Hacker untuk mendekripsi data dengan cepat
+    =Operasi matematika dilakukan pada data yang masih terenkripsi tanpa perlu mendekripsinya terlebih dahulu
+    ~Enkripsi yang hanya bisa dibuka oleh pemilik data asli
+    ~Enkripsi yang berubah setiap 10 detik
+}
+
+// Soal 36
+::D3Q36:: Apa yang dimaksud dengan "Fail-safe" dalam konteks kontrol akses fisik? {
+    ~Pintu tetap terkunci saat listrik padam untuk menjaga keamanan
+    =Pintu terbuka otomatis saat listrik padam untuk keselamatan nyawa (evakuasi)
+    ~Sistem alarm yang tidak pernah mati
+    ~Server yang memiliki dua catu daya
+}
+
+// Soal 37
+::D3Q37:: Manakah dari kriteria berikut yang menjamin "Non-repudiation" dalam komunikasi digital? {
+    ~Enkripsi simetris
+    =Tanda tangan digital (Digital Signature)
+    ~Penggunaan firewall
+    ~Pesan yang dikompresi
+}
+
+// Soal 38
+::D3Q38:: Sistem "Embedded" adalah... {
+    ~Sistem yang terpasang di dalam gedung
+    =Sistem komputer dengan fungsi khusus di dalam perangkat yang lebih besar (seperti mobil atau mesin cuci)
+    ~Sistem yang tidak memiliki memori
+    ~Sistem yang hanya digunakan oleh militer
+}
+
+// Soal 39
+::D3Q39:: Apa itu "Asymmetric Client-Side Encryption"? {
+    ~Proses enkripsi yang dilakukan oleh server
+    =Proses di mana data dienkripsi di perangkat pengguna sebelum dikirim ke cloud
+    ~Enkripsi yang menggunakan kunci yang sama untuk semua orang
+    ~Metode untuk mempercepat koneksi internet
+}
+
+// Soal 40
+::D3Q40:: Manakah dari berikut ini yang merupakan ancaman fisik terhadap ketersediaan (Availability)? {
+    ~Sniffing kabel jaringan
+    =Pemutusan kabel listrik atau kegagalan pendingin (AC)
+    ~Pencurian identitas pengguna
+    ~Modifikasi log sistem secara tidak sah
+}
+
+// Soal 41
+::D3Q41:: Model "Graham-Denning" berfokus pada... {
+    ~Aliran data rahasia
+    =Hubungan antara subjek dan objek serta hak akses yang mereka miliki
+    ~Keamanan jaringan nirkabel
+    ~Enkripsi database
+}
+
+// Soal 42
+::D3Q42:: "Steganografi" adalah teknik untuk... {
+    ~Mengenkripsi teks menjadi kode rahasia
+    =Menyembunyikan keberadaan pesan di dalam media lain (seperti gambar atau audio)
+    ~Menghapus jejak hacker di dalam log
+    ~Membuat sertifikat digital palsu
+}
+
+// Soal 43
+::D3Q43:: Apa peran "Certificate Authority" (CA) dalam PKI? {
+    ~Menyimpan semua password pengguna
+    =Menerbitkan dan menandatangani sertifikat digital untuk memverifikasi identitas
+    ~Memblokir serangan virus di web
+    ~Mengatur kecepatan bandwidth internet
+}
+
+// Soal 44
+::D3Q44:: "Air Gapping" adalah teknik keamanan yang melibatkan... {
+    ~Menggunakan filter udara di server
+    =Isolasi fisik sistem dari jaringan luar atau internet untuk keamanan maksimal
+    ~Menaruh server di ruangan terbuka
+    ~Menggunakan koneksi nirkabel jarak jauh
+}
+
+// Soal 45
+::D3Q45:: Manakah dari berikut ini yang merupakan serangan terhadap algoritma kriptografi? {
+    ~Phishing
+    =Brute force dan Linear Cryptanalysis
+    ~Tailgating
+    ~SQL Injection
+}
+
+// Soal 46
+::D3Q46:: Apa fungsi dari "Trusted Platform Module" (TPM) dalam enkripsi disk penuh (Full Disk Encryption)? {
+    ~Mempercepat proses enkripsi
+    =Menyimpan kunci enkripsi secara aman di perangkat keras sehingga tidak mudah dicuri
+    ~Mengirim data ke server backup
+    ~Menampilkan pesan peringatan saat booting
+}
+
+// Soal 47
+::D3Q47:: "Symmetric Key Distribution" memiliki masalah utama dalam hal... {
+    ~Kecepatan komputasi
+    =Skalabilitas (jumlah kunci yang dibutuhkan meningkat secara eksponensial seiring bertambahnya pengguna)
+    ~Kekuatan enkripsi yang lemah
+    ~Kompatibilitas dengan browser web
+}
+
+// Soal 48
+::D3Q48:: Apa itu "Reference Monitor" dalam arsitektur keamanan? {
+    ~Monitor yang digunakan admin untuk melihat log
+    =Konsep abstrak yang memediasi semua akses subjek ke objek
+    ~Perangkat keras yang memantau suhu server
+    ~Sistem yang merekam semua aktivitas layar karyawan
+}
+
+// Soal 49
+::D3Q49:: Manakah dari berikut ini yang merupakan kontrol keamanan fisik untuk mencegah "Tailgating"? {
+    ~CCTV
+    =Mantrap (dua pintu berurutan)
+    ~Gembok sidik jari
+    ~Lampu sensor gerak
+}
+
+// Soal 50
+::D3Q50:: "Perfect Forward Secrecy" (PFS) memastikan bahwa... {
+    ~Pesan tidak akan pernah bisa didekripsi oleh siapa pun
+    =Kebocoran kunci privat jangka panjang di masa depan tidak akan membocorkan kunci sesi masa lalu
+    ~Semua kunci disimpan oleh pemerintah
+    ~Enkripsi dilakukan dua kali untuk keamanan ekstra
+}
+
+// Soal 51
+::D3Q51:: Apa perbedaan antara "Vulnerability" dan "Exploit"? {
+    ~Vulnerability adalah serangan aktif, Exploit adalah kelemahan.
+    =Vulnerability adalah kelemahan pada sistem, Exploit adalah metode atau alat yang digunakan untuk memanfaatkan kelemahan tersebut.
+    ~Vulnerability selalu ada di perangkat keras, Exploit hanya di perangkat lunak.
+    ~Tidak ada perbedaan; keduanya adalah istilah yang sama.
+}
+
+// Soal 52
+::D3Q52:: Manakah dari berikut ini yang merupakan karakteristik dari "Stream Cipher"? {
+    ~Mengenkripsi data dalam blok berukuran tetap (misalnya 128 bit).
+    =Mengenkripsi data bit demi bit atau byte demi byte secara real-time.
+    ~Membutuhkan lebih banyak memori daripada Block Cipher.
+    ~Contoh utamanya adalah algoritma AES.
+}
+
+// Soal 53
+::D3Q53:: Apa tujuan utama dari penggunaan "Hardware Security Module" (HSM)? {
+    ~Mempercepat koneksi internet.
+    =Manajemen kunci kriptografi yang aman dan pemrosesan kriptografi yang cepat.
+    ~Mencegah debu masuk ke dalam server.
+    ~Menyimpan cadangan data (backup) dalam jumlah besar.
+}
+
+// Soal 54
+::D3Q54:: "Polyinstantiation" adalah teknik yang digunakan dalam database multilevel untuk mencegah... {
+    ~SQL Injection.
+    =Inference attacks (pengambilan kesimpulan dari data tingkat rendah untuk mengetahui data tingkat tinggi).
+    ~Kegagalan hard drive.
+    ~Duplikasi data yang tidak disengaja.
+}
+
+// Soal 55
+::D3Q55:: Manakah dari kriteria Common Criteria (CC) yang setara dengan tingkat keamanan yang sangat tinggi dan diverifikasi secara formal? {
+    ~EAL 1
+    ~EAL 2
+    =EAL 7
+    ~EAL 4
+}
+
+// Soal 56
+::D3Q56:: Dalam arsitektur keamanan, "Security Kernel" adalah... {
+    ~Seluruh sistem operasi.
+    =Implementasi perangkat keras, perangkat lunak, dan firmware dari Reference Monitor.
+    ~Program antivirus yang berjalan di latar belakang.
+    ~Bagian dari BIOS yang tidak bisa diubah.
+}
+
+// Soal 57
+::D3Q57:: Apa kelemahan utama dari algoritma kriptografi DES? {
+    ~Terlalu kompleks untuk diimplementasikan.
+    =Ukuran kunci yang terlalu pendek (56-bit) sehingga rentan terhadap brute force.
+    ~Hanya bisa digunakan untuk enkripsi asimetris.
+    ~Membutuhkan lisensi berbayar untuk digunakan.
+}
+
+// Soal 58
+::D3Q58:: "Data Execution Prevention" (DEP) bertujuan untuk mencegah serangan... {
+    ~Brute force password.
+    =Buffer Overflow dengan menandai area memori sebagai non-executable.
+    ~Phishing melalui email.
+    ~Pencurian fisik laptop.
+}
+
+// Soal 59
+::D3Q59:: Manakah dari berikut ini yang merupakan contoh "Asymmetric Key Infrastructure"? {
+    ~Kerberos
+    =Public Key Infrastructure (PKI)
+    ~RADIUS
+    ~Preshared Keys (PSK)
+}
+
+// Soal 60
+::D3Q60:: Apa fungsi utama dari "Faraday Cage" dalam keamanan fisik? {
+    ~Mencegah kebakaran.
+    =Memblokir sinyal elektromagnetik agar tidak keluar atau masuk ke area tertentu.
+    ~Menyaring udara dari partikel debu.
+    ~Menahan beban fisik server yang sangat berat.
+}
+
+// Soal 61
+::D3Q61:: Apa yang dimaksud dengan "Quantum Cryptography"? {
+    ~Enkripsi yang menggunakan kunci 1024-bit.
+    =Penggunaan mekanika kuantum untuk melakukan tugas kriptografi seperti distribusi kunci (QKD).
+    ~Algoritma yang hanya bisa dijalankan di smartphone.
+    ~Metode enkripsi yang sudah tidak digunakan lagi.
+}
+
+// Soal 62
+::D3Q62:: Sistem pemadam kebakaran "Pre-action" lebih disukai di pusat data karena... {
+    ~Lebih murah daripada sistem air biasa.
+    =Mengurangi risiko aktivasi yang tidak disengaja (false alarm) yang dapat merusak peralatan.
+    ~Menggunakan gas beracun untuk memadamkan api.
+    ~Tidak memerlukan sensor panas.
+}
+
+// Soal 63
+::D3Q63:: Apa perbedaan antara "Hashing" dan "Encryption"? {
+    ~Hashing bisa dikembalikan ke bentuk asal, Encryption tidak.
+    =Encryption bersifat dua arah (bisa didekripsi), Hashing bersifat satu arah (tidak bisa dikembalikan).
+    ~Hashing menggunakan kunci publik, Encryption tidak.
+    ~Encryption hanya untuk integritas, Hashing untuk kerahasiaan.
+}
+
+// Soal 64
+::D3Q64:: Manakah yang merupakan contoh serangan "Cryptanalytic" berbasis statistik? {
+    ~Brute Force
+    =Frequency Analysis
+    ~Social Engineering
+    ~Shoulder Surfing
+}
+
+// Soal 65
+::D3Q65:: "Sandboxing" dalam keamanan perangkat lunak digunakan untuk... {
+    ~Mempercepat pemrosesan data.
+    =Menjalankan program dalam lingkungan terisolasi untuk mencegah akses ke sistem utama.
+    ~Melakukan backup data secara otomatis.
+    ~Menyimpan file sampah.
+}
+
+// Soal 66
+::D3Q66:: Apa kegunaan dari "Digital Watermarking"? {
+    ~Menghapus virus dari gambar.
+    =Menyisipkan informasi rahasia ke dalam media digital untuk perlindungan hak cipta.
+    ~Memperjelas resolusi video.
+    ~Mengenkripsi seluruh hard drive.
+}
+
+// Soal 67
+::D3Q67:: Model keamanan "State Machine" mendefinisikan bahwa sistem harus selalu berada dalam kondisi... {
+    ~Mati (Off).
+    =Aman (Secure State), apa pun transisi yang terjadi.
+    ~Terhubung ke internet.
+    ~Mode administrator.
+}
+
+// Soal 68
+::D3Q68:: Manakah dari berikut ini yang merupakan standar enkripsi blok yang menggantikan DES? {
+    ~RSA
+    =AES (Advanced Encryption Standard)
+    ~MD5
+    ~Diffie-Hellman
+}
+
+// Soal 69
+::D3Q69:: Apa risiko utama dari penggunaan "Shared Cloud Computing"? {
+    ~Biaya yang terlalu mahal.
+    =Data remanence dan potensi akses oleh pengguna lain pada perangkat keras yang sama (Side-channel).
+    ~Koneksi internet yang tidak stabil.
+    ~Tidak adanya fitur backup.
+}
+
+// Soal 70
+::D3Q70:: "Trusted Path" adalah... {
+    ~Jalan fisik menuju pusat data.
+    =Mekanisme komunikasi yang aman antara pengguna dan TCB yang tidak dapat diinterupsi oleh aplikasi lain.
+    ~Rute router yang sudah dienkripsi.
+    ~Daftar situs web yang aman di browser.
+}
+
+// Soal 71
+::D3Q71:: Serangan "Birthday Attack" biasanya ditujukan pada... {
+    ~Password administrator.
+    =Fungsi Hash (untuk menemukan tabrakan/collision).
+    ~Sistem biometrik.
+    ~Pintu masuk fisik.
+}
+
+// Soal 72
+::D3Q72:: Manakah dari berikut ini yang merupakan keunggulan utama dari "Cloud Access Security Broker" (CASB)? {
+    ~Meningkatkan kecepatan bandwidth.
+    =Memberikan visibilitas dan kontrol keamanan atas penggunaan layanan cloud oleh organisasi.
+    ~Menggantikan peran firewall fisik.
+    ~Menyediakan lisensi perangkat lunak gratis.
+}
+
+// Soal 73
+::D3Q73:: Apa itu "Key Escrow"? {
+    ~Proses penghancuran kunci lama.
+    =Penyimpanan salinan kunci enkripsi oleh pihak ketiga yang tepercaya untuk keadaan darurat.
+    ~Metode untuk mencuri kunci dari memori.
+    ~Sistem untuk membuat kunci yang sangat panjang.
+}
+
+// Soal 74
+::D3Q74:: Dalam desain fisik gedung, "Bollards" digunakan untuk... {
+    ~Menyaring udara.
+    =Mencegah kendaraan menabrak gedung secara sengaja.
+    ~Memantau aktivitas pengunjung.
+    ~Menyimpan cadangan air.
+}
+
+// Soal 75
+::D3Q75:: "Infrastructure as Code" (IaC) membantu keamanan dengan cara... {
+    ~Menghilangkan kebutuhan akan firewall.
+    =Memungkinkan konfigurasi infrastruktur yang konsisten, dapat diulang, dan diaudit melalui skrip.
+    ~Mengenkripsi semua data secara otomatis.
+    ~Mengurangi jumlah server fisik.
+}
+
+// Soal 76
+::D3Q76:: Manakah yang merupakan contoh algoritma "Hashing" yang saat ini dianggap tidak aman? {
+    ~SHA-256
+    ~SHA-3
+    =MD5 dan SHA-1
+    ~Whirlpool
+}
+
+// Soal 77
+::D3Q77:: Apa itu "Address Space Layout Randomization" (ASLR)? {
+    ~Teknik untuk mengatur kabel jaringan.
+    =Metode keamanan yang mengacak lokasi memori untuk mencegah eksploitasi buffer overflow.
+    ~Sistem untuk memberikan alamat IP acak kepada pengunjung.
+    ~Cara untuk mengacak password pengguna.
+}
+
+// Soal 78
+::D3Q78:: Manakah dari berikut ini yang paling berisiko terhadap "Inference Attack"? {
+    ~Firewall
+    =Database dengan agregasi data besar
+    ~Router nirkabel
+    ~Sertifikat digital
+}
+
+// Soal 79
+::D3Q79:: "Kerberos" menggunakan kriptografi jenis apa untuk fungsi utamanya? {
+    ~Asimetris (Kunci Publik)
+    =Simetris (Kunci Rahasia)
+    ~Hashing saja
+    ~Steganografi
+}
+
+// Soal 80
+::D3Q80:: Apa tujuan dari "Fail-over" dalam arsitektur sistem? {
+    ~Meningkatkan kerahasiaan.
+    =Meningkatkan ketersediaan (Availability) dengan mengalihkan beban ke sistem cadangan saat sistem utama gagal.
+    ~Menghapus data saat terjadi serangan.
+    ~Mendeteksi keberadaan penyusup.
+}
+
+// Soal 81
+::D3Q81:: "One-Time Pad" (OTP) dianggap tidak terpatahkan secara matematis asalkan... {
+    ~Kuncinya sepanjang 128-bit.
+    =Kuncinya benar-benar acak, digunakan hanya sekali, dan dijaga kerahasiaannya.
+    ~Menggunakan algoritma RSA di dalamnya.
+    ~Dibuat oleh komputer super.
+}
+
+// Soal 82
+::D3Q82:: Manakah dari berikut ini yang merupakan contoh kontrol keamanan fisik "Corrective"? {
+    ~Mantrap
+    =Sistem pemadam kebakaran (Fire suppression)
+    ~Lampu keamanan
+    ~Pagar kawat berduri
+}
+
+// Soal 83
+::D3Q83:: Apa yang dimaksud dengan "Known Plaintext Attack"? {
+    ~Penyerang tidak tahu apa-apa tentang pesan asli.
+    =Penyerang memiliki akses ke pesan asli (plaintext) dan hasil enkripsinya (ciphertext) untuk mencari kunci.
+    ~Penyerang menebak password secara acak.
+    ~Penyerang mencuri kunci privat dari server.
+}
+
+// Soal 84
+::D3Q84:: "Object-Oriented Programming" (OOP) meningkatkan keamanan melalui konsep... {
+    ~Koneksi internet cepat.
+    =Encapsulation (menyembunyikan data di dalam objek).
+    ~Penghapusan kode secara otomatis.
+    ~Penggunaan memori yang tidak terbatas.
+}
+
+// Soal 85
+::D3Q85:: Apa kegunaan utama dari "Salt" dalam proses hashing password? {
+    ~Membuat hash menjadi lebih pendek.
+    =Mencegah tabrakan hash (collision) dan serangan Rainbow Table.
+    ~Mengenkripsi hash dengan kunci publik.
+    ~Menyimpan password dalam bentuk teks biasa.
+}
+
+// Soal 86
+::D3Q86:: "Side-channel attack" yang mengukur konsumsi daya perangkat saat melakukan kriptografi disebut... {
+    ~Timing Attack
+    =Power Analysis Attack
+    ~Fault Injection Attack
+    ~Social Engineering
+}
+
+// Soal 87
+::D3Q87:: Manakah yang merupakan contoh dari "Identity-Based Encryption" (IBE)? {
+    ~Menggunakan sidik jari untuk enkripsi.
+    =Menggunakan identitas publik seperti alamat email sebagai kunci publik.
+    ~Enkripsi yang hanya bisa dibuka oleh pemilik KTP.
+    ~Metode enkripsi yang dikembangkan oleh pemerintah.
+}
+
+// Soal 88
+::D3Q88:: Apa risiko utama dari "Serverless Computing" (FaaS)? {
+    ~Biaya yang tidak terduga.
+    =Kurangnya kontrol atas infrastruktur dasar dan potensi isolasi yang lemah antar fungsi.
+    ~Membutuhkan banyak server fisik di kantor.
+    ~Hanya bisa digunakan untuk aplikasi web sederhana.
+}
+
+// Soal 89
+::D3Q89:: "Information Flow Model" bertujuan untuk... {
+    ~Mempercepat aliran data.
+    =Mencegah aliran informasi dari tingkat keamanan tinggi ke tingkat keamanan rendah.
+    ~Menghitung bandwidth jaringan.
+    ~Memantau penggunaan internet karyawan.
+}
+
+// Soal 90
+::D3Q90:: Manakah dari berikut ini yang merupakan kontrol keamanan fisik untuk melindungi media penyimpanan cadangan? {
+    ~Anti-virus
+    =Brankas tahan api (Fireproof safe)
+    ~Virtual Private Network (VPN)
+    ~Password pada file ZIP
+}
+
+// Soal 91
+::D3Q91:: Apa yang dimaksud dengan "Cryptographic Agility"? {
+    ~Kemampuan untuk meretas enkripsi dengan cepat.
+    =Kemampuan sistem untuk beralih ke algoritma enkripsi baru dengan mudah jika algoritma lama ditemukan memiliki kelemahan.
+    ~Menggunakan banyak kunci sekaligus.
+    ~Enkripsi yang berjalan sangat cepat di CPU tua.
+}
+
+// Soal 92
+::D3Q92:: "Abuse Case" dalam desain perangkat lunak digunakan untuk... {
+    ~Menguji kemudahan penggunaan bagi user.
+    =Mengidentifikasi bagaimana penyerang mungkin menyalahgunakan fitur sistem untuk tujuan jahat.
+    ~Menghitung jumlah baris kode.
+    ~Menyusun jadwal rilis aplikasi.
+}
+
+// Soal 93
+::D3Q93:: Apa fungsi dari "Key Derivation Function" (KDF)? {
+    ~Mencuri kunci dari sistem lain.
+    =Menghasilkan satu atau lebih kunci rahasia dari nilai master atau kata sandi.
+    ~Mengirim kunci melalui email secara aman.
+    ~Menghapus kunci yang sudah kadaluwarsa.
+}
+
+// Soal 94
+::D3Q94:: Manakah dari berikut ini yang merupakan ancaman utama bagi sistem kontrol industri (ICS/SCADA)? {
+    ~Kurangnya fitur media sosial.
+    =Perangkat yang sudah tua (legacy) yang tidak dirancang untuk keamanan jaringan modern.
+    ~Kecepatan internet yang terlalu tinggi.
+    ~Penggunaan sistem operasi yang terlalu baru.
+}
+
+// Soal 95
+::D3Q95:: "Emanation Security" (EMSEC) berfokus pada... {
+    ~Keamanan kata sandi.
+    =Mencegah penyadapan data melalui emisi sinyal listrik atau elektromagnetik tidak sengaja.
+    ~Pelatihan kesadaran karyawan.
+    ~Keamanan pintu masuk utama.
+}
+
+// Soal 96
+::D3Q96:: Apa itu "Trusted Execution Environment" (TEE)? {
+    ~Ruangan pusat data yang dijaga ketat.
+    =Area aman di dalam prosesor utama yang menjamin kerahasiaan dan integritas kode serta data di dalamnya.
+    ~Sistem operasi yang sudah bersertifikat ISO.
+    ~Jaringan VPN khusus untuk eksekutif.
+}
+
+// Soal 97
+::D3Q97:: Manakah yang merupakan contoh algoritma enkripsi asimetris yang didasarkan pada masalah faktorisasi bilangan prima besar? {
+    ~ECC
+    =RSA
+    ~ElGamal
+    ~AES
+}
+
+// Soal 98
+::D3Q98:: Apa tujuan utama dari "Physical Entry Logs"? {
+    ~Mencegah penyusup masuk.
+    =Menyediakan jejak audit (audit trail) tentang siapa yang masuk dan keluar dari area sensitif.
+    ~Mempermudah absensi karyawan.
+    ~Menghitung jumlah tamu setiap hari.
+}
+
+// Soal 99
+::D3Q99:: "Certificate Revocation List" (CRL) berisi... {
+    ~Daftar semua kunci publik yang aktif.
+    =Daftar sertifikat digital yang telah dibatalkan sebelum masa berlakunya habis.
+    ~Daftar situs web yang dilarang.
+    ~Daftar password yang lemah.
+}
+
+// Soal 100
+::D3Q100:: Apa langkah paling kritis dalam mengamankan sistem baru (hardening)? {
+    ~Membeli garansi tambahan.
+    =Menonaktifkan layanan, port, dan fitur yang tidak diperlukan.
+    ~Mengganti casing komputer dengan warna hitam.
+    ~Memasang memori RAM sebesar mungkin.
+}

@@ -1,0 +1,799 @@
+// Soal 1
+::D2Q1:: Siapa yang memiliki tanggung jawab utama untuk menentukan tingkat klasifikasi data? {
+    ~Custodian data
+    ~Administrator sistem
+    =Pemilik data (Data Owner)
+    ~User (Pengguna)
+}
+
+// Soal 2
+::D2Q2:: Manakah dari berikut ini yang merupakan metode paling aman untuk menghapus data dari media magnetik agar tidak dapat dipulihkan? {
+    ~Menghapus file dan mengosongkan Recycle Bin
+    ~Melakukan format tingkat tinggi (high-level format)
+    =Degaussing
+    ~Menimpa data satu kali dengan angka nol
+}
+
+// Soal 3
+::D2Q3:: Apa tujuan utama dari klasifikasi aset? {
+    ~Memastikan semua data dienkripsi dengan AES-256
+    =Menerapkan tingkat kontrol perlindungan yang sesuai berdasarkan nilai dan sensitivitas
+    ~Mengurangi biaya penyimpanan data
+    ~Memenuhi syarat asuransi siber
+}
+
+// Soal 4
+::D2Q4:: "Data at Rest" paling baik dilindungi dengan menggunakan... {
+    ~Firewall
+    ~TLS/SSL
+    =Enkripsi tingkat disk atau file
+    ~VPN
+}
+
+// Soal 5
+::D2Q5:: Manakah dari berikut ini yang merupakan contoh dari "Data Remanence"? {
+    ~Data yang dikirim melalui jaringan tanpa enkripsi
+    =Sisa data yang tertinggal di media penyimpanan setelah upaya penghapusan
+    ~Data yang sedang diproses di dalam RAM
+    ~Data yang disimpan dalam cadangan (backup) offline
+}
+
+// Soal 6
+::D2Q6:: Apa tanggung jawab utama dari seorang "Data Custodian"? {
+    ~Menentukan klasifikasi data
+    =Menjaga dan memelihara data sesuai dengan instruksi pemilik data
+    ~Menandatangani kontrak pembelian aset
+    ~Melakukan audit eksternal
+}
+
+// Soal 7
+::D2Q7:: Standar enkripsi mana yang saat ini dianggap paling aman untuk melindungi data sensitif? {
+    ~DES
+    ~3DES
+    =AES
+    ~RC4
+}
+
+// Soal 8
+::D2Q8:: Klasifikasi data "Proprietary" biasanya digunakan di sektor... {
+    ~Pemerintah
+    ~Militer
+    =Swasta/Komersial
+    ~Organisasi nirlaba
+}
+
+// Soal 9
+::D2Q9:: Manakah dari berikut ini yang merupakan urutan siklus hidup data yang benar? {
+    =Create, Store, Use, Share, Archive, Destroy
+    ~Create, Use, Destroy, Store, Archive
+    ~Store, Create, Share, Use, Destroy
+    ~Create, Archive, Store, Share, Destroy
+}
+
+// Soal 10
+::D2Q10:: Apa perbedaan utama antara "Scoping" dan "Tailoring" dalam pemilihan standar keamanan? {
+    ~Scoping adalah modifikasi kontrol, Tailoring adalah penghapusan kontrol
+    =Scoping adalah memilih kontrol yang relevan, Tailoring adalah menyesuaikan kontrol yang dipilih agar sesuai dengan organisasi
+    ~Scoping hanya untuk hardware, Tailoring hanya untuk software
+    ~Keduanya memiliki arti yang sama dalam Domain 2
+}
+
+// Soal 11
+::D2Q11:: Penghancuran fisik (physical destruction) adalah satu-satunya cara yang dijamin efektif untuk media... {
+    ~Hard Disk Drive (HDD)
+    =Solid State Drive (SSD) yang tidak mendukung secure erase
+    ~Pita magnetik (Magnetic Tape)
+    ~CD-ROM
+}
+
+// Soal 12
+::D2Q12:: Manakah yang merupakan klasifikasi data pemerintah AS yang jika bocor dapat menyebabkan "kerusakan serius" (serious damage) pada keamanan nasional? {
+    ~Unclassified
+    ~Confidential
+    =Secret
+    ~Top Secret
+}
+
+// Soal 13
+::D2Q13:: Apa yang dimaksud dengan "Data Labeling"? {
+    ~Menghapus metadata dari file
+    =Proses menempelkan tanda klasifikasi pada aset data (fisik maupun digital)
+    ~Mengenkripsi data saat transit
+    ~Membuat salinan cadangan data
+}
+
+// Soal 14
+::D2Q14:: Kapan sebaiknya klasifikasi data ditinjau kembali? {
+    ~Hanya setelah terjadi kebocoran data
+    ~Setiap 10 tahun sekali
+    =Secara berkala atau saat terjadi perubahan nilai aset
+    ~Saat administrator sistem mengundurkan diri
+}
+
+// Soal 15
+::D2Q15:: Istilah "Curating Data" paling erat kaitannya dengan... {
+    ~Penghapusan data
+    =Pengelolaan dan pemeliharaan data agar tetap berguna dan dapat diakses
+    ~Enkripsi data
+    ~Pencurian data
+}
+
+// Soal 16
+::D2Q16:: Apa risiko utama dari penggunaan "Purging" pada media penyimpanan? {
+    ~Media menjadi tidak bisa digunakan kembali
+    =Proses mungkin tidak membersihkan area yang rusak (bad sectors) dengan sempurna
+    ~Biayanya sangat mahal dibanding penghancuran fisik
+    ~Dibutuhkan waktu berbulan-bulan untuk menyelesaikannya
+}
+
+// Soal 17
+::D2Q17:: "Privacy" dalam konteks Asset Security berkaitan dengan... {
+    ~Menjaga server tetap menyala
+    =Hak individu untuk mengontrol informasi identitas pribadi (PII) mereka
+    ~Memastikan data tidak berubah selama transmisi
+    ~Mencegah serangan DDoS
+}
+
+// Soal 18
+::D2Q18:: Manakah dari berikut ini yang merupakan contoh PII (Personally Identifiable Information)? {
+    ~Nomor model router perusahaan
+    ~Suhu ruangan pusat data
+    =Nomor Jaminan Sosial (SSN) atau NIK
+    ~Versi sistem operasi server
+}
+
+// Soal 19
+::D2Q19:: Apa fungsi utama dari Inventory Management dalam keamanan aset? {
+    ~Mempercepat koneksi internet
+    =Memastikan organisasi mengetahui semua aset yang harus dilindungi
+    ~Mengurangi jumlah karyawan
+    ~Membantu proses rekrutmen IT
+}
+
+// Soal 20
+::D2Q20:: Teknik "Clearing" data bertujuan untuk mencegah pemulihan data oleh... {
+    ~Laboratorium forensik tingkat lanjut
+    =Alat pemulihan data perangkat lunak standar
+    ~Penghancuran fisik
+    ~Degausser magnetik
+}
+
+// Soal 21
+::D2Q21:: Siapa yang bertanggung jawab untuk memastikan kontrol keamanan yang tepat telah diterapkan pada aset? {
+    ~User
+    ~Auditor
+    =Custodian
+    ~Data Owner
+}
+
+// Soal 22
+::D2Q22:: Klasifikasi "Top Secret" digunakan untuk data yang kebocorannya menyebabkan "damage" berupa... {
+    ~Serious damage
+    =Exceptional grave damage
+    ~Minor damage
+    ~No damage
+}
+
+// Soal 23
+::D2Q23:: Manakah dari berikut ini yang merupakan media penyimpanan non-volatile? {
+    ~RAM
+    ~Cache CPU
+    =Flash Drive (USB)
+    ~Register
+}
+
+// Soal 24
+::D2Q24:: Apa tantangan terbesar dalam menghapus data secara aman dari Cloud Storage? {
+    ~Koneksi internet yang lambat
+    =Kurangnya kontrol fisik atas media penyimpanan oleh pengguna
+    ~Biaya enkripsi yang tinggi
+    ~Jenis file yang disimpan
+}
+
+// Soal 25
+::D2Q25:: "Baselines" dalam Domain 2 merujuk pada... {
+    ~Batas maksimum keamanan
+    =Standar minimum perlindungan keamanan yang harus diterapkan
+    ~Laporan hasil audit
+    ~Gaji staf keamanan
+}
+
+// Soal 26
+::D2Q26:: Manakah yang merupakan kontrol terbaik untuk "Data in Transit"? {
+    ~Full Disk Encryption
+    =Transport Layer Security (TLS)
+    ~Degaussing
+    ~Klasifikasi data
+}
+
+// Soal 27
+::D2Q27:: Apa yang harus dilakukan terlebih dahulu sebelum membuang komputer lama perusahaan? {
+    ~Melepas kabel power
+    ~Menghapus stiker aset
+    =Melakukan sanitasi media penyimpanan (sanitization)
+    ~Menjualnya ke karyawan
+}
+
+// Soal 28
+::D2Q28:: Dalam GDPR, pihak yang menentukan "mengapa" dan "bagaimana" data pribadi diproses disebut... {
+    ~Data Processor
+    =Data Controller
+    ~Data Subject
+    ~Data Custodian
+}
+
+// Soal 29
+::D2Q29:: Apa kelemahan utama dari metode "Overwriting" (menimpa) data? {
+    ~Merusak drive secara fisik
+    ~Sangat cepat sehingga tidak akurat
+    =Tidak efektif pada media yang sudah rusak atau sektor tersembunyi
+    ~Membutuhkan perangkat keras khusus yang mahal
+}
+
+// Soal 30
+::D2Q30:: Klasifikasi data harus didasarkan pada... {
+    ~Ukuran file
+    =Nilai bagi organisasi dan dampak jika bocor
+    ~Nama pemilik data
+    ~Tanggal pembuatan data
+}
+
+// Soal 31
+::D2Q31:: Manakah dari berikut ini yang merupakan contoh "Data in Use"? {
+    ~Data dalam file .zip di hard drive
+    =Data yang sedang aktif diproses di RAM atau CPU
+    ~Data yang dikirim melalui email
+    ~Data dalam pita cadangan di gudang
+}
+
+// Soal 32
+::D2Q32:: Apa tujuan dari retensi data (data retention policy)? {
+    ~Menyimpan semua data selamanya
+    =Menjaga data selama diperlukan untuk kebutuhan bisnis atau hukum, lalu menghapusnya
+    ~Menghapus data segera setelah dibaca
+    ~Mengurangi bandwidth jaringan
+}
+
+// Soal 33
+::D2Q33:: Alat yang digunakan untuk menghapus data pada pita magnetik dengan menggunakan medan magnet kuat disebut... {
+    ~Drill
+    ~Shredder
+    =Degausser
+    ~Wiper
+}
+
+// Soal 34
+::D2Q34:: Kebijakan perlindungan aset yang paling efektif adalah yang menggunakan pendekatan... {
+    ~Single layer
+    =Defense in depth (berlapis)
+    ~Hanya teknis
+    ~Hanya administratif
+}
+
+// Soal 35
+::D2Q35:: Manakah dari berikut ini yang BUKAN merupakan bagian dari tanggung jawab Data Owner? {
+    ~Menentukan tingkat klasifikasi
+    ~Menyetujui permintaan akses
+    =Melakukan backup harian secara teknis
+    ~Melakukan review klasifikasi secara berkala
+}
+
+// Soal 36
+::D2Q36:: "Data Sanitization" adalah proses... {
+    ~Membersihkan debu dari server
+    =Menghapus data sedemikian rupa sehingga tidak dapat dipulihkan bahkan dengan alat forensik
+    ~Mengatur folder data agar rapi
+    ~Memindahkan data ke cloud
+}
+
+// Soal 37
+::D2Q37:: Manakah yang merupakan contoh "Data at Rest"? {
+    ~Chatting di aplikasi instan
+    ~Streaming video
+    =Database yang disimpan di Storage Area Network (SAN)
+    ~Pencarian di Google
+}
+
+// Soal 38
+::D2Q38:: Apa standar industri yang sering digunakan sebagai referensi untuk sanitasi media? {
+    ~ISO 9001
+    =NIST SP 800-88
+    ~PCI DSS
+    ~IEEE 802.11
+}
+
+// Soal 39
+::D2Q39:: Mengapa klasifikasi data militer berbeda dengan sektor swasta? {
+    ~Karena militer menggunakan komputer yang berbeda
+    =Karena fokus utama militer adalah keamanan nasional, sedangkan swasta adalah keunggulan kompetitif
+    ~Karena sektor swasta tidak memiliki data rahasia
+    ~Karena militer tidak menggunakan enkripsi
+}
+
+// Soal 40
+::D2Q40:: Apa konsekuensi utama dari kegagalan inventarisasi aset? {
+    ~Biaya listrik meningkat
+    =Aset yang tidak terdaftar tidak akan terlindungi (Shadow IT)
+    ~Kecepatan CPU menurun
+    ~Monitor menjadi cepat rusak
+}
+
+// Soal 41
+::D2Q41:: Manakah dari metode berikut yang paling tepat untuk menghancurkan data pada CD-R? {
+    ~Degaussing
+    ~Format tingkat tinggi
+    =Physical destruction (shredding)
+    ~Menghapus sesi terakhir
+}
+
+// Soal 42
+::D2Q42:: "Marking" data digital biasanya dilakukan dengan menggunakan... {
+    ~Spidol permanen
+    =Metadata atau header/footer di dalam dokumen
+    ~Label stiker di monitor
+    ~Menyebutkan klasifikasi di telepon
+}
+
+// Soal 43
+::D2Q43:: Apa peran utama dari Quality Assurance (QA) dalam perlindungan aset? {
+    ~Menulis kode program
+    =Memastikan bahwa kontrol dan proses memenuhi standar yang ditetapkan
+    ~Menghapus data lama
+    ~Membeli lisensi perangkat lunak
+}
+
+// Soal 44
+::D2Q44:: Istilah "Information Life Cycle" berakhir pada tahap... {
+    ~Archiving
+    =Destruction (Penghancuran)
+    ~Usage
+    ~Sharing
+}
+
+// Soal 45
+::D2Q45:: Apa yang dimaksud dengan "Pseudo-flaw"? {
+    ~Lubang keamanan asli yang belum ditemukan
+    =Lubang keamanan buatan untuk menjebak penyusup (honeypot)
+    ~Kesalahan penulisan kode
+    ~Kelemahan pada perangkat keras
+}
+
+// Soal 46
+::D2Q46:: Manakah yang lebih penting dalam manajemen aset: Hardware atau Software? {
+    ~Hardware karena lebih mahal
+    ~Software karena lebih mudah rusak
+    =Keduanya sama penting karena software berjalan di atas hardware dan mengolah data
+    ~Tidak ada yang penting
+}
+
+// Soal 47
+::D2Q47:: Klasifikasi data "Public" berarti data tersebut... {
+    ~Tidak memiliki nilai
+    =Dapat dibaca oleh siapa saja tanpa membahayakan organisasi
+    ~Hanya untuk karyawan internal
+    ~Harus dienkripsi sebelum dibuang
+}
+
+// Soal 48
+::D2Q48:: Apa risiko utama dari "Crypto-shredding"? {
+    ~Membutuhkan waktu yang sangat lama
+    =Kehilangan kunci enkripsi berarti data hilang selamanya (namun jika kunci bocor, data kembali terancam)
+    ~Dapat merusak sirkuit fisik drive
+    ~Hanya bisa dilakukan pada media magnetik
+}
+
+// Soal 49
+::D2Q49:: Standar yang mengatur keamanan data pemegang kartu kredit disebut... {
+    ~HIPAA
+    ~FERPA
+    =PCI DSS
+    ~FISMA
+}
+
+// Soal 50
+::D2Q50:: Mengapa SSD tidak bisa di-Degauss secara efektif? {
+    ~Karena SSD terlalu kecil
+    =Karena SSD menyimpan data dalam chip sirkuit terintegrasi, bukan media magnetik
+    ~Karena SSD memiliki enkripsi bawaan
+    ~Karena medan magnet merusak casing SSD
+}
+
+// Soal 51
+::D2Q51:: Apa tantangan utama dalam melakukan enkripsi pada database yang sangat besar? {
+    ~Kurangnya algoritma yang kuat
+    =Penurunan performa (latency) saat proses baca/tulis
+    ~Database tidak mendukung enkripsi
+    ~Ukuran file menjadi lebih kecil
+}
+
+// Soal 52
+::D2Q52:: "Crypto-shredding" adalah proses menghancurkan data dengan cara... {
+    ~Menghancurkan fisik chip memori
+    =Menghapus atau menghancurkan kunci enkripsi yang digunakan untuk melindungi data
+    ~Menimpa data dengan karakter acak berkali-kali
+    ~Mengirim data ke lubang hitam digital
+}
+
+// Soal 53
+::D2Q53:: Manakah dari berikut ini yang merupakan contoh kontrol administratif dalam perlindungan aset? {
+    ~Firewall
+    =Kebijakan retensi data
+    ~Enkripsi AES
+    ~Pagar listrik
+}
+
+// Soal 54
+::D2Q54:: Siapa yang bertanggung jawab untuk menentukan kebijakan akses bagi pengguna akhir? {
+    ~Data Custodian
+    ~Administrator Jaringan
+    =Pemilik Data (Data Owner)
+    ~Pihak Ketiga (Vendor)
+}
+
+// Soal 55
+::D2Q55:: "Data Sovereignty" merujuk pada... {
+    ~Hak perusahaan untuk memiliki data
+    =Data tunduk pada hukum negara di mana data tersebut disimpan secara fisik
+    ~Kedaulatan pengguna atas data pribadi mereka
+    ~Kemampuan data untuk dipindahkan antar negara
+}
+
+// Soal 56
+::D2Q56:: Manakah yang paling efektif untuk melindungi privasi dalam kumpulan data besar yang digunakan untuk riset? {
+    ~Enkripsi simetris
+    =Anonymization atau Pseudonymization
+    ~Backup mingguan
+    ~Audit log akses
+}
+
+// Soal 57
+::D2Q57:: Apa perbedaan antara "Deleting" dan "Purging"? {
+    ~Deleting menghapus secara fisik, Purging hanya menyembunyikan
+    =Deleting biasanya hanya menghapus indeks file, Purging memastikan data tidak dapat dipulihkan dengan alat forensik
+    ~Purging lebih cepat daripada Deleting
+    ~Tidak ada perbedaan teknis
+}
+
+// Soal 58
+::D2Q58:: Dalam klasifikasi data komersial, data yang digunakan secara internal namun tidak rahasia disebut... {
+    ~Public
+    =Internal Use Only / Private
+    ~Confidential
+    ~Secret
+}
+
+// Soal 59
+::D2Q59:: Apa risiko terbesar dari penyimpanan data di media portabel (USB/External HDD)? {
+    ~Kegagalan perangkat keras
+    =Kehilangan fisik atau pencurian perangkat
+    ~Virus komputer
+    ~Kecepatan transfer lambat
+}
+
+// Soal 60
+::D2Q60:: Perangkat lunak yang digunakan untuk mengelola dan memantau aset perangkat keras dalam jaringan disebut... {
+    ~DLP
+    ~IDS
+    =IT Asset Management (ITAM)
+    ~SIEM
+}
+
+// Soal 61
+::D2Q61:: Apa fungsi utama dari label fisik pada media cadangan (backup tapes)? {
+    ~Meningkatkan estetika gudang
+    =Memastikan klasifikasi dan instruksi penanganan terlihat jelas oleh petugas
+    ~Mencegah kerusakan magnetik
+    ~Mempercepat proses enkripsi
+}
+
+// Soal 62
+::D2Q62:: Manakah yang merupakan contoh "Data in Transit"? {
+    ~Data dalam format .docx di desktop
+    =Data yang dikirim melalui sesi SSH
+    ~Data dalam tabel SQL yang sedang tidak diakses
+    ~Data di dalam cache L1 prosesor
+}
+
+// Soal 63
+::D2Q63:: "Scoping" kontrol keamanan berarti... {
+    =Memilih kontrol yang hanya berlaku untuk jenis aset tertentu
+    ~Menghapus semua kontrol keamanan untuk efisiensi
+    ~Meningkatkan biaya kontrol untuk keamanan maksimum
+    ~Menggunakan kontrol yang sama untuk semua departemen
+}
+
+// Soal 64
+::D2Q64:: Mengapa "Data Retention" yang terlalu lama dianggap sebagai risiko? {
+    ~Membutuhkan lebih banyak ruang disk
+    =Meningkatkan kewajiban hukum dan risiko jika terjadi kebocoran data
+    ~Memperlambat jaringan
+    ~Membuat administrator bingung
+}
+
+// Soal 65
+::D2Q65:: Teknologi "Data Loss Prevention" (DLP) paling efektif untuk mencegah... {
+    ~Serangan DDoS
+    =Transfer data sensitif keluar organisasi secara tidak sah
+    ~Kegagalan catu daya
+    ~Kerusakan fisik hard drive
+}
+
+// Soal 66
+::D2Q66:: Apa peran "System Owner" dalam Domain 2? {
+    ~Menentukan klasifikasi informasi
+    =Bertanggung jawab atas operasional dan keamanan sistem yang memproses data
+    ~Hanya melakukan audit tahunan
+    ~Menyimpan kunci fisik pusat data
+}
+
+// Soal 67
+::D2Q67:: Klasifikasi data pemerintah yang jika bocor menyebabkan "kerusakan luar biasa" (exceptionally grave damage) adalah... {
+    ~Confidential
+    ~Secret
+    =Top Secret
+    ~Unclassified
+}
+
+// Soal 68
+::D2Q68:: Manakah dari berikut ini yang merupakan contoh aset tidak berwujud (intangible asset)? {
+    ~Server Rak
+    ~Kabel Fiber Optik
+    =Reputasi Perusahaan dan Kekayaan Intelektual
+    ~Laptop Karyawan
+}
+
+// Soal 69
+::D2Q69:: Apa yang dimaksud dengan "Data Minimization"? {
+    ~Mengompresi data menjadi ukuran kecil
+    =Hanya mengumpulkan data yang benar-benar diperlukan untuk tujuan tertentu
+    ~Menghapus data setiap 24 jam
+    ~Membatasi jumlah karakter dalam database
+}
+
+// Soal 70
+::D2Q70:: Manakah yang paling tepat untuk sanitasi media SSD? {
+    ~Degaussing
+    =ATA Secure Erase atau Physical Destruction
+    ~Single pass overwrite
+    ~High-level format
+}
+
+// Soal 71
+::D2Q71:: "Privacy Shield" adalah kerangka kerja yang pernah digunakan untuk transfer data antara... {
+    ~AS dan Tiongkok
+    =AS dan Uni Eropa
+    ~Inggris dan Australia
+    ~Kanada dan Meksiko
+}
+
+// Soal 72
+::D2Q72:: Apa perbedaan antara "Static Data Masking" dan "Dynamic Data Masking"? {
+    ~Static lebih cepat dari Dynamic
+    =Static mengubah data di penyimpanan, Dynamic mengubah data saat ditampilkan secara real-time
+    ~Dynamic hanya untuk data teks
+    ~Static tidak memerlukan enkripsi
+}
+
+// Soal 73
+::D2Q73:: Manakah dari berikut ini yang merupakan bagian dari "Sanitization"? {
+    ~Pemberian label
+    ~Klasifikasi
+    =Clearing, Purging, dan Destruction
+    ~Backup dan Restore
+}
+
+// Soal 74
+::D2Q74:: Apa tanggung jawab pengguna (user) terkait keamanan aset? {
+    ~Menentukan level enkripsi
+    =Mematuhi kebijakan penanganan data dan melaporkan insiden
+    ~Menghapus log audit
+    ~Melakukan konfigurasi router
+}
+
+// Soal 75
+::D2Q75:: Apa tujuan dari penggunaan "Watermarking" pada dokumen digital? {
+    ~Mempercepat download
+    =Melacak asal-usul dokumen dan membuktikan kepemilikan
+    ~Menghapus virus
+    ~Mengurangi ukuran file PDF
+}
+
+// Soal 76
+::D2Q76:: Standar NIST mana yang memberikan panduan untuk pemilihan kontrol keamanan? {
+    ~NIST SP 800-88
+    =NIST SP 800-53
+    ~NIST SP 800-37
+    ~NIST SP 800-30
+}
+
+// Soal 77
+::D2Q77:: "Curator" data bertanggung jawab untuk... {
+    ~Menentukan klasifikasi data
+    =Mengatur, mendeskripsikan, dan memelihara data agar dapat digunakan kembali dalam jangka panjang
+    ~Menghapus data tanpa izin
+    ~Hanya melakukan backup fisik
+}
+
+// Soal 78
+::D2Q78:: Manakah yang BUKAN merupakan alasan valid untuk retensi data? {
+    ~Kepatuhan regulasi (seperti SOX atau HIPAA)
+    ~Kebutuhan operasional bisnis
+    =Keinginan administrator untuk menyimpan semua riwayat chatting selamanya
+    ~Persyaratan litigasi hukum
+}
+
+// Soal 79
+::D2Q79:: Dalam metode enkripsi, "Key Management" mencakup hal berikut, KECUALI... {
+    ~Pembangkitan kunci
+    ~Penyimpanan kunci yang aman
+    =Publikasi kunci privat di internet
+    ~Penghancuran kunci yang sudah kedaluwarsa
+}
+
+// Soal 80
+::D2Q80:: Apa risiko utama jika data "Sensitive" tidak diberi label dengan benar? {
+    ~Data akan terhapus otomatis
+    =Data mungkin ditangani secara tidak tepat oleh staf yang tidak menyadari kerahasiaannya
+    ~Sistem akan berjalan lambat
+    ~Biaya lisensi database akan naik
+}
+
+// Soal 81
+::D2Q81:: Kontrol "Physical Locks" pada lemari penyimpanan backup tape termasuk kategori kontrol... {
+    ~Logical
+    =Physical
+    ~Administrative
+    ~Technical
+}
+
+// Soal 82
+::D2Q82:: Apa yang dimaksud dengan "Data Discovery"? {
+    ~Proses hacker mencari data
+    =Proses organisasi mengidentifikasi dan mengatalogkan data yang mereka miliki di seluruh jaringan
+    ~Menemukan kabel yang hilang
+    ~Membuat data baru
+}
+
+// Soal 83
+::D2Q83:: Manakah yang merupakan contoh "Personally Identifiable Information" (PII) sensitif? {
+    ~Nama depan saja
+    =Nomor rekening bank atau rekam medis
+    ~Alamat kantor umum
+    ~Warna favorit pengguna
+}
+
+// Soal 84
+::D2Q84:: Standar FIPS 140-2 berkaitan dengan... {
+    ~Keamanan fisik gedung
+    =Persyaratan keamanan untuk modul kriptografi
+    ~Protokol routing internet
+    ~Manajemen sumber daya manusia
+}
+
+// Soal 85
+::D2Q85:: Mengapa organisasi sering menggunakan "Internal" klasifikasi daripada "Unclassified"? {
+    ~Agar terlihat lebih keren
+    =Untuk menegaskan bahwa data tersebut milik perusahaan dan tidak boleh disebar luaskan tanpa izin
+    ~Karena hukum mewajibkannya
+    ~Untuk menghindari pajak
+}
+
+// Soal 86
+::D2Q86:: Teknik "Tokenization" bekerja dengan cara... {
+    ~Mengenkripsi seluruh database
+    =Mengganti data sensitif dengan nilai pengganti non-sensitif (token) yang tidak memiliki nilai intrinsik
+    ~Menghapus data asli secara permanen
+    ~Memberikan hadiah kepada pengguna
+}
+
+// Soal 87
+::D2Q87:: Apa fokus utama dari manajemen siklus hidup aset (Asset Lifecycle Management)? {
+    =Mengoptimalkan nilai dan keamanan aset dari perencanaan hingga pembuangan
+    ~Hanya membeli perangkat keras termurah
+    ~Memastikan semua karyawan memiliki dua laptop
+    ~Mengurangi penggunaan listrik
+}
+
+// Soal 88
+::D2Q88:: "Data Protection Officer" (DPO) adalah peran yang diwajibkan oleh... {
+    ~HIPAA
+    ~PCI DSS
+    =GDPR
+    ~Sarbanes-Oxley
+}
+
+// Soal 89
+::D2Q89:: Apa risiko keamanan dari "Shadow IT"? {
+    ~Terlalu banyak komputer di kantor
+    =Penggunaan sistem atau aset yang tidak diketahui atau tidak dikelola oleh departemen IT/Keamanan
+    ~Meningkatnya kecepatan internet
+    ~Karyawan bekerja lembur
+}
+
+// Soal 90
+::D2Q90:: Manakah yang merupakan media penyimpanan volatile? {
+    ~Hard Disk
+    ~DVD-ROM
+    =RAM (Random Access Memory)
+    ~Magnetic Tape
+}
+
+// Soal 91
+::D2Q91:: Apa tujuan dari "Data Classification Policy"? {
+    ~Membatasi jumlah data yang dibuat
+    =Memberikan kerangka kerja bagi karyawan untuk mengkategorikan data secara konsisten
+    ~Menetapkan harga jual data ke pihak ketiga
+    ~Menghilangkan kebutuhan akan enkripsi
+}
+
+// Soal 92
+::D2Q92:: Proses memindahkan data lama ke media penyimpanan yang lebih murah untuk penyimpanan jangka panjang disebut... {
+    ~Sanitization
+    =Archiving
+    ~Purging
+    ~Clearing
+}
+
+// Soal 93
+::D2Q93:: Apa risiko utama dari penggunaan Cloud Backup tanpa enkripsi sisi klien (client-side encryption)? {
+    ~Backup tidak akan pernah selesai
+    =Penyedia cloud dapat mengakses data atau data terancam jika cloud dibobol
+    ~Biaya penyimpanan akan membengkak
+    ~Data akan terduplikasi secara otomatis
+}
+
+// Soal 94
+::D2Q94:: Standar ISO yang spesifik membahas kontrol keamanan informasi adalah... {
+    ~ISO 9001
+    ~ISO 14001
+    =ISO/IEC 27002
+    ~ISO 31000
+}
+
+// Soal 95
+::D2Q95:: "Data Dictionary" membantu keamanan aset dengan cara... {
+    ~Mengenkripsi kolom tabel
+    =Menyediakan metadata yang menjelaskan struktur, definisi, dan penggunaan data
+    ~Menghapus baris yang kosong
+    ~Mencegah serangan SQL Injection secara langsung
+}
+
+// Soal 96
+::D2Q96:: Manakah yang merupakan metode penghancuran fisik media yang paling ekstrem? {
+    ~Degaussing
+    =Incineration (Pembakaran)
+    ~Formatting
+    ~Deleting
+}
+
+// Soal 97
+::D2Q97:: Siapa yang bertanggung jawab jika terjadi kebocoran data akibat kesalahan konfigurasi teknis oleh staf IT? {
+    ~Staf IT tersebut secara pribadi
+    ~Vendor server
+    =Manajemen Senior (Ultimate responsibility) dan Data Owner
+    ~Hanya pengguna akhir
+}
+
+// Soal 98
+::D2Q98:: "Availability" dalam Domain 2 memastikan bahwa aset... {
+    ~Hanya dapat dibaca oleh orang yang berwenang
+    ~Tidak dapat diubah oleh siapa pun
+    =Dapat diakses dan digunakan oleh pihak berwenang saat dibutuhkan
+    ~Selalu dienkripsi dengan kunci 512-bit
+}
+
+// Soal 99
+::D2Q99:: "Information Rights Management" (IRM) bertujuan untuk... {
+    ~Memberikan hak asasi manusia kepada robot
+    =Menerapkan kontrol akses pada level dokumen (siapa yang bisa cetak, edit, atau teruskan email)
+    ~Menghitung jumlah file dalam folder
+    ~Mempercepat booting Windows
+}
+
+// Soal 100
+::D2Q100:: Apa langkah terakhir dalam proses decommissioning (penonaktifan) sebuah server? {
+    ~Mematikan kabel daya
+    ~Menghapus entry DNS
+    =Memastikan semua media penyimpanan telah disanitasi atau dihancurkan sesuai kebijakan
+    ~Memberikan server tersebut ke departemen lain tanpa pembersihan
+}

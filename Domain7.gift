@@ -1,0 +1,800 @@
+// Soal 1
+::D7Q1:: Apa prioritas utama dalam fase "Preparation" pada rencana respon insiden? {
+    ~Menghapus virus dari server.
+    =Membentuk tim insiden (CSIRT) dan menyiapkan alat serta prosedur sebelum serangan terjadi.
+    ~Menghukum karyawan yang lalai.
+    ~Mematikan seluruh jaringan kantor.
+}
+
+// Soal 2
+::D7Q2:: Dalam hukum digital, "Chain of Custody" sangat penting untuk... {
+    ~Menghitung biaya pemulihan data.
+    =Mendokumentasikan penanganan bukti sejak ditemukan hingga dipresentasikan di pengadilan guna menjaga integritasnya.
+    ~Mempercepat proses pengiriman email.
+    ~Menghapus jejak penyerang di sistem.
+}
+
+// Soal 3
+::D7Q3:: Apa tujuan dari "Configuration Management"? {
+    ~Membeli perangkat keras terbaru setiap bulan.
+    =Memastikan bahwa sistem dikonfigurasi secara konsisten dan perubahan terdokumentasi serta disetujui.
+    ~Menyembunyikan alamat IP server dari admin.
+    ~Meningkatkan konsumsi listrik di ruang data.
+}
+
+// Soal 4
+::D7Q4:: "Egress Filtering" adalah kontrol keamanan yang memantau lalu lintas yang... {
+    ~Masuk ke jaringan dari internet.
+    =Keluar dari jaringan internal menuju internet.
+    ~Berpindah antar komputer di dalam satu ruangan.
+    ~Hanya dilakukan di malam hari.
+}
+
+// Soal 5
+::D7Q5:: Manakah dari berikut ini yang merupakan contoh kontrol keamanan "Detective" di operasional? {
+    ~Gembok pada pintu masuk.
+    =Review log sistem dan penggunaan IDS.
+    ~Kebijakan penggunaan internet.
+    ~Firewall yang memblokir port 80.
+}
+
+// Soal 6
+::D7Q6:: Apa yang dimaksud dengan "Cold Site" dalam pemulihan bencana? {
+    ~Ruangan yang sudah memiliki server yang siap menyalin data secara real-time.
+    =Fasilitas cadangan yang memiliki daya listrik dan pendingin, tetapi tidak memiliki perangkat keras yang terpasang.
+    ~Gudang yang berisi es untuk mendinginkan server.
+    ~Server cadangan yang sudah menyala (standby).
+}
+
+// Soal 7
+::D7Q7:: "Warm Site" dalam konteks Business Continuity Planning (BCP) adalah... {
+    ~Fasilitas yang sama sekali kosong.
+    =Fasilitas yang memiliki infrastruktur dasar dan beberapa perangkat keras, tetapi data terbaru perlu dipulihkan terlebih dahulu.
+    ~Pusat data yang suhunya selalu di atas 30 derajat.
+    ~Kantor pusat yang sedang direnovasi.
+}
+
+// Soal 8
+::D7Q8:: Apa perbedaan utama antara "Disaster Recovery" (DR) dan "Business Continuity" (BC)? {
+    ~DR fokus pada bisnis, BC fokus pada teknologi.
+    =DR fokus pada pemulihan infrastruktur IT, BC fokus pada menjaga operasional bisnis tetap berjalan selama dan setelah gangguan.
+    ~Keduanya sama saja.
+    ~BC hanya dilakukan jika terjadi kebakaran.
+}
+
+// Soal 9
+::D7Q9:: Dalam forensik komputer, langkah pertama setelah mengamankan lokasi kejadian adalah... {
+    ~Menghidupkan komputer target.
+    =Mengambil citra (imaging) atau copy dari media penyimpanan secara bit-by-bit (forensic image).
+    ~Menghapus semua file sementara (temporary files).
+    ~Memformat hard drive agar bersih.
+}
+
+// Soal 10
+::D7Q10:: "Least Privilege" dalam operasional berarti memberikan hak akses... {
+    ~Maksimal agar user tidak sering menghubungi IT.
+    =Minimum yang diperlukan hanya untuk menjalankan fungsi pekerjaan yang ditentukan.
+    ~Hanya kepada manajer senior.
+    ~Hanya selama masa percobaan karyawan.
+}
+
+// Soal 11
+::D7Q11:: Apa tujuan dari "Patch Management"? {
+    ~Menambah fitur baru ke aplikasi.
+    =Memperbaiki kerentanan keamanan dan bug fungsional dalam perangkat lunak secara teratur.
+    ~Menghapus perangkat lunak yang tidak berbayar.
+    ~Meningkatkan resolusi layar monitor.
+}
+
+// Soal 12
+::D7Q12:: Manakah dari berikut ini yang merupakan ancaman "Inside Threat"? {
+    ~Hacker dari luar negeri.
+    =Karyawan atau kontraktor internal yang menyalahgunakan hak akses mereka.
+    ~Botnet yang menyerang website perusahaan.
+    ~Bencana alam seperti gempa bumi.
+}
+
+// Soal 13
+::D7Q13:: "Mean Time Between Failures" (MTBF) mengukur... {
+    ~Waktu yang dibutuhkan untuk memperbaiki perangkat yang rusak.
+    =Rata-rata waktu operasional perangkat sebelum mengalami kegagalan.
+    ~Jumlah kegagalan dalam satu jam.
+    ~Kecepatan admin dalam merespon tiket.
+}
+
+// Soal 14
+::D7Q14:: Apa itu "Honey Net"? {
+    ~Jaringan Wi-Fi gratis untuk tamu.
+    =Jaringan yang berisi beberapa honey pot untuk menarik dan memantau aktivitas penyerang.
+    ~Sistem penyimpanan cloud yang sangat aman.
+    ~Program untuk mencuri password.
+}
+
+// Soal 15
+::D7Q15:: Dalam manajemen perubahan (Change Management), siapa yang bertanggung jawab untuk menyetujui perubahan berisiko tinggi? {
+    ~Karyawan magang.
+    =Change Advisory Board (CAB) atau manajer terkait.
+    ~Customer service.
+    ~Petugas keamanan fisik.
+}
+
+// Soal 16
+::D7Q16:: Apa tujuan dari "Ingress Filtering"? {
+    ~Memeriksa data yang keluar dari perusahaan.
+    =Memeriksa dan menyaring paket yang masuk ke jaringan untuk mencegah spoofing atau serangan dari luar.
+    ~Menghitung jumlah pengunjung website.
+    ~Mempercepat proses login user.
+}
+
+// Soal 17
+::D7Q17:: Manakah yang merupakan contoh "Administrative" control dalam operasional? {
+    ~Firewall.
+    =Prosedur orientasi karyawan dan pemeriksaan latar belakang.
+    ~CCTV.
+    ~Antivirus.
+}
+
+// Soal 18
+::D7Q18:: "Incident Response" fase "Containment" bertujuan untuk... {
+    ~Mencari pelaku serangan.
+    =Membatasi penyebaran serangan agar tidak merusak sistem lain lebih lanjut.
+    ~Memulihkan data dari backup.
+    ~Menulis laporan akhir untuk manajemen.
+}
+
+// Soal 19
+::D7Q19:: Apa yang dimaksud dengan "Salami Attack"? {
+    ~Serangan yang menggunakan virus berbentuk makanan.
+    =Serangan yang melakukan banyak pencurian kecil (seperti pembulatan uang) yang tidak terasa, namun terakumulasi menjadi besar.
+    ~Serangan brute force massal.
+    ~Serangan yang mematikan server secara perlahan.
+}
+
+// Soal 20
+::D7Q20:: "Clipping Level" dalam monitoring keamanan digunakan untuk... {
+    ~Menghapus log yang sudah tua.
+    =Menentukan ambang batas aktivitas normal sebelum alarm atau peringatan dipicu (mencegah false alarm berlebih).
+    ~Memotong kabel jaringan yang tidak terpakai.
+    ~Membatasi jumlah karakter password.
+}
+
+// Soal 21
+::D7Q21:: Apa itu "Need-to-Know"? {
+    ~Keinginan karyawan untuk tahu gosip kantor.
+    =Prinsip bahwa akses ke data hanya diberikan jika informasi tersebut diperlukan untuk menjalankan tugas spesifik.
+    ~Daftar pertanyaan untuk ujian sertifikasi.
+    ~Kebijakan untuk membagikan password kepada rekan satu tim.
+}
+
+// Soal 22
+::D7Q22:: Dalam Business Impact Analysis (BIA), MTD (Maximum Tolerable Downtime) adalah... {
+    ~Waktu tercepat untuk memperbaiki server.
+    =Waktu maksimum suatu proses bisnis dapat berhenti sebelum organisasi mengalami kerusakan permanen.
+    ~Jumlah uang yang hilang setiap menit.
+    ~Lama waktu yang dibutuhkan untuk melakukan backup data.
+}
+
+// Soal 23
+::D7Q23:: "Differential Backup" menyalin data yang... {
+    ~Hanya data yang baru dibuat hari ini.
+    =Semua file yang telah berubah sejak "Full Backup" terakhir dilakukan.
+    ~Hanya file yang berubah sejak backup terakhir (baik full maupun incremental).
+    ~Seluruh isi hard drive setiap saat.
+}
+
+// Soal 24
+::D7Q24:: Apa keuntungan utama dari "Incremental Backup"? {
+    ~Paling mudah untuk dipulihkan (restore).
+    =Membutuhkan waktu backup yang paling singkat dan ruang penyimpanan yang paling sedikit.
+    ~Tidak memerlukan kaset (tape) backup.
+    ~Otomatis menghapus virus dari file.
+}
+
+// Soal 25
+::D7Q25:: "Data Remanence" adalah masalah keamanan yang berkaitan dengan... {
+    ~Data yang dikirim melalui email.
+    =Sisa data yang masih tertinggal di media penyimpanan setelah file dihapus secara normal.
+    ~Kecepatan baca/tulis hard drive.
+    ~Jumlah file duplikat di server.
+}
+
+// Soal 26
+::D7Q26:: Manakah metode penghapusan data yang paling aman untuk media magnetik yang akan dibuang? {
+    ~Menghapus file ke Recycle Bin.
+    =Degaussing (menghilangkan medan magnet) atau penghancuran fisik (shredding).
+    ~Melakukan format cepat (quick format).
+    ~Mengganti nama semua file menjadi "kosong".
+}
+
+// Soal 27
+::D7Q27:: Apa peran "Security Operations Center" (SOC)? {
+    ~Menjual perangkat lunak keamanan.
+    =Unit terpusat yang memantau, mendeteksi, dan merespon insiden keamanan secara real-time.
+    ~Tempat penyimpanan kabel jaringan cadangan.
+    ~Mengatur jadwal libur tim IT.
+}
+
+// Soal 28
+::D7Q28:: Dalam investigasi forensik, media penyimpanan asli harus... {
+    ~Digunakan untuk menjalankan tes serangan.
+    =Diberi label, disegel, dan tidak boleh diubah (selalu bekerja pada salinan image-nya).
+    ~Dibuang segera setelah data disalin.
+    ~Dibagikan kepada semua anggota tim investigasi.
+}
+
+// Soal 29
+::D7Q29:: Apa yang dimaksud dengan "Entrapment"? {
+    ~Menyebarkan honey pot secara legal.
+    =Tindakan ilegal yang membujuk seseorang untuk melakukan kejahatan yang sebenarnya tidak ingin mereka lakukan.
+    ~Memasang jebakan tikus di ruang server.
+    ~Mengunci pintu ruang server dari luar.
+}
+
+// Soal 30
+::D7Q30:: Manakah dari berikut ini yang merupakan contoh "Physical" control dalam operasional? {
+    ~Instruksi firewall.
+    =Penggunaan lencana identitas (ID badges) dan pagar.
+    ~Pelatihan kesadaran phishing.
+    ~Manajemen kunci enkripsi.
+}
+
+// Soal 31
+::D7Q31:: "Recovery Point Objective" (RPO) berkaitan dengan... {
+    ~Lama waktu pemulihan sistem.
+    =Jumlah data maksimum yang boleh hilang (dinyatakan dalam waktu, misal: data 4 jam terakhir).
+    ~Lokasi gedung cadangan.
+    ~Jumlah staf yang diperlukan untuk pemulihan.
+}
+
+// Soal 32
+::D7Q32:: Apa fungsi dari "Asset Inventory" dalam operasional keamanan? {
+    ~Menjual barang bekas kantor.
+    =Mengetahui apa saja yang harus dilindungi (perangkat keras, perangkat lunak, data) agar kontrol keamanan tepat sasaran.
+    ~Menghitung total kekayaan perusahaan.
+    ~Mencatat alamat rumah karyawan.
+}
+
+// Soal 33
+::D7Q33:: "Vulnerability Management" berbeda dengan "Patch Management" karena... {
+    ~Vulnerability Management hanya untuk server Windows.
+    =Vulnerability Management mencakup proses identifikasi dan penilaian risiko secara luas, sedangkan Patch Management adalah salah satu cara memperbaikinya.
+    ~Patch Management lebih mahal harganya.
+    ~Vulnerability Management dilakukan secara manual saja.
+}
+
+// Soal 34
+::D7Q34:: Apa itu "Social Engineering" dalam operasional harian? {
+    ~Membangun jaringan pertemanan di kantor.
+    =Manipulasi psikologis terhadap orang agar mereka memberikan informasi rahasia atau melakukan tindakan tertentu.
+    ~Mengatur meja kantor agar terlihat rapi.
+    ~Mengadakan acara makan malam perusahaan.
+}
+
+// Soal 35
+::D7Q35:: "Separation of Duties" (Pemisahan Tugas) diterapkan untuk... {
+    ~Mempercepat penyelesaian pekerjaan.
+    =Mengurangi risiko kecurangan atau kesalahan dengan memastikan satu orang tidak memiliki kendali penuh atas proses sensitif.
+    ~Memberikan pekerjaan yang sama kepada semua orang.
+    ~Menghilangkan kebutuhan akan manajer.
+}
+
+// Soal 36
+::D7Q36:: Apa yang dimaksud dengan "Dual Control"? {
+    ~Menggunakan dua mouse pada satu komputer.
+    =Memerlukan kehadiran atau persetujuan dua orang secara bersamaan untuk melakukan tugas yang sangat kritis.
+    ~Memiliki dua administrator sistem yang bekerja bergantian.
+    ~Memasang dua antivirus pada satu server.
+}
+
+// Soal 37
+::D7Q37:: Dalam krisis, "Hot Site" adalah pilihan pemulihan yang... {
+    ~Paling murah biaya per bulannya.
+    =Paling cepat untuk diaktifkan karena sudah memiliki perangkat keras dan data terbaru (mirroring).
+    ~Paling jauh lokasinya dari kantor pusat.
+    ~Hanya digunakan untuk menyimpan dokumen kertas.
+}
+
+// Soal 38
+::D7Q38:: "Shoulder Surfing" adalah teknik pencurian informasi dengan cara... {
+    ~Menggunakan kamera drone dari kejauhan.
+    =Melihat langsung melalui bahu seseorang saat mereka memasukkan password atau data sensitif.
+    ~Menyadap sinyal Wi-Fi.
+    ~Menebak password berdasarkan tanggal lahir.
+}
+
+// Soal 39
+::D7Q39:: Apa itu "White Noise" dalam keamanan fisik/akustik? {
+    ~Suara teriakan di ruang server.
+    =Sinyal suara acak yang digunakan untuk menutupi percakapan rahasia agar tidak dapat disadap.
+    ~Suara kipas server yang sangat kencang.
+    ~Pesan peringatan yang muncul di layar monitor.
+}
+
+// Soal 40
+::D7Q40:: "Remote Wiping" adalah fitur keamanan yang memungkinkan... {
+    ~Membersihkan debu server dari jarak jauh.
+    =Menghapus seluruh data pada perangkat mobile yang hilang atau dicuri melalui perintah jarak jauh.
+    ~Menginstal software baru tanpa menyentuh komputer.
+    ~Mengubah password BIOS dari internet.
+}
+
+// Soal 41
+::D7Q41:: Manakah dari berikut ini yang merupakan indikator dari serangan "Phishing"? {
+    ~Email dari teman lama yang menyapa.
+    =Email dengan bahasa yang mendesak, tautan yang mencurigakan, dan pengirim yang alamatnya tidak resmi.
+    ~Sistem operasi yang meminta update rutin.
+    ~Koneksi internet yang tiba-tiba menjadi sangat cepat.
+}
+
+// Soal 42
+::D7Q42:: "Business Continuity Plan" (BCP) harus diuji... {
+    ~Hanya satu kali saat baru dibuat.
+    =Secara berkala (misal setahun sekali) untuk memastikan rencana tetap relevan dan efektif.
+    ~Hanya setelah terjadi kebakaran besar.
+    ~Hanya oleh departemen IT saja.
+}
+
+// Soal 43
+::D7Q43:: Apa peran "Custodian" dalam manajemen data? {
+    ~Menentukan tingkat klasifikasi data (rahasia/publik).
+    =Menjalankan perlindungan teknis harian, seperti melakukan backup dan menjaga integritas data sesuai arahan pemilik (Owner).
+    ~Mengambil keputusan bisnis berdasarkan data.
+    ~Menjual data kepada pihak luar.
+}
+
+// Soal 44
+::D7Q44:: "Dumpster Diving" merujuk pada... {
+    ~Berenang di tempat pembuangan sampah.
+    =Mencari informasi sensitif (seperti laporan cetak atau password) di tempat sampah fisik organisasi.
+    ~Mengunduh file sampah dari internet.
+    ~Menghapus file log yang sudah tidak berguna.
+}
+
+// Soal 45
+::D7Q45:: Apa itu "Privilege Escalation"? {
+    ~Mendapatkan promosi jabatan secara legal.
+    =Tindakan mengeksploitasi bug atau celah untuk mendapatkan hak akses yang lebih tinggi (seperti akses admin) dari akun biasa.
+    ~Meningkatkan kecepatan prosesor komputer.
+    ~Memberikan akses tamu kepada teman.
+}
+
+// Soal 46
+::D7Q46:: Manakah yang merupakan contoh "Corrective" control? {
+    ~Pagar tinggi.
+    =Pemulihan data dari backup setelah serangan ransomware.
+    ~Instruksi "Dilarang Masuk".
+    ~Pemindaian sidik jari.
+}
+
+// Soal 47
+::D7Q47:: "Shadow IT" adalah istilah untuk... {
+    ~Departemen IT yang bekerja di malam hari.
+    =Penggunaan perangkat keras atau perangkat lunak di dalam organisasi tanpa persetujuan atau sepengetahuan departemen IT resmi.
+    ~Teknologi yang sudah usang dan tidak terpakai.
+    ~Tim hacker bayaran perusahaan.
+}
+
+// Soal 48
+::D7Q48:: Apa fungsi dari "Service Level Agreement" (SLA)? {
+    ~Mendokumentasikan password admin.
+    =Perjanjian formal antara penyedia layanan dan pelanggan mengenai tingkat layanan yang diharapkan (misal: uptime 99.9%).
+    ~Menentukan warna seragam teknisi IT.
+    ~Daftar menu di kantin perusahaan.
+}
+
+// Soal 49
+::D7Q49:: "Whaling" adalah jenis serangan phishing yang menargetkan... {
+    ~Karyawan magang.
+    =Eksekutif tingkat tinggi (seperti CEO atau CFO) karena memiliki akses ke informasi paling berharga.
+    ~Pelanggan baru perusahaan.
+    ~Situs web pemerintah.
+}
+
+// Soal 50
+::D7Q50:: Langkah terakhir dalam "Change Management" adalah... {
+    ~Melakukan perubahan secepat mungkin.
+    =Review pasca-implementasi dan penutupan tiket perubahan untuk memastikan semuanya berjalan lancar.
+    ~Menghapus semua dokumentasi lama.
+    ~Mematikan sistem untuk selamanya.
+}
+
+// Soal 51
+::D7Q51:: Apa yang dimaksud dengan "Security Baselining"? {
+    ~Menghapus semua file di hard drive.
+    =Proses menentukan standar minimum keamanan yang harus dipenuhi oleh setiap sistem sebelum digunakan.
+    ~Menghitung jumlah kabel di bawah lantai.
+    ~Mengukur kecepatan mengetik admin.
+}
+
+// Soal 52
+::D7Q52:: Manakah dari berikut ini yang merupakan contoh "Physical Asset Management"? {
+    ~Mengatur izin folder.
+    =Pemberian label barcode pada laptop perusahaan dan pencatatan lokasinya.
+    ~Mengenkripsi database.
+    ~Membuat kebijakan password.
+}
+
+// Soal 53
+::D7Q53:: "Job Rotation" membantu mengurangi risiko keamanan dengan cara... {
+    ~Meningkatkan gaji karyawan secara berkala.
+    =Mencegah satu orang memiliki kendali eksklusif dalam waktu lama sehingga potensi kecurangan lebih mudah terdeteksi.
+    ~Mengurangi beban kerja karyawan.
+    ~Meniadakan kebutuhan akan backup data.
+}
+
+// Soal 54
+::D7Q54:: Apa itu "E-Discovery" (Electronic Discovery)? {
+    ~Mencari diskon barang elektronik di internet.
+    =Proses mencari, mengidentifikasi, dan mengumpulkan informasi elektronik (ESI) untuk kepentingan hukum/litigasi.
+    ~Menemukan alamat IP yang hilang.
+    ~Mengunduh perangkat lunak bajakan.
+}
+
+// Soal 55
+::D7Q55:: Dalam pemulihan bencana, "Reciprocal Agreement" adalah... {
+    ~Perjanjian untuk saling meminjamkan uang.
+    =Perjanjian antara dua organisasi untuk saling menyediakan fasilitas cadangan jika salah satu mengalami bencana.
+    ~Kontrak dengan perusahaan asuransi.
+    ~Kebijakan untuk tidak saling menyerang antar perusahaan.
+}
+
+// Soal 56
+::D7Q56:: "Sandboxing" digunakan dalam operasional untuk... {
+    ~Tempat bermain karyawan saat istirahat.
+    =Menjalankan file atau aplikasi yang mencurigakan di lingkungan terisolasi agar tidak merusak sistem utama.
+    ~Menyimpan cadangan data di dalam pasir.
+    ~Meningkatkan kecepatan loading aplikasi.
+}
+
+// Soal 57
+::D7Q57:: Apa fungsi dari "Write Blocker" dalam investigasi forensik? {
+    ~Mencegah orang menulis di kertas.
+    =Menjamin bahwa tidak ada data yang tertulis atau berubah pada media asli saat sedang diperiksa.
+    ~Memblokir keyboard agar tidak bisa digunakan.
+    ~Menghapus virus secara otomatis saat disk dihubungkan.
+}
+
+// Soal 58
+::D7Q58:: "Honeytoken" adalah... {
+    ~Mata uang digital untuk hacker.
+    =Data palsu (seperti akun user atau entri database) yang dibuat hanya untuk memantau jika ada akses tidak sah.
+    ~Kabel jaringan berwarna emas.
+    ~Hadiah bagi karyawan yang menemukan bug.
+}
+
+// Soal 59
+::D7Q59:: Apa tujuan dari "Mandatory Vacations" (Cuti Wajib) dari perspektif keamanan? {
+    ~Agar karyawan tidak stres.
+    =Memberikan kesempatan bagi organisasi untuk memeriksa aktivitas karyawan tersebut saat mereka tidak ada (deteksi kecurangan).
+    ~Menghemat biaya listrik kantor.
+    ~Mengurangi jumlah email yang masuk.
+}
+
+// Soal 60
+::D7Q60:: Manakah dari berikut ini yang merupakan contoh "Personnel Security"? {
+    ~Memasang firewall terbaru.
+    =Melakukan pemeriksaan latar belakang (Background Check) pada calon karyawan.
+    ~Mengenkripsi lalu lintas Wi-Fi.
+    ~Menutup port USB pada komputer.
+}
+
+// Soal 61
+::D7Q61:: "Zero Trust" model dalam operasional jaringan berarti... {
+    ~Tidak percaya pada siapapun, termasuk CEO.
+    =Asumsi bahwa ancaman ada di mana-mana, sehingga setiap permintaan akses harus diverifikasi secara ketat tanpa memandang lokasi asal.
+    ~Menghapus semua koneksi internet.
+    ~Hanya menggunakan perangkat keras buatan sendiri.
+}
+
+// Soal 62
+::D7Q62:: Apa yang dimaksud dengan "Sliding Window" dalam manajemen log? {
+    ~Jendela yang bisa digeser di ruang server.
+    =Metode retensi di mana log lama dihapus secara otomatis setelah mencapai periode waktu tertentu (misal: simpan hanya 90 hari terakhir).
+    ~Tampilan dashboard yang bisa bergerak.
+    ~Mengirim log ke server berbeda setiap hari.
+}
+
+// Soal 63
+::D7Q63:: "Tailgating" atau "Piggybacking" adalah serangan fisik di mana... {
+    ~Seseorang mencuri kabel di parkiran.
+    =Seseorang mengikuti orang yang berwenang melewati pintu masuk tanpa melakukan otentikasi sendiri.
+    ~Seseorang memanjat pagar kantor.
+    ~Seseorang merusak kunci pintu dengan palu.
+}
+
+// Soal 64
+::D7Q64:: Apa peran "Emergency Response Team" (ERT)? {
+    ~Memperbaiki bug di aplikasi.
+    =Menangani ancaman langsung terhadap jiwa, properti, dan lingkungan (seperti kebakaran atau kebocoran gas).
+    ~Mengatur password admin yang lupa.
+    ~Memasang update Windows.
+}
+
+// Soal 65
+::D7Q65:: "Dark Data" adalah... {
+    ~Data milik hacker.
+    =Data yang dikumpulkan organisasi tetapi tidak digunakan untuk tujuan apa pun dan sering kali tidak terkelola keamanannya.
+    ~Data yang dienkripsi dengan kunci yang hilang.
+    ~Data yang hanya bisa dibaca di malam hari.
+}
+
+// Soal 66
+::D7Q66:: Manakah metode "Sanitization" media yang paling tepat untuk SSD (Solid State Drive)? {
+    ~Degaussing.
+    =Crypto-erase atau penghancuran fisik (shredding), karena metode magnetik tidak efektif pada SSD.
+    ~Menghapus file secara manual.
+    ~Melakukan defragmentasi.
+}
+
+// Soal 67
+::D7Q67:: "Inband Management" menggunakan... {
+    ~Jalur satelit khusus.
+    =Jaringan produksi yang sama dengan lalu lintas data normal untuk mengelola perangkat.
+    ~Kabel telepon kuno.
+    ~Koneksi Bluetooth jarak dekat.
+}
+
+// Soal 68
+::D7Q68:: Apa risiko utama dari "Legacy Systems" dalam operasional? {
+    ~Harganya menjadi sangat mahal.
+    =Sering kali tidak lagi menerima update keamanan (unpatched) sehingga sangat rentan terhadap serangan baru.
+    ~Ukurannya terlalu besar untuk rak server.
+    ~Warnanya tidak lagi sesuai dengan standar kantor.
+}
+
+// Soal 69
+::D7Q69:: "Security Information and Event Management" (SIEM) membantu operasional dengan cara... {
+    ~Menghapus virus secara otomatis.
+    =Melakukan korelasi log dari berbagai perangkat untuk mendeteksi pola serangan yang kompleks.
+    ~Mengatur gaji tim keamanan.
+    ~Menyediakan backup data otomatis.
+}
+
+// Soal 70
+::D7Q70:: Apa itu "Post-Mortem Review" setelah sebuah insiden? {
+    ~Proses otopsi jenazah.
+    =Pertemuan untuk menganalisis apa yang terjadi selama insiden dan bagaimana meningkatkan respon di masa depan (Lessons Learned).
+    ~Menghapus semua bukti serangan.
+    ~Mencari siapa yang harus disalahkan secara publik.
+}
+
+// Soal 71
+::D7Q71:: "Media Off-siting" berarti... {
+    ~Membuang kaset backup ke tempat sampah.
+    =Menyimpan salinan backup di lokasi fisik yang berbeda dari pusat data utama untuk perlindungan terhadap bencana lokal.
+    ~Memasang iklan di media massa.
+    ~Menggunakan media sosial untuk backup.
+}
+
+// Soal 72
+::D7Q72:: Apa fungsi dari "RAID 1"? {
+    ~Meningkatkan kapasitas penyimpanan hingga dua kali lipat.
+    =Menyediakan redundansi dengan melakukan mirroring (menyalin data yang sama ke dua disk secara identik).
+    ~Mempercepat booting komputer.
+    ~Menghapus data yang berulang secara otomatis.
+}
+
+// Soal 73
+::D7Q73:: "Pretexting" dalam social engineering adalah... {
+    ~Mengirim pesan teks ke banyak orang.
+    =Membuat skenario palsu (kebohongan yang meyakinkan) untuk memancing korban memberikan informasi atau akses.
+    ~Menebak password berdasarkan kamus.
+    ~Menyadap pembicaraan telepon.
+}
+
+// Soal 74
+::D7Q74:: Manakah yang merupakan contoh "Vulnerability"? {
+    ~Hacker yang ingin mencuri data.
+    =Software yang belum di-patch atau port yang terbuka secara tidak sengaja.
+    ~Kebakaran di ruang server.
+    ~Karyawan yang sedang marah.
+}
+
+// Soal 75
+::D7Q75:: "Downtime" yang direncanakan (Planned Downtime) biasanya dilakukan untuk... {
+    ~Memberikan waktu istirahat bagi server.
+    =Melakukan pemeliharaan sistem, upgrade hardware, atau instalasi patch keamanan.
+    ~Mengelabui hacker agar mereka bingung.
+    ~Menghemat biaya internet mingguan.
+}
+
+// Soal 76
+::D7Q76:: Apa itu "Business Impact Analysis" (BIA)? {
+    ~Cara untuk meningkatkan laba perusahaan.
+    =Proses mengidentifikasi proses bisnis kritis dan menentukan dampak jika terjadi gangguan pada proses tersebut.
+    ~Daftar harga semua perangkat IT.
+    ~Survei kepuasan pelanggan.
+}
+
+// Soal 77
+::D7Q77:: "Electronic Vaulting" adalah metode... {
+    ~Menyimpan uang elektronik di bank.
+    =Mengirimkan data backup secara elektronik ke lokasi jarak jauh (remote site) secara berkala melalui jalur komunikasi.
+    ~Mengunci laptop di dalam brankas besi.
+    ~Menghapus data sensitif secara permanen.
+}
+
+// Soal 78
+::D7Q78:: Apa perbedaan antara "Full Backup" dan "Incremental Backup"? {
+    ~Full Backup lebih cepat prosesnya.
+    =Full Backup menyalin semua data, Incremental hanya menyalin data yang berubah sejak backup terakhir.
+    ~Incremental Backup tidak memerlukan media penyimpanan.
+    ~Full Backup hanya dilakukan setahun sekali.
+}
+
+// Soal 79
+::D7Q79:: "MTTR" (Mean Time to Repair) mengukur... {
+    ~Berapa lama server bisa menyala tanpa rusak.
+    =Rata-rata waktu yang dibutuhkan untuk memperbaiki sistem atau komponen setelah terjadi kegagalan.
+    ~Kecepatan koneksi internet saat perbaikan.
+    ~Jumlah orang yang dibutuhkan untuk memperbaiki kabel.
+}
+
+// Soal 80
+::D7Q80:: Manakah dari berikut ini yang merupakan contoh "Anti-malware" behavior-based? {
+    ~Hanya mencari virus yang ada di daftar signature.
+    =Mendeteksi ancaman berdasarkan aktivitas mencurigakan (seperti aplikasi yang mencoba mengenkripsi banyak file sekaligus).
+    ~Menghapus semua file .exe di komputer.
+    ~Meminta konfirmasi user setiap kali membuka browser.
+}
+
+// Soal 81
+::D7Q81:: "Physical Access Log" mencatat... {
+    ~Siapa saja yang login ke website.
+    =Waktu dan identitas orang yang masuk ke area sensitif seperti pusat data (data center).
+    ~Daftar situs web yang dibuka karyawan.
+    ~Jumlah printer yang digunakan setiap hari.
+}
+
+// Soal 82
+::D7Q82:: Apa itu "Faraday Cage"? {
+    ~Kandang hewan peliharaan admin.
+    =Ruangan atau pelindung yang memblokir medan elektromagnetik eksternal untuk mencegah penyadapan atau gangguan.
+    ~Sistem pendingin server terbaru.
+    ~Ruangan yang sangat gelap agar hacker tidak bisa melihat.
+}
+
+// Soal 83
+::D7Q83:: "System Hardening" melibatkan tindakan... {
+    ~Memukul casing komputer agar kuat.
+    =Menghapus layanan, protokol, dan aplikasi yang tidak diperlukan untuk mengurangi attack surface.
+    ~Mengganti komponen plastik dengan besi.
+    ~Memasang baut yang lebih kuat pada rak server.
+}
+
+// Soal 84
+::D7Q84:: Manakah yang merupakan contoh "Countermeasure" terhadap serangan brute force? {
+    ~Memasang antivirus.
+    =Menerapkan kebijakan lockout (penguncian akun) setelah 5 kali kegagalan login.
+    ~Mengganti kabel LAN.
+    ~Meningkatkan kapasitas bandwidth.
+}
+
+// Soal 85
+::D7Q85:: "Remote Journaling" adalah... {
+    ~Menulis buku harian di cloud.
+    =Proses mengirimkan log transaksi database secara real-time ke lokasi remote untuk meminimalkan kehilangan data.
+    ~Membaca log dari jarak jauh menggunakan SSH.
+    ~Menghapus log lama dari jarak jauh.
+}
+
+// Soal 86
+::D7Q86:: Apa itu "Checklist Test" dalam Business Continuity? {
+    ~Ujian tertulis bagi staf IT.
+    =Tahap awal pengujian di mana salinan rencana didistribusikan ke manajer departemen untuk ditinjau dan dicek kelengkapannya.
+    ~Menghitung jumlah komputer di gudang.
+    ~Daftar belanja perangkat baru.
+}
+
+// Soal 87
+::D7Q87:: "Vishing" adalah singkatan dari... {
+    ~Virtual Phishing.
+    =Voice Phishing (serangan phishing yang dilakukan melalui panggilan telepon atau pesan suara).
+    ~Visual Phishing.
+    ~Video Phishing.
+}
+
+// Soal 88
+::D7Q88:: Apa fungsi dari "UPS" (Uninterruptible Power Supply)? {
+    ~Meningkatkan tegangan listrik agar server lebih cepat.
+    =Menyediakan daya listrik cadangan sementara agar sistem bisa dimatikan secara aman saat terjadi pemadaman listrik.
+    ~Menghapus virus dari arus listrik.
+    ~Mengatur suhu ruangan agar tetap dingin.
+}
+
+// Soal 89
+::D7Q89:: "Watering Hole Attack" menargetkan... {
+    ~Mesin pendingin air di kantor.
+    =Situs web yang sering dikunjungi oleh kelompok target tertentu dengan menanamkan malware di situs tersebut.
+    ~Karyawan yang sedang haus.
+    ~Sistem pengairan di gedung pusat data.
+}
+
+// Soal 90
+::D7Q90:: Manakah dari berikut ini yang merupakan contoh "Digital Forensic Tool"? {
+    ~Microsoft Word.
+    =EnCase atau FTK (Forensic Toolkit).
+    ~Adobe Photoshop.
+    ~Google Chrome.
+}
+
+// Soal 91
+::D7Q91:: "Privacy Shield" (atau penggantinya) berkaitan dengan... {
+    ~Casing laptop yang sangat kuat.
+    =Kerangka kerja untuk transfer data pribadi antara Uni Eropa dan Amerika Serikat secara legal.
+    ~Pelindung layar monitor agar tidak bisa dilihat dari samping.
+    ~Enkripsi folder pribadi di Windows.
+}
+
+// Soal 92
+::D7Q92:: Apa itu "Heuristic Analysis" pada sistem deteksi ancaman? {
+    ~Menganalisis kode secara manual baris demi baris.
+    =Teknik mendeteksi ancaman baru (yang belum ada signature-nya) berdasarkan kesamaan karakteristik dengan ancaman lama.
+    ~Menghitung probabilitas serangan menggunakan rumus matematika.
+    ~Menanyakan pendapat pakar keamanan.
+}
+
+// Soal 93
+::D7Q93:: "Asset Lifecycle Management" mencakup tahap... {
+    ~Pembelian dan pembuangan saja.
+    =Perencanaan, akuisisi, pengoperasian/pemeliharaan, dan penghapusan/pembuangan yang aman.
+    ~Hanya perbaikan saat rusak.
+    ~Hanya saat barang sedang digunakan.
+}
+
+// Soal 94
+::D7Q94:: Apa kegunaan utama dari "Change Log"? {
+    ~Mencatat daftar hadir karyawan.
+    =Menyediakan rekam jejak historis tentang apa yang diubah, siapa yang mengubah, dan kapan perubahan itu dilakukan pada sistem.
+    ~Menyimpan password yang lama.
+    ~Menulis ide-ide baru untuk masa depan.
+}
+
+// Soal 95
+::D7Q95:: "Interception" dalam hukum komunikasi sering kali memerlukan... {
+    ~Izin dari departemen IT.
+    =Surat perintah pengadilan (warrant) atau dasar hukum yang sah.
+    ~Kabel yang sangat panjang.
+    ~Password admin target.
+}
+
+// Soal 96
+::D7Q96:: Apa risiko dari "Single Point of Failure" (SPOF)? {
+    ~Membuat sistem menjadi terlalu murah.
+    =Kegagalan pada satu komponen tunggal dapat menyebabkan seluruh sistem atau operasional berhenti berfungsi.
+    ~Hanya satu orang yang tahu cara login.
+    ~Hanya satu printer yang berfungsi.
+}
+
+// Soal 97
+::D7Q97:: "Data Sovereignty" merujuk pada... {
+    ~Data yang dimiliki oleh raja.
+    =Prinsip bahwa data tunduk pada hukum negara tempat data tersebut disimpan secara fisik.
+    ~Kekuasaan pemilik data untuk menghapus apa pun.
+    ~Kecepatan transfer data antar negara.
+}
+
+// Soal 98
+::D7Q98:: "Bailment" dalam aspek hukum operasional adalah... {
+    ~Membayar uang jaminan untuk keluar dari penjara.
+    =Penyerahan barang (seperti server atau data) kepada pihak lain untuk tujuan tertentu dengan janji akan dikembalikan.
+    ~Menjual aset perusahaan yang sudah lama.
+    ~Menyewa gedung untuk pusat data.
+}
+
+// Soal 99
+::D7Q99:: Apa yang dimaksud dengan "Security Patch"? {
+    ~Stiker keamanan yang ditempel di laptop.
+    =Pembaruan perangkat lunak yang dirancang khusus untuk memperbaiki kerentanan keamanan yang telah ditemukan.
+    ~Alat untuk menambal kabel yang bocor.
+    ~Software untuk mempercepat booting.
+}
+
+// Soal 100
+::D7Q100:: Dalam fase "Recovery" pada respon insiden, fokus utamanya adalah... {
+    ~Menghukum penyerang.
+    =Mengembalikan sistem ke kondisi operasional normal dan memverifikasi bahwa sistem sudah bersih dari ancaman.
+    ~Membuat laporan untuk media massa.
+    ~Membeli asuransi baru.
+}
+

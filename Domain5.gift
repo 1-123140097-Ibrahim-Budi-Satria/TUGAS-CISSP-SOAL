@@ -1,0 +1,799 @@
+// Soal 1
+::D5Q1:: Apa perbedaan utama antara Identifikasi dan Otentikasi? {
+    ~Identifikasi adalah pembuktian identitas, Otentikasi adalah klaim identitas.
+    =Identifikasi adalah klaim identitas (siapa Anda), Otentikasi adalah pembuktian klaim tersebut (benar itu Anda).
+    ~Tidak ada perbedaan, keduanya merujuk pada login.
+    ~Otentikasi selalu terjadi sebelum identifikasi.
+}
+
+// Soal 2
+::D5Q2:: Manakah dari berikut ini yang merupakan contoh otentikasi "Something You Have"? {
+    ~Kata sandi (Password)
+    =Token perangkat keras (Hardware token) atau Smart card
+    ~Sidik jari (Fingerprint)
+    ~PIN
+}
+
+// Soal 3
+::D5Q3:: Apa yang dimaksud dengan Multi-Factor Authentication (MFA)? {
+    ~Menggunakan dua kata sandi yang berbeda.
+    =Menggunakan dua atau lebih faktor dari kategori otentikasi yang berbeda (Have, Know, Are).
+    ~Login ke beberapa aplikasi sekaligus.
+    ~Menggunakan sidik jari dari kedua tangan.
+}
+
+// Soal 4
+::D5Q4:: Dalam biometrik, apa yang dimaksud dengan "False Acceptance Rate" (FAR)? {
+    ~Sistem menolak pengguna yang sah.
+    =Sistem menerima pengguna yang tidak sah (penyusup).
+    ~Sistem gagal membaca sidik jari.
+    ~Waktu yang dibutuhkan untuk verifikasi.
+}
+
+// Soal 5
+::D5Q5:: Titik di mana nilai FAR dan FRR bertemu pada sistem biometrik disebut... {
+    ~Intersection Point
+    =Crossover Error Rate (CER) atau Equal Error Rate (EER)
+    ~Optimal Security Point
+    ~Zero Error Margin
+}
+
+// Soal 6
+::D5Q6:: Manakah dari berikut ini yang merupakan contoh otentikasi "Something You Are"? {
+    ~Nama ibu kandung
+    ~Alamat email
+    =Pemindaian iris mata (Iris scan)
+    ~Sertifikat digital
+}
+
+// Soal 7
+::D5Q7:: Apa keuntungan utama dari Single Sign-On (SSO)? {
+    ~Meningkatkan kekuatan kata sandi secara otomatis.
+    =Pengguna hanya perlu mengingat satu set kredensial untuk banyak sistem.
+    ~Menghilangkan kebutuhan akan enkripsi.
+    ~Mencegah serangan virus.
+}
+
+// Soal 8
+::D5Q8:: Protokol mana yang sering digunakan untuk otentikasi dan otorisasi terpusat di jaringan Windows? {
+    ~RADIUS
+    ~LDAP
+    =Kerberos
+    ~TACACS+
+}
+
+// Soal 9
+::D5Q9:: Dalam Kerberos, apa fungsi dari KDC (Key Distribution Center)? {
+    ~Menyimpan file backup.
+    =Bertindak sebagai pihak ketiga tepercaya yang menerbitkan tiket otentikasi.
+    ~Menghapus virus di jaringan.
+    ~Mengatur alamat IP.
+}
+
+// Soal 10
+::D5Q10:: "Type II Error" dalam biometrik merujuk pada... {
+    ~False Rejection Rate (FRR)
+    =False Acceptance Rate (FAR)
+    ~Sistem mati total
+    ~Kesalahan input data
+}
+
+// Soal 11
+::D5Q11:: Apa perbedaan antara Role-Based Access Control (RBAC) dan Rule-Based Access Control (RBAC)? {
+    ~Keduanya sama saja.
+    =Role-Based berdasarkan jabatan/peran, Rule-Based berdasarkan kondisi (seperti waktu atau lokasi).
+    ~Rule-Based hanya untuk firewall.
+    ~Role-Based lebih tidak aman daripada Rule-Based.
+}
+
+// Soal 12
+::D5Q12:: Manakah dari berikut ini yang merupakan contoh kontrol akses "Discretionary" (DAC)? {
+    ~Sistem militer dengan label rahasia.
+    =Pemilik file menentukan siapa yang boleh membaca atau mengedit file tersebut.
+    ~Akses yang diberikan berdasarkan departemen secara otomatis.
+    ~Akses yang hanya diberikan pada jam kerja.
+}
+
+// Soal 13
+::D5Q13:: "Mandatory Access Control" (MAC) biasanya digunakan di lingkungan yang... {
+    ~Komersial biasa.
+    =Sangat aman dan terstruktur, seperti militer atau intelijen.
+    ~Warnet.
+    ~Sekolah dasar.
+}
+
+// Soal 14
+::D5Q14:: Apa itu "Provisioning" dalam siklus hidup IAM? {
+    ~Menghapus akun pengguna yang sudah keluar.
+    =Proses pembuatan, pengubahan, dan pemberian hak akses ke akun pengguna.
+    ~Melakukan audit bulanan.
+    ~Membeli lisensi software.
+}
+
+// Soal 15
+::D5Q15:: Prinsip "Least Privilege" berarti... {
+    ~Memberikan akses sebanyak mungkin agar user produktif.
+    =Memberikan hanya hak akses minimum yang diperlukan untuk menjalankan tugas pekerjaan.
+    ~Memberikan akses admin kepada semua manajer.
+    ~Menghapus semua akses internet.
+}
+
+// Soal 16
+::D5Q16:: "Separation of Duties" (SoD) bertujuan untuk mencegah... {
+    ~Sistem menjadi lambat.
+    =Penipuan dan penyalahgunaan kekuasaan dengan membagi tugas sensitif kepada lebih dari satu orang.
+    ~Karyawan lembur.
+    ~Penggunaan printer secara berlebihan.
+}
+
+// Soal 17
+::D5Q17:: Protokol mana yang digunakan untuk pertukaran data identitas antara penyedia identitas (IdP) dan penyedia layanan (SP) di web? {
+    ~Kerberos
+    =SAML (Security Assertion Markup Language)
+    ~RADIUS
+    ~SSH
+}
+
+// Soal 18
+::D5Q18:: Apa itu "Privileged Access Management" (PAM)? {
+    ~Manajemen akun media sosial perusahaan.
+    =Keamanan khusus untuk mengelola dan memantau akun dengan hak akses tinggi (seperti root atau admin).
+    ~Daftar gaji karyawan senior.
+    ~Sistem parkir khusus direktur.
+}
+
+// Soal 19
+::D5Q19:: Manakah dari berikut ini yang merupakan contoh "Something You Do"? {
+    ~Tanda tangan fisik.
+    =Pola mengetik (Keystroke dynamics).
+    ~Mengingat PIN.
+    ~Memegang kunci fisik.
+}
+
+// Soal 20
+::D5Q20:: Apa yang dimaksud dengan "Account Creep" atau "Privilege Creep"? {
+    ~Akun yang tidak pernah digunakan.
+    =Akumulasi hak akses yang berlebihan saat pengguna pindah peran tanpa hak akses lama dicabut.
+    ~Akun yang diretas oleh hacker.
+    ~Proses penghapusan akun secara massal.
+}
+
+// Soal 21
+::D5Q21:: Protokol RADIUS digunakan untuk... {
+    ~Mengenkripsi hard drive.
+    =Otentikasi, otorisasi, dan akuntansi (AAA) untuk pengguna remote atau jaringan.
+    ~Mencetak dokumen secara nirkabel.
+    ~Mempercepat booting server.
+}
+
+// Soal 22
+::D5Q22:: Apa perbedaan utama antara RADIUS dan TACACS+? {
+    ~RADIUS lebih aman dari TACACS+.
+    =TACACS+ mengenkripsi seluruh paket, sedangkan RADIUS hanya mengenkripsi kata sandi.
+    ~RADIUS dikembangkan oleh Cisco.
+    ~TACACS+ hanya digunakan untuk Wi-Fi.
+}
+
+// Soal 23
+::D5Q23:: "OAUTH 2.0" adalah protokol yang digunakan terutama untuk... {
+    ~Mengenkripsi email.
+    =Otorisasi (mengizinkan satu aplikasi mengakses data aplikasi lain atas nama pengguna).
+    ~Menghapus log audit.
+    ~Mengatur kecepatan download.
+}
+
+// Soal 24
+::D5Q24:: Apa peran "Identity Provider" (IdP)? {
+    ~Menyediakan layanan hosting web.
+    =Sistem yang membuat, memelihara, dan mengelola informasi identitas serta mengautentikasi pengguna.
+    ~Menjual kartu identitas fisik.
+    ~Memasang kabel jaringan.
+}
+
+// Soal 25
+::D5Q25:: Manakah dari kontrol akses berikut yang paling fleksibel? {
+    ~MAC
+    =DAC
+    ~RBAC
+    ~Rule-Based AC
+}
+
+// Soal 26
+::D5Q26:: "Attribute-Based Access Control" (ABAC) memberikan akses berdasarkan... {
+    ~Hanya nama pengguna.
+    =Kombinasi atribut subjek, objek, lingkungan, dan aksi.
+    ~Hanya jabatan pengguna.
+    ~Hanya lokasi GPS.
+}
+
+// Soal 27
+::D5Q27:: Apa itu "Federated Identity Management"? {
+    ~Sistem identitas untuk pemerintah federal saja.
+    =Memungkinkan penggunaan identitas yang sama di lintas batas organisasi yang berbeda.
+    ~Menghapus identitas pengguna secara permanen.
+    ~Menggunakan satu password untuk semua orang di kantor.
+}
+
+// Soal 28
+::D5Q28:: Manakah dari berikut ini yang merupakan kerentanan utama "Knowledge-based Authentication" (seperti pertanyaan keamanan)? {
+    ~Terlalu sulit diingat.
+    =Jawabannya sering kali mudah ditemukan melalui riset media sosial (social engineering).
+    ~Membutuhkan perangkat keras tambahan.
+    ~Sangat mahal biayanya.
+}
+
+// Soal 29
+::D5Q29:: Apa fungsi "Access Review" secara berkala? {
+    ~Menambah jumlah pengguna baru.
+    =Memastikan hak akses pengguna masih relevan dengan tugas pekerjaan mereka saat ini.
+    ~Melihat foto profil pengguna.
+    ~Mengubah skema warna dashboard.
+}
+
+// Soal 30
+::D5Q30:: Dalam Kerberos, apa itu "Ticket Granting Ticket" (TGT)? {
+    ~Tiket untuk makan di kantin.
+    =Tiket awal yang membuktikan identitas pengguna dan digunakan untuk meminta tiket layanan lainnya.
+    ~Daftar semua password di jaringan.
+    ~Program untuk meretas server.
+}
+
+// Soal 31
+::D5Q31:: "Identity as a Service" (IDaaS) merujuk pada... {
+    ~Pembuatan KTP online.
+    =Layanan manajemen identitas dan akses berbasis cloud.
+    ~Menyewakan identitas palsu.
+    ~Sistem absensi wajah.
+}
+
+// Soal 32
+::D5Q32:: Apa yang dimaksud dengan "Otorisasi"? {
+    ~Menentukan siapa Anda.
+    =Menentukan apa yang boleh Anda lakukan atau akses setelah Anda terotentikasi.
+    ~Mencatat semua aktivitas Anda di log.
+    ~Mereset password yang lupa.
+}
+
+// Soal 33
+::D5Q33:: Serangan "Pass-the-Hash" menargetkan... {
+    ~Database situs web publik.
+    =Sistem otentikasi (seperti NTLM) dengan menggunakan hash password tanpa perlu tahu plaintext-nya.
+    ~Password yang sangat pendek.
+    ~Pengguna yang tidak menggunakan MFA.
+}
+
+// Soal 34
+::D5Q34:: Manakah dari berikut ini yang merupakan karakteristik biometrik "Iris Scan"? {
+    ~Sangat tidak akurat.
+    =Sangat akurat karena pola iris mata manusia unik dan stabil sepanjang hidup.
+    ~Memerlukan kontak fisik dengan sensor.
+    ~Mudah dipalsukan dengan foto biasa.
+}
+
+// Soal 35
+::D5Q35:: "Account Deprovisioning" adalah proses... {
+    ~Memberikan bonus kepada karyawan.
+    =Pencabutan hak akses dan penghapusan/penonaktifan akun saat pengguna keluar dari organisasi.
+    ~Mencari akun yang hilang.
+    ~Menambah memori server.
+}
+
+// Soal 36
+::D5Q36:: Apa itu "Access Matrix"? {
+    ~Film tentang keamanan siber.
+    =Tabel yang menunjukkan hubungan antara subjek (user) dan objek (file/aset) serta hak aksesnya.
+    ~Daftar semua alamat IP di jaringan.
+    ~Sistem untuk mengenkripsi password.
+}
+
+// Soal 37
+::D5Q37:: Manakah dari protokol berikut yang merupakan standar terbuka untuk otentikasi ringan berbasis HTTP? {
+    ~Kerberos
+    =OpenID Connect
+    ~SAML 1.0
+    ~LDAP
+}
+
+// Soal 38
+::D5Q38:: Apa risiko utama dari penggunaan "Shared Accounts" (akun bersama)? {
+    ~Biaya lisensi menjadi mahal.
+    =Kehilangan akuntabilitas (tidak tahu siapa sebenarnya yang melakukan tindakan tertentu).
+    ~Password menjadi terlalu sulit.
+    ~Akun akan terkunci secara otomatis.
+}
+
+// Soal 39
+::D5Q39:: Sistem biometrik yang mengukur bentuk tangan secara keseluruhan disebut... {
+    ~Fingerprint.
+    =Hand Geometry.
+    ~Retina Scan.
+    ~Facial Recognition.
+}
+
+// Soal 40
+::D4Q40:: "Context-aware Authentication" mempertimbangkan faktor apa dalam menilai risiko login? {
+    ~Hanya password.
+    =Lokasi, waktu, jenis perangkat, dan perilaku pengguna.
+    ~Hanya nama ibu kandung.
+    ~Hanya kecepatan mengetik.
+}
+
+// Soal 41
+::D5Q41:: Apa itu "Just-in-Time" (JIT) provisioning? {
+    ~Memberikan akses 1 jam sebelum dibutuhkan.
+    =Membuat akun dan memberikan hak akses secara otomatis tepat saat pengguna mencoba masuk pertama kali.
+    ~Menghapus akun yang sudah lama.
+    ~Proses backup data setiap jam.
+}
+
+// Soal 42
+::D5Q42:: "Two-Person Control" dalam IAM berarti... {
+    ~Dua orang menggunakan satu komputer.
+    =Dua orang harus berkolaborasi untuk menyelesaikan satu tindakan sensitif (seperti membuka brankas).
+    ~Satu orang mengawasi orang lain bekerja.
+    ~Dua orang memiliki password yang sama.
+}
+
+// Soal 43
+::D5Q43:: Manakah dari berikut ini yang merupakan contoh kontrol akses "Physical"? {
+    ~Firewall.
+    =Pintu mantrap dan sensor biometrik di pintu masuk.
+    ~Daftar izin file NTFS.
+    ~Kebijakan kata sandi.
+}
+
+// Soal 44
+::D5Q44:: Apa kegunaan utama dari "Audit Logs" dalam IAM? {
+    ~Untuk mempercepat akses sistem.
+    =Menyediakan bukti akuntabilitas tentang siapa yang melakukan apa dan kapan.
+    ~Untuk menghapus data lama.
+    ~Untuk membantu user yang lupa password.
+}
+
+// Soal 45
+::D5Q45:: "CAPTCHA" digunakan untuk membedakan antara... {
+    ~Admin dan User biasa.
+    =Manusia dan skrip otomatis (bot).
+    ~Karyawan tetap dan kontraktor.
+    ~Sistem Windows dan Linux.
+}
+
+// Soal 46
+::D5Q46:: Manakah yang lebih aman untuk otentikasi: Token berbasis waktu (TOTP) atau SMS OTP? {
+    ~SMS OTP karena lebih populer.
+    =TOTP karena tidak rentan terhadap serangan SIM swapping atau intersepsi sinyal seluler.
+    ~Keduanya memiliki tingkat keamanan yang sama.
+    ~SMS OTP tidak memerlukan koneksi internet.
+}
+
+// Soal 47
+::D5Q47:: "Hybrid IAM" adalah strategi yang menggabungkan... {
+    ~Password dan biometrik.
+    =Manajemen identitas lokal (on-premise) dan cloud.
+    ~Manajer dan staf IT.
+    ~Sistem lama dan sistem baru.
+}
+
+// Soal 48
+::D5Q48:: Apa yang dimaksud dengan "Self-Service Password Reset" (SSPR)? {
+    ~Admin mereset password untuk dirinya sendiri.
+    =Fitur yang memungkinkan pengguna mereset password mereka sendiri secara aman tanpa bantuan IT helpdesk.
+    ~Sistem yang mengganti password setiap hari.
+    ~Menghapus kebutuhan akan password.
+}
+
+// Soal 49
+::D5Q49:: "Mandatory Access Control" (MAC) membuat keputusan akses berdasarkan... {
+    ~Keinginan pemilik data.
+    =Label keamanan pada objek dan tingkat kepercayaan (clearance) pada subjek.
+    ~Jabatan fungsional dalam perusahaan.
+    ~Alamat IP perangkat.
+}
+
+// Soal 50
+::D5Q50:: Apa langkah pertama dalam siklus hidup manajemen identitas? {
+    ~Otentikasi.
+    =Pendaftaran (Registration) dan Identifikasi.
+    ~Pemberian hak akses (Authorization).
+    ~Penghapusan akun (Deprovisioning).
+}
+
+// Soal 51
+::D5Q51:: Apa yang dimaksud dengan "Entitlement" dalam konteks IAM? {
+    ~Gaji bulanan karyawan.
+    =Kumpulan hak akses dan privilese yang diberikan kepada entitas (user atau sistem).
+    ~Proses pendaftaran akun baru.
+    ~Sertifikat digital untuk enkripsi.
+}
+
+// Soal 52
+::D5Q52:: "FIDO2" (Fast Identity Online) bertujuan untuk menyediakan otentikasi yang... {
+    ~Menggunakan password yang lebih panjang.
+    =Bebas password (passwordless) menggunakan kriptografi kunci publik dan biometrik.
+    ~Hanya bisa digunakan di jaringan lokal.
+    ~Memerlukan pengiriman kode via SMS.
+}
+
+// Soal 53
+::D5Q53:: Manakah dari berikut ini yang merupakan contoh serangan "Credential Stuffing"? {
+    ~Menebak password secara acak.
+    =Menggunakan pasangan username/password yang bocor dari satu situs untuk mencoba login di situs lain.
+    ~Menyadap kabel jaringan untuk mencuri hash.
+    ~Mengirim email palsu untuk mencuri data bank.
+}
+
+// Soal 54
+::D5Q54:: "Federated Identity" menggunakan konsep "Trust Relationship" antara... {
+    ~Dua komputer dalam satu ruangan.
+    =Identity Provider (IdP) dan Service Provider (SP).
+    ~Karyawan dan Manajer IT.
+    ~Antivirus dan Sistem Operasi.
+}
+
+// Soal 55
+::D5Q55:: Apa peran utama dari "Directory Service" (seperti Active Directory atau LDAP)? {
+    ~Mengedit foto profil karyawan.
+    =Menyediakan repositori terpusat untuk menyimpan dan mengelola informasi identitas serta sumber daya jaringan.
+    ~Mempercepat koneksi internet.
+    ~Menghapus file sampah di server.
+}
+
+// Soal 56
+::D5Q56:: Manakah dari faktor biometrik berikut yang paling sulit dipalsukan? {
+    ~Tanda tangan.
+    ~Suara.
+    =Pola pembuluh darah (Vein pattern).
+    ~Wajah.
+}
+
+// Soal 57
+::D5Q57:: "Identity Propagation" dalam arsitektur microservices berarti... {
+    ~Menghapus identitas pengguna.
+    =Meneruskan identitas pengguna yang sudah terverifikasi dari satu layanan ke layanan lainnya (misal lewat JWT).
+    ~Menggandakan akun pengguna secara ilegal.
+    ~Mengubah nama pengguna setiap jam.
+}
+
+// Soal 58
+::D5Q58:: Apa fungsi dari "Access Review Attestation"? {
+    ~Memberikan bonus akses kepada user.
+    =Proses di mana manajer atau pemilik data secara formal mengonfirmasi bahwa hak akses user masih diperlukan.
+    ~Membuat sertifikat digital baru.
+    ~Menghapus log akses yang lama.
+}
+
+// Soal 59
+::D5Q59:: Manakah dari berikut ini yang merupakan kontrol akses "Temporal"? {
+    ~Akses berdasarkan sidik jari.
+    =Akses yang hanya diberikan pada jam kerja tertentu (Time-of-day restrictions).
+    ~Akses berdasarkan lokasi GPS.
+    ~Akses yang memerlukan dua orang sekaligus.
+}
+
+// Soal 60
+::D5Q60:: Apa yang dimaksud dengan "Broken Access Control" dalam keamanan web? {
+    ~Server database yang mati.
+    =Kegagalan dalam menegakkan kebijakan akses sehingga user bisa mengakses data di luar izinnya.
+    ~Kabel LAN yang putus.
+    ~Layar monitor yang pecah.
+}
+
+// Soal 61
+::D5Q61:: Protokol "SCIM" (System for Cross-domain Identity Management) digunakan untuk... {
+    ~Mengirim email rahasia.
+    =Otomatisasi pertukaran informasi identitas pengguna antar domain atau aplikasi cloud.
+    ~Memantau suhu ruangan server.
+    ~Enkripsi lalu lintas Wi-Fi.
+}
+
+// Soal 62
+::D5Q62:: "Service Account" adalah jenis akun yang digunakan oleh... {
+    ~Petugas kebersihan kantor.
+    =Aplikasi atau layanan otomatis untuk berinteraksi dengan sistem lain tanpa intervensi manusia.
+    ~Pengguna tamu di lobi.
+    ~Manajer senior untuk akses darurat.
+}
+
+// Soal 63
+::D5Q63:: Apa perbedaan antara "Identification" dan "Authorization"? {
+    ~Keduanya memiliki arti yang sama.
+    =Identification adalah siapa Anda, Authorization adalah apa yang boleh Anda lakukan.
+    ~Authorization terjadi sebelum Identification.
+    ~Identification memerlukan password, Authorization tidak.
+}
+
+// Soal 64
+::D5Q64:: Manakah yang merupakan contoh "Logical Access Control"? {
+    ~Pagar kawat berduri.
+    =Password, ACL, dan enkripsi.
+    ~Satpam di pintu masuk.
+    ~Kunci pintu fisik.
+}
+
+// Soal 65
+::D5Q65:: "Biometric Throughput Rate" merujuk pada... {
+    ~Kecepatan hacker meretas biometrik.
+    =Jumlah pengguna yang dapat diproses oleh sistem biometrik dalam jangka waktu tertentu.
+    ~Ukuran file sidik jari di database.
+    ~Berapa kali user gagal login.
+}
+
+// Soal 66
+::D5Q66:: Apa risiko utama dari "Default Admin Accounts" (seperti 'admin' atau 'root')? {
+    ~Membuat sistem berjalan lambat.
+    =Menjadi target utama serangan brute force karena username-nya sudah pasti diketahui.
+    ~Menghapus file log secara otomatis.
+    ~Meningkatkan biaya listrik server.
+}
+
+// Soal 67
+::D5Q67:: "Claims-based Identity" bekerja dengan cara... {
+    ~Meminta password setiap 5 menit.
+    =Menggunakan token yang berisi pernyataan (claims) tentang pengguna yang ditandatangani secara digital.
+    ~Mencatat semua keluhan pengguna ke database.
+    ~Menggunakan kunci fisik untuk login ke cloud.
+}
+
+// Soal 68
+::D5Q68:: Manakah dari berikut ini yang merupakan contoh otentikasi "Somewhere You Are"? {
+    ~Nama kota kelahiran.
+    =Geofencing atau alamat IP yang membatasi akses hanya dari lokasi geografis tertentu.
+    ~Foto rumah pengguna.
+    ~Nomor telepon rumah.
+}
+
+// Soal 69
+::D5Q69:: "Directory Traversal" adalah serangan yang bertujuan untuk... {
+    ~Menghapus direktori sistem.
+    =Mengakses file atau folder di luar root direktori web yang seharusnya tidak bisa diakses.
+    ~Mempercepat pencarian file.
+    ~Membuat folder baru secara massal.
+}
+
+// Soal 70
+::D5Q70:: Apa peran "Registration Authority" (RA) dalam PKI? {
+    ~Menerbitkan sertifikat secara langsung.
+    =Memverifikasi identitas entitas sebelum diteruskan ke Certificate Authority (CA).
+    ~Menghapus kunci privat yang hilang.
+    ~Menyimpan cadangan data.
+}
+
+// Soal 71
+::D5Q71:: "Password Vaulting" atau "Password Manager" membantu keamanan dengan cara... {
+    ~Menghilangkan kebutuhan akan password.
+    =Memungkinkan penggunaan password yang kompleks dan unik untuk setiap situs tanpa harus menghafalnya.
+    ~Mengirim password ke polisi secara otomatis.
+    ~Mengenkripsi seluruh layar monitor.
+}
+
+// Soal 72
+::D5Q72:: Apa itu "Ghost Account"? {
+    ~Akun yang dibuat oleh hacker.
+    =Akun milik karyawan yang sudah keluar namun belum dinonaktifkan.
+    ~Akun yang tidak memiliki password.
+    ~Akun yang hanya aktif di malam hari.
+}
+
+// Soal 73
+::D5Q73:: Manakah dari berikut ini yang merupakan protokol AAA yang lebih modern dan menggantikan RADIUS dalam beberapa kasus? {
+    ~LDAP
+    =Diameter
+    ~SAML
+    ~HTTP
+}
+
+// Soal 74
+::D5Q74:: "Provisioning Workflow" biasanya mencakup tahap... {
+    ~Hanya pembuatan akun.
+    =Permintaan, persetujuan manajer, dan pembuatan akun secara teknis.
+    ~Hanya penghapusan akun.
+    ~Penjualan data pengguna ke pihak ketiga.
+}
+
+// Soal 75
+::D5Q75:: Apa tujuan dari "User Behavior Analytics" (UBA) dalam IAM? {
+    ~Melihat situs apa yang dibuka karyawan.
+    =Mendeteksi anomali akses yang menunjukkan adanya akun yang dikompromikan (seperti login di jam yang tidak biasa).
+    ~Menghitung produktivitas kerja.
+    ~Mengatur jadwal makan siang otomatis.
+}
+
+// Soal 76
+::D5Q76:: Manakah dari berikut ini yang merupakan risiko dari "SSO (Single Sign-On)"? {
+    ~User menjadi lebih malas.
+    =Single Point of Failure (jika akun SSO bobol, semua sistem yang terhubung ikut bobol).
+    ~Sistem menjadi terlalu cepat.
+    ~Membutuhkan banyak password baru.
+}
+
+// Soal 77
+::D5Q77:: "Kereberos Replay Attack" dapat dicegah dengan menggunakan... {
+    ~Password yang sangat panjang.
+    =Timestamp (penanda waktu) pada tiket.
+    ~Mengganti warna kabel LAN.
+    ~Menonaktifkan firewall.
+}
+
+// Soal 78
+::D5Q78:: Apa itu "Recursive Group Membership" dalam manajemen akses? {
+    ~Grup yang hanya berisi satu orang.
+    =Kondisi di mana sebuah grup menjadi anggota dari grup lain (Nested Groups).
+    ~Grup yang otomatis terhapus.
+    ~Grup yang tidak memiliki admin.
+}
+
+// Soal 79
+::D5Q79:: "In-line Authentication" berarti otentikasi terjadi... {
+    ~Di atas kertas.
+    =Langsung di dalam jalur komunikasi data (seperti login form di website).
+    ~Melalui telepon terpisah.
+    ~Hanya di dalam kantor pusat.
+}
+
+// Soal 80
+::D5Q80:: Apa fungsi dari "Credential Management System"? {
+    ~Mencuri kredensial user lain.
+    =Mengelola siklus hidup kredensial (seperti smart card atau token) secara terpusat.
+    ~Menghapus semua password di jaringan.
+    ~Melihat password dalam bentuk teks biasa.
+}
+
+// Soal 81
+::D5Q81:: Manakah dari berikut ini yang merupakan keuntungan "Mandatory Access Control" (MAC)? {
+    ~Sangat mudah dikelola oleh user biasa.
+    =Sangat ketat dan mencegah kebocoran data melalui trojan horse (mencegah user mengubah izin akses).
+    ~Paling murah biaya implementasinya.
+    ~Tidak memerlukan label keamanan.
+}
+
+// Soal 82
+::D5Q82:: "Identity Proofing" adalah proses... {
+    ~Mencetak kartu ID.
+    =Memastikan bahwa orang yang meminta identitas adalah benar-benar orang yang mereka klaim (seperti cek KTP fisik).
+    ~Menebak password user.
+    ~Menghapus identitas palsu.
+}
+
+// Soal 83
+::D5Q83:: Apa yang dimaksud dengan "Contextual Access"? {
+    ~Akses berdasarkan isi file.
+    =Memberikan akses berdasarkan kondisi saat itu (seperti: boleh akses data finansial jika dari laptop kantor dan lewat VPN).
+    ~Akses yang hanya untuk admin.
+    ~Akses yang diberikan secara acak.
+}
+
+// Soal 84
+::D5Q84:: Manakah yang merupakan kelemahan biometrik "Retina Scan"? {
+    ~Sangat tidak akurat.
+    ~Sangat cepat prosesnya.
+    =Dianggap invasif oleh pengguna karena memerlukan pemindaian pembuluh darah di belakang mata.
+    ~Mudah dipalsukan dengan foto.
+}
+
+// Soal 85
+::D5Q85:: "Discretionary Access Control" (DAC) diimplementasikan secara teknis melalui... {
+    ~Label keamanan Secret/Top Secret.
+    =Access Control Lists (ACL) dan izin file (seperti Read/Write/Execute).
+    ~Kebijakan jam kerja.
+    ~Enkripsi kunci publik.
+}
+
+// Soal 86
+::D5Q86:: Apa itu "Entitlement Management"? {
+    ~Proses menghitung bonus gaji.
+    =Proses berkelanjutan untuk meninjau dan memperbaiki hak akses yang dimiliki pengguna.
+    ~Cara membuat password yang kuat.
+    ~Sistem pengiriman paket kantor.
+}
+
+// Soal 87
+::D5Q87:: Serangan "Dictionary Attack" berbeda dengan Brute Force karena... {
+    ~Dictionary Attack lebih lambat.
+    =Dictionary Attack menggunakan daftar kata yang sudah ada (kamus), Brute Force mencoba semua kombinasi karakter.
+    ~Brute Force hanya untuk password pendek.
+    ~Dictionary Attack tidak memerlukan komputer.
+}
+
+// Soal 88
+::D5Q88:: Apa peran "Service Provider" (SP) dalam federasi identitas? {
+    ~Mengautentikasi pengguna secara langsung.
+    =Menyediakan layanan atau aplikasi dan mengandalkan IdP untuk memverifikasi identitas pengguna.
+    ~Menyimpan semua password pengguna dunia.
+    ~Memasang infrastruktur cloud.
+}
+
+// Soal 89
+::D5Q89:: "Dynamic Group" adalah grup yang anggotanya ditentukan berdasarkan... {
+    ~Keputusan manual admin setiap hari.
+    =Atribut tertentu (misal: semua karyawan di departemen "Sales" otomatis masuk grup ini).
+    ~Siapa yang login paling cepat.
+    ~Hasil undian.
+}
+
+// Soal 90
+::D5Q90:: Manakah dari berikut ini yang merupakan contoh kontrol akses "Administrative"? {
+    ~Firewall.
+    =Pemeriksaan latar belakang (Background check) dan pelatihan kesadaran keamanan.
+    ~Sertifikat digital.
+    ~Gembok pintu.
+}
+
+// Soal 91
+::D5Q91:: Apa itu "Social Login"? {
+    ~Login sambil mengobrol dengan admin.
+    =Menggunakan akun media sosial (seperti Google atau Facebook) untuk masuk ke situs pihak ketiga.
+    ~Sistem otentikasi berbasis jumlah teman.
+    ~Login ke komputer kantor dari kafe.
+}
+
+// Soal 92
+::D5Q92:: "Hardened Passwords" biasanya memiliki karakteristik... {
+    ~Hanya angka.
+    =Kombinasi huruf besar, kecil, angka, simbol, dan panjang minimal tertentu.
+    ~Nama anggota keluarga.
+    ~Sama dengan username.
+}
+
+// Soal 93
+::D5Q93:: Apa risiko dari "Over-privileged Accounts"? {
+    ~Sistem akan berjalan terlalu cepat.
+    =Jika akun tersebut diretas, penyerang memiliki kekuasaan besar untuk merusak atau mencuri data di seluruh sistem.
+    ~User akan lupa password mereka.
+    ~Biaya lisensi akun akan naik.
+}
+
+// Soal 94
+::D5Q94:: "Identity Governance" berfokus pada... {
+    ~Kecepatan login.
+    =Kepatuhan, audit, dan visibilitas atas siapa yang memiliki akses ke apa di seluruh organisasi.
+    ~Mengganti logo perusahaan di layar login.
+    ~Menghapus virus di server.
+}
+
+// Soal 95
+::D5Q95:: Manakah dari protokol berikut yang digunakan untuk mengakses layanan direktori melalui jaringan TCP/IP? {
+    ~DNS
+    ~SNMP
+    =LDAP
+    ~SMTP
+}
+
+// Soal 96
+::D5Q96:: Apa itu "Step-up Authentication"? {
+    ~Otentikasi sambil menaiki tangga.
+    =Meminta faktor otentikasi tambahan (MFA) hanya ketika pengguna mencoba melakukan tindakan berisiko tinggi.
+    ~Meningkatkan kecepatan prosesor saat login.
+    ~Mengganti password setiap jam.
+}
+
+// Soal 97
+::D5Q97:: "Least Privilege" harus diterapkan pada... {
+    ~Hanya karyawan baru.
+    ~Hanya administrator.
+    =Semua pengguna, sistem, dan proses.
+    ~Hanya tamu.
+}
+
+// Soal 98
+::D5Q98:: Apa kegunaan "Password Hint"? {
+    ~Memeberikan password asli kepada penyerang.
+    =Membantu pengguna mengingat password tanpa menyimpannya secara eksplisit (meskipun berisiko keamanan).
+    ~Mengenkripsi password.
+    ~Menghapus akun yang lupa password.
+}
+
+// Soal 99
+::D5Q99:: "Account Lockout Policy" bertujuan untuk mencegah serangan... {
+    ~Phishing.
+    =Brute Force (dengan mengunci akun setelah sejumlah kegagalan login).
+    ~DDoS.
+    ~SQL Injection.
+}
+
+// Soal 100
+::D5Q100:: Dalam IAM, akuntabilitas (Accountability) paling baik dicapai melalui... {
+    ~Penggunaan password bersama.
+    =Identifikasi unik untuk setiap individu dan pencatatan log aktivitas (Audit Logs).
+    ~Menghapus semua akses internet.
+    ~Menggunakan satu akun admin untuk semua staf IT.
+}

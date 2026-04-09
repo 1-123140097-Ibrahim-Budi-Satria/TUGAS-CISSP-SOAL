@@ -1,0 +1,799 @@
+// Soal 1
+::D6Q1:: Apa perbedaan utama antara "Vulnerability Assessment" dan "Penetration Testing"? {
+    ~Vulnerability Assessment mencoba mengeksploitasi celah, Penetration Testing hanya mencari.
+    =Vulnerability Assessment mengidentifikasi daftar kelemahan, Penetration Testing mencoba mengeksploitasi kelemahan tersebut untuk menguji pertahanan.
+    ~Penetration Testing selalu dilakukan secara otomatis, Vulnerability Assessment manual.
+    ~Tidak ada perbedaan, keduanya adalah istilah untuk scanning.
+}
+
+// Soal 2
+::D6Q2:: "Penetration Test" di mana penguji tidak memiliki pengetahuan sama sekali tentang target disebut... {
+    ~White Box Testing
+    ~Gray Box Testing
+    =Black Box Testing
+    ~Full Disclosure Testing
+}
+
+// Soal 3
+::D6Q3:: Apa tujuan utama dari "Security Audit"? {
+    ~Mencuri data untuk pembuktian celah.
+    =Menilai kepatuhan terhadap kebijakan, standar, dan kontrol yang telah ditentukan.
+    ~Mempercepat performa jaringan.
+    ~Melatih karyawan cara menggunakan antivirus.
+}
+
+// Soal 4
+::D6Q4:: Manakah dari berikut ini yang merupakan contoh "Static Application Security Testing" (SAST)? {
+    ~Menguji aplikasi saat sedang berjalan di server.
+    =Menganalisis kode sumber (source code) aplikasi tanpa menjalankannya.
+    ~Melakukan serangan DDoS ke aplikasi.
+    ~Mewawancarai pengembang aplikasi.
+}
+
+// Soal 5
+::D6Q5:: "Dynamic Application Security Testing" (DAST) dilakukan pada saat... {
+    ~Kode sedang ditulis di editor.
+    =Aplikasi sedang berjalan (runtime) untuk menemukan kerentanan seperti SQL Injection.
+    ~Server sedang dimatikan.
+    ~Aplikasi sudah dihapus dari sistem.
+}
+
+// Soal 6
+::D6Q6:: Apa yang dimaksud dengan "False Positive" dalam hasil pemindaian kerentanan? {
+    ~Sistem melaporkan tidak ada masalah, padahal ada celah.
+    =Sistem melaporkan adanya kerentanan, padahal sebenarnya celah tersebut tidak ada atau tidak valid.
+    ~Sistem mendeteksi virus dan langsung menghapusnya.
+    ~Sistem berjalan dengan sangat cepat.
+}
+
+// Soal 7
+::D6Q7:: Manakah dari pengujian berikut yang paling berisiko menyebabkan gangguan pada sistem produksi? {
+    ~Vulnerability Scan
+    =Penetration Test
+    ~Code Review
+    ~Dokumentasi Audit
+}
+
+// Soal 8
+::D6Q8:: Apa fungsi dari "Log Management" dalam pemantauan keamanan? {
+    ~Menghapus semua aktivitas pengguna.
+    =Mengumpulkan, menyimpan, dan menganalisis catatan aktivitas sistem untuk deteksi insiden dan audit.
+    ~Mengganti password pengguna secara otomatis.
+    ~Meningkatkan kapasitas bandwidth internet.
+}
+
+// Soal 9
+::D6Q9:: Pengujian di mana penguji memiliki pengetahuan parsial tentang target (misalnya memiliki akun user biasa) disebut... {
+    ~White Box
+    =Gray Box
+    ~Black Box
+    ~Invisible Box
+}
+
+// Soal 10
+::D6Q10:: "Regression Testing" dilakukan untuk memastikan bahwa... {
+    ~Sistem menjadi lebih tua.
+    =Perubahan atau pembaruan pada kode tidak merusak fitur yang sudah ada sebelumnya.
+    ~Aplikasi dapat berjalan di semua jenis smartphone.
+    ~Hacker tidak bisa masuk melalui pintu depan.
+}
+
+// Soal 11
+::D6Q11:: Apa itu "Fuzz Testing" (Fuzzing)? {
+    ~Menggosok perangkat keras agar bersih.
+    =Mengirimkan data acak, tidak valid, atau malformed ke input aplikasi untuk mencari celah crash atau error.
+    ~Menebak password dengan daftar kata.
+    ~Mengirim email spam ke banyak orang.
+}
+
+// Soal 12
+::D6Q12:: Manakah dari berikut ini yang merupakan laporan audit SOC (Service Organization Controls) yang ditujukan untuk publik dan bersifat ringkas? {
+    ~SOC 1
+    ~SOC 2
+    =SOC 3
+    ~SOC 2 Type II
+}
+
+// Soal 13
+::D6Q13:: "War Dialing" adalah teknik kuno yang digunakan untuk mencari... {
+    ~Alamat IP yang aktif.
+    =Modem yang tidak aman yang terhubung ke saluran telepon.
+    ~Server web yang menggunakan SSL.
+    ~Koneksi satelit rahasia.
+}
+
+// Soal 14
+::D6Q14:: Apa perbedaan antara "Internal Audit" dan "External Audit"? {
+    ~Internal Audit dilakukan oleh pemerintah.
+    =Internal Audit dilakukan oleh staf organisasi sendiri, External Audit dilakukan oleh pihak ketiga independen.
+    ~External Audit selalu lebih murah.
+    ~Internal Audit hanya fokus pada perangkat keras.
+}
+
+// Soal 15
+::D6Q15:: Dalam siklus hidup pengujian keamanan, apa langkah pertama yang harus dilakukan sebelum memulai Penetration Test? {
+    ~Melakukan exploit pada server.
+    =Menentukan ruang lingkup (scoping) dan mendapatkan izin tertulis (ROE - Rules of Engagement).
+    ~Membeli peralatan hardware baru.
+    ~Mengunduh database perusahaan.
+}
+
+// Soal 16
+::D6Q16:: Manakah dari berikut ini yang merupakan teknik "Passive Reconnaissance"? {
+    ~Melakukan port scanning dengan Nmap.
+    =Mencari informasi target melalui mesin pencari atau WHOIS tanpa menyentuh sistem target.
+    ~Mencoba login ke SSH target.
+    ~Melakukan SQL Injection pada form login.
+}
+
+// Soal 17
+::D6Q17:: "Code Review" atau "Peer Review" dalam pengembangan perangkat lunak bertujuan untuk... {
+    ~Menambah baris kode agar terlihat banyak.
+    =Menemukan bug, kesalahan logika, atau kerentanan keamanan melalui pemeriksaan manual oleh rekan kerja.
+    ~Menghapus semua komentar di dalam kode.
+    ~Mengganti nama variabel agar sulit dibaca.
+}
+
+// Soal 18
+::D6Q18:: Apa itu "Syntactic Testing" dalam pengujian perangkat lunak? {
+    ~Menguji arti dari sebuah kalimat.
+    =Menguji validitas input berdasarkan struktur atau format yang diharapkan (misal: format email).
+    ~Menguji kecepatan aplikasi.
+    ~Menguji kompatibilitas browser.
+}
+
+// Soal 19
+::D6Q19:: Manakah dari berikut ini yang merupakan contoh "Active Reconnaissance"? {
+    ~Melihat profil LinkedIn karyawan target.
+    =Melakukan pemindaian jaringan (Network Scanning) untuk mengidentifikasi host yang aktif.
+    ~Membaca berita perusahaan di media massa.
+    ~Melihat peta kantor target dari Google Maps.
+}
+
+// Soal 20
+::D6Q20:: Apa fokus utama dari laporan audit "SOC 2 Type II"? {
+    ~Hanya desain kontrol pada satu titik waktu.
+    =Efektivitas operasional kontrol selama periode waktu tertentu (misalnya 6 bulan).
+    ~Laporan keuangan organisasi.
+    ~Kecepatan respons customer service.
+}
+
+// Soal 21
+::D6Q21:: "Interface Testing" bertujuan untuk mengevaluasi... {
+    ~Warna tombol pada aplikasi.
+    =Bagian di mana berbagai komponen sistem saling berkomunikasi dan bertukar data.
+    ~Jumlah pengguna yang bisa login.
+    ~Ukuran file installer.
+}
+
+// Soal 22
+::D6Q22:: Apa yang dimaksud dengan "Security Assessment"? {
+    ~Serangan total ke pusat data.
+    =Evaluasi menyeluruh terhadap keamanan sistem, aplikasi, atau lingkungan melalui berbagai pengujian dan audit.
+    ~Hanya menginstal firewall.
+    ~Menghapus akun pengguna yang tidak aktif.
+}
+
+// Soal 23
+::D6Q23:: Manakah dari berikut ini yang merupakan teknik untuk menguji kontrol fisik? {
+    ~Port scanning.
+    =Mencoba melewati pintu terkunci atau mengelabui satpam (Social Engineering).
+    ~Menganalisis kode Java.
+    ~Mereset password admin.
+}
+
+// Soal 24
+::D6Q24:: Apa itu "Key Performance Indicator" (KPI) dalam metrik keamanan? {
+    ~Alat untuk membuka pintu.
+    =Metrik yang digunakan untuk mengukur efektivitas dan kemajuan program keamanan siber.
+    ~Password yang sangat panjang.
+    ~Daftar semua karyawan IT.
+}
+
+// Soal 25
+::D6Q25:: "Log Clipping" adalah teknik serangan di mana penyerang... {
+    ~Menambah kapasitas penyimpanan log.
+    =Menghapus atau memodifikasi entri log tertentu untuk menyembunyikan jejak aktivitas mereka.
+    ~Mencetak log di kertas.
+    ~Mengirim log ke email pribadi.
+}
+
+// Soal 26
+::D6Q26:: Apa kegunaan utama dari "Honey Pot" dalam pengujian keamanan? {
+    ~Untuk menyimpan cadangan data.
+    =Sebagai umpan untuk memikat penyerang agar dapat dipelajari teknik dan perilakunya.
+    ~Untuk mempercepat akses web.
+    ~Sebagai pengganti server utama saat mati.
+}
+
+// Soal 27
+::D6Q27:: Manakah dari standar berikut yang memberikan panduan untuk melakukan audit keamanan informasi? {
+    ~ISO 9001
+    =ISO/IEC 27007
+    ~ISO 14001
+    ~ISO 45001
+}
+
+// Soal 28
+::D6Q28:: Apa itu "Vulnerability Scanner"? {
+    ~Kamera CCTV digital.
+    =Alat otomatis yang memindai jaringan atau sistem untuk mencari kelemahan keamanan yang diketahui (signatures).
+    ~Program untuk membuat password.
+    ~Alat pemadam kebakaran otomatis.
+}
+
+// Soal 29
+::D6Q29:: "Negative Testing" dilakukan dengan cara... {
+    ~Hanya menguji saat malam hari.
+    =Memberikan input yang tidak valid atau di luar batas untuk melihat bagaimana sistem menangani kesalahan.
+    ~Menanyakan hal-hal buruk kepada admin.
+    ~Mematikan sistem sebelum diuji.
+}
+
+// Soal 30
+::D6Q30:: Apa perbedaan antara "Misconfiguration" dan "Software Bug"? {
+    ~Keduanya sama saja.
+    =Misconfiguration adalah kesalahan pengaturan oleh admin, Bug adalah kesalahan logika di dalam kode oleh pengembang.
+    ~Bug hanya ada di sistem Linux.
+    ~Misconfiguration tidak bisa diperbaiki.
+}
+
+// Soal 31
+::D6Q31:: Manakah dari berikut ini yang merupakan bagian dari fase "Post-Exploitation" dalam Penetration Testing? {
+    ~Menandatangani kontrak.
+    =Menentukan nilai dari sistem yang telah dikompromikan dan mencoba mempertahankan akses.
+    ~Melakukan scanning IP.
+    ~Mematikan komputer sendiri.
+}
+
+// Soal 32
+::D6Q32:: Apa tujuan dari "User Acceptance Testing" (UAT)? {
+    ~Mencari celah SQL Injection.
+    =Memastikan sistem memenuhi kebutuhan bisnis dan dapat diterima oleh pengguna akhir sebelum dirilis.
+    ~Menguji ketahanan server terhadap panas.
+    ~Menghitung jumlah klik per menit.
+}
+
+// Soal 33
+::D6Q33:: "Credentialed Scan" (pemindaian ber-otentikasi) memberikan keuntungan berupa... {
+    ~Lebih cepat selesai.
+    =Hasil yang lebih akurat dan mendalam karena scanner memiliki akses ke konfigurasi internal dan daftar patch.
+    ~Tidak memerlukan izin dari admin.
+    ~Dapat dilakukan tanpa koneksi jaringan.
+}
+
+// Soal 34
+::D6Q34:: Apa risiko utama dari "Automated Penetration Testing Tools"? {
+    ~Terlalu murah harganya.
+    =Dapat menghasilkan banyak False Positives dan mungkin merusak layanan jika tidak dikonfigurasi dengan hati-hati.
+    ~Hanya bisa berjalan di Windows XP.
+    ~Membutuhkan banyak personil untuk menjalankannya.
+}
+
+// Soal 35
+::D6Q35:: "Log Rotation" adalah proses... {
+    ~Mengacak isi log agar sulit dibaca.
+    =Menutup file log saat ini dan membuka yang baru secara berkala untuk mengelola ukuran file dan retensi.
+    ~Memutar server di rak.
+    ~Mengirim log ke banyak server sekaligus.
+}
+
+// Soal 36
+::D6Q36:: Manakah yang merupakan contoh "Non-Functional Testing"? {
+    ~Menguji fitur login.
+    =Menguji performa, skalabilitas, dan keamanan aplikasi.
+    ~Menguji tombol "Submit" pada form.
+    ~Menguji fitur kirim email.
+}
+
+// Soal 37
+::D6Q37:: Apa itu "Blind Testing" dalam Penetration Testing? {
+    ~Penguji tidak diberi tahu apa-apa, tapi tim keamanan internal tahu akan ada serangan.
+    =Penguji tahu tentang target, tapi tim keamanan internal organisasi tidak diberi tahu sebelumnya (untuk menguji respons).
+    ~Semua orang tidak tahu apa-apa.
+    ~Pengujian dilakukan dengan mata tertutup.
+}
+
+// Soal 38
+::D6Q38:: "Misuse Case" bertujuan untuk... {
+    ~Melatih user baru.
+    =Memodelkan perilaku penyerang dan skenario penyalahgunaan sistem untuk memperkuat desain keamanan.
+    ~Mencatat semua keluhan user.
+    ~Menghapus akun yang tidak pernah digunakan.
+}
+
+// Soal 39
+::D6Q39:: Apa fungsi utama dari "Security Information and Event Management" (SIEM)? {
+    ~Mencadangkan data ke cloud.
+    =Mengumpulkan, mengkorelasikan, dan menganalisis data log dari berbagai sumber secara real-time untuk deteksi ancaman.
+    ~Mengganti firewall fisik.
+    ~Mengelola gaji tim IT.
+}
+
+// Soal 40
+::D6Q40:: Manakah dari berikut ini yang merupakan kerentanan "Zero-day"? {
+    ~Celah yang sudah diketahui selama setahun.
+    =Kerentanan yang baru ditemukan dan belum tersedia patch atau pembaruannya dari vendor.
+    ~Celah yang hanya ada di hari Minggu.
+    ~Kerentanan yang dibuat sendiri oleh hacker.
+}
+
+// Soal 41
+::D6Q41:: "Black Box Code Review" dilakukan dengan cara... {
+    ~Membaca seluruh kode sumber.
+    =Menganalisis perilaku aplikasi tanpa akses ke kode sumber (misalnya melalui reverse engineering).
+    ~Mewawancarai programmer.
+    ~Menunggu aplikasi crash sendiri.
+}
+
+// Soal 42
+::D6Q42:: Apa itu "Disaster Recovery Testing"? {
+    ~Membuat bencana di kantor.
+    =Latihan untuk memastikan bahwa rencana pemulihan data dan sistem dapat berjalan efektif saat terjadi kegagalan total.
+    ~Menghapus semua file cadangan.
+    ~Membeli asuransi kebakaran.
+}
+
+// Soal 43
+::D6Q43:: Manakah dari berikut ini yang merupakan contoh kontrol "Detective"? {
+    ~Firewall.
+    =Intrusion Detection System (IDS) dan Audit Logs.
+    ~Membatalkan hak akses.
+    ~Enkripsi data.
+}
+
+// Soal 44
+::D6Q44:: "Penetration Testing Report" harus mencakup hal berikut, KECUALI... {
+    ~Metodologi yang digunakan.
+    ~Daftar kerentanan yang ditemukan dan tingkat risikonya.
+    =Nama dan alamat rumah semua karyawan perusahaan target.
+    ~Rekomendasi perbaikan (remediation).
+}
+
+// Soal 45
+::D6Q45:: Apa fungsi dari "Nmap" dalam Security Assessment? {
+    ~Mengedit dokumen teks.
+    =Pemindaian port dan penemuan host (Network Discovery).
+    ~Mengenali wajah penyerang.
+    ~Mengompresi file zip.
+}
+
+// Soal 46
+::D6Q46:: "Vulnerability Management" adalah proses yang bersifat... {
+    ~Sekali seumur hidup.
+    =Berkelanjutan (Siklus: Identifikasi, Penilaian, Prioritas, Remediasi, Verifikasi).
+    ~Hanya untuk perusahaan besar.
+    ~Hanya dilakukan setelah terjadi peretasan.
+}
+
+// Soal 47
+::D6Q47:: Apa yang dimaksud dengan "Exploit Kit"? {
+    ~Kotak peralatan fisik untuk teknisi.
+    =Kumpulan alat otomatis yang digunakan penyerang untuk menyebarkan malware melalui kerentanan browser.
+    ~Program untuk membuat antivirus.
+    ~Daftar nomor telepon admin.
+}
+
+// Soal 48
+::D6Q48:: "Side-channel Analysis" dalam pengujian aplikasi sering kali mengamati... {
+    ~Warna latar belakang aplikasi.
+    =Waktu pemrosesan (timing), konsumsi daya, atau emisi suara untuk mencuri informasi rahasia.
+    ~Jumlah gambar di dalam folder.
+    ~Versi sistem operasi.
+}
+
+// Soal 49
+::D6Q49:: Manakah dari berikut ini yang merupakan contoh "Social Engineering Testing"? {
+    ~Scanning port 80.
+    =Melakukan simulasi serangan Phishing lewat email ke karyawan.
+    ~Menganalisis file konfigurasi router.
+    ~Memasang gembok baru di ruang server.
+}
+
+// Soal 50
+::D6Q50:: Apa langkah terakhir setelah Penetration Test selesai dan laporan diserahkan? {
+    ~Menghapus semua file laporan.
+    =Melakukan pengujian ulang (re-testing) untuk memverifikasi bahwa kerentanan telah diperbaiki.
+    ~Mencari pekerjaan baru.
+    ~Merayakan kesuksesan serangan.
+}
+
+// Soal 51
+::D6Q51:: Apa yang dimaksud dengan "Continuous Monitoring" dalam keamanan siber? {
+    ~Melihat layar CCTV selama 24 jam tanpa henti.
+    =Proses pengamatan berkelanjutan terhadap kontrol keamanan dan risiko untuk mendukung keputusan manajemen risiko secara real-time.
+    ~Menjalankan antivirus satu kali setiap bulan.
+    ~Memasang kabel jaringan baru setiap tahun.
+}
+
+// Soal 52
+::D6Q52:: Manakah dari berikut ini yang merupakan contoh "Software Configuration Management" (SCM)? {
+    ~Menjual software ke pelanggan.
+    =Melacak dan mengontrol perubahan dalam perangkat lunak menggunakan version control (seperti Git).
+    ~Mengganti baterai laptop pengembang.
+    ~Menghapus email spam di server.
+}
+
+// Soal 53
+::D6Q53:: Apa tujuan utama dari "Synthetic Transactions"? {
+    ~Mencuci uang melalui sistem perbankan.
+    =Melakukan aktivitas simulasi pada aplikasi untuk memantau performa dan ketersediaan dari perspektif pengguna.
+    ~Membeli lisensi perangkat lunak palsu.
+    ~Meningkatkan jumlah database secara acak.
+}
+
+// Soal 54
+::D6Q54:: "Real User Monitoring" (RUM) berbeda dengan Synthetic Transactions karena... {
+    ~RUM hanya menggunakan bot.
+    =RUM menangkap dan menganalisis setiap interaksi pengguna asli dengan aplikasi secara real-time.
+    ~RUM tidak memerlukan koneksi internet.
+    ~RUM hanya dilakukan di laboratorium.
+}
+
+// Soal 55
+::D6Q55:: Apa itu "Key Risk Indicator" (KRI)? {
+    ~Kunci untuk membuka ruang server.
+    =Metrik yang digunakan untuk memberikan peringatan dini mengenai peningkatan paparan risiko di area tertentu.
+    ~Daftar password yang paling sering digunakan.
+    ~Indikator lampu pada router.
+}
+
+// Soal 56
+::D6Q56:: Manakah dari berikut ini yang merupakan laporan audit SOC 2 "Type I"? {
+    ~Laporan efektivitas kontrol selama 1 tahun.
+    =Laporan yang menilai desain kontrol pada satu titik waktu tertentu.
+    ~Laporan yang boleh dibaca oleh siapa saja di internet.
+    ~Laporan tentang strategi pemasaran perusahaan.
+}
+
+// Soal 57
+::D6Q57:: Apa yang dimaksud dengan "Negative Testing" dalam jaminan kualitas perangkat lunak? {
+    ~Menguji aplikasi dengan perasaan negatif.
+    =Menguji bagaimana sistem merespons input yang tidak valid atau perilaku yang tidak terduga.
+    ~Menghapus kode yang tidak berfungsi.
+    ~Menguji aplikasi hanya pada perangkat tua.
+}
+
+// Soal 58
+::D6Q58:: "White Box Testing" memberikan penguji akses ke... {
+    ~Hanya alamat IP server.
+    =Kode sumber (source code), diagram arsitektur, dan detail internal sistem.
+    ~Hanya tampilan depan (GUI) aplikasi.
+    ~Ruang istirahat karyawan.
+}
+
+// Soal 59
+::D6Q59:: Apa tujuan dari "Log Aggregation"? {
+    ~Menghapus log yang tidak penting.
+    =Mengumpulkan log dari berbagai sumber ke dalam satu lokasi pusat untuk mempermudah analisis.
+    ~Mengenkripsi setiap baris teks dalam log.
+    ~Mengirim log ke media sosial.
+}
+
+// Soal 60
+::D6Q60:: Manakah dari berikut ini yang merupakan tanda "False Negative" dalam deteksi intrusi? {
+    ~Sistem melaporkan serangan yang sebenarnya tidak ada.
+    =Serangan terjadi, tetapi sistem keamanan gagal mendeteksi atau melaporkannya.
+    ~Sistem mendeteksi aktivitas admin sebagai serangan.
+    ~Sistem berjalan normal tanpa ada gangguan.
+}
+
+// Soal 61
+::D6Q61:: "Security Regression Testing" sangat penting dilakukan setelah... {
+    ~Karyawan baru bergabung.
+    =Penerapan patch keamanan atau perubahan konfigurasi pada sistem.
+    ~Organisasi pindah kantor.
+    ~Pembelian printer baru.
+}
+
+// Soal 62
+::D6Q62:: Apa fokus utama dari "Privacy Impact Assessment" (PIA)? {
+    ~Menghitung biaya server.
+    =Menganalisis bagaimana informasi pribadi dikumpulkan, digunakan, dan dilindungi dalam suatu sistem.
+    ~Mengukur kecepatan loading website.
+    ~Menentukan siapa yang menjadi admin database.
+}
+
+// Soal 63
+::D6Q63:: "Violation Analysis" dalam sistem audit bertujuan untuk... {
+    ~Menambah jumlah aturan keamanan.
+    =Mengidentifikasi aktivitas yang melampaui ambang batas normal atau melanggar kebijakan keamanan.
+    ~Menghapus akun yang lupa password.
+    ~Mencari diskon perangkat lunak.
+}
+
+// Soal 64
+::D6Q64:: Manakah yang merupakan contoh "Technical Assessment Control"? {
+    ~Kebijakan keamanan tertulis.
+    =Vulnerability scanning dan Penetration testing.
+    ~Pemeriksaan latar belakang karyawan.
+    ~Pagar dan CCTV.
+}
+
+// Soal 65
+::D6Q65:: Apa kegunaan "Metasploit" dalam konteks keamanan? {
+    ~Mengedit video presentasi.
+    =Framework yang digunakan untuk mengembangkan, menguji, dan mengeksekusi exploit terhadap target.
+    ~Aplikasi untuk chat internal tim IT.
+    ~Sistem operasi untuk server web.
+}
+
+// Soal 66
+::D6Q66:: "Tabletop Exercise" adalah metode pengujian rencana respon insiden yang melibatkan... {
+    ~Serangan fisik ke gedung kantor.
+    =Diskusi berbasis skenario di dalam ruangan untuk membahas langkah-langkah respon tanpa gangguan teknis.
+    ~Pemutusan kabel internet secara sengaja.
+    ~Menginstal ulang seluruh server.
+}
+
+// Soal 67
+::D6Q67:: Apa yang dimaksud dengan "Verification" dalam pengembangan perangkat lunak (SDLC)? {
+    ~Menanyakan apakah produk sudah sesuai keinginan user.
+    =Memastikan bahwa produk dibuat dengan cara yang benar sesuai dengan spesifikasi teknis.
+    ~Menjual produk ke pasar.
+    ~Menghapus bug setelah aplikasi rilis.
+}
+
+// Soal 68
+::D6Q68:: "Validation" dalam SDLC berfokus pada... {
+    ~Apakah kode sudah rapi.
+    =Apakah produk yang dibangun memenuhi kebutuhan dan harapan pengguna akhir (Building the right product).
+    ~Apakah aplikasi bisa berjalan di Windows 95.
+    ~Berapa banyak memori yang digunakan.
+}
+
+// Soal 69
+::D6Q69:: Manakah dari berikut ini yang merupakan ancaman terhadap integritas log audit? {
+    ~Log disimpan di server terpisah.
+    =Akses tulis (write access) bagi pengguna biasa ke file log sistem.
+    ~Log dirotasi setiap minggu.
+    ~Log dienkripsi menggunakan AES.
+}
+
+// Soal 70
+::D6Q70:: Apa itu "Protocol Analyzer" (Sniffer)? {
+    ~Alat untuk memperbaiki kabel putus.
+    =Alat atau perangkat lunak yang menangkap dan menganalisis lalu lintas jaringan secara real-time.
+    ~Program untuk mempercepat koneksi Wi-Fi.
+    ~Database yang menyimpan alamat IP.
+}
+
+// Soal 71
+::D6Q71:: "Code Coverage" adalah metrik yang mengukur... {
+    ~Berapa banyak baris kode yang ditulis.
+    =Sejauh mana kode sumber telah diuji oleh rangkaian tes (test suite).
+    ~Berapa banyak programmer yang mengerjakan satu modul.
+    ~Kecepatan eksekusi satu fungsi.
+}
+
+// Soal 72
+::D6Q72:: Apa risiko utama dari "Self-Audit"? {
+    ~Biaya yang terlalu mahal.
+    =Kurangnya objektivitas dan potensi konflik kepentingan karena menilai pekerjaan sendiri.
+    ~Membutuhkan waktu yang sangat lama.
+    ~Hasilnya tidak bisa disimpan dalam format PDF.
+}
+
+// Soal 73
+::D6Q73:: "Emanation Testing" (TEMPEST) dilakukan untuk menguji... {
+    ~Kekuatan password user.
+    =Kebocoran informasi melalui sinyal elektromagnetik dari perangkat elektronik.
+    ~Kecepatan download file.
+    ~Ketahanan server terhadap air.
+}
+
+// Soal 74
+::D6Q74:: Manakah dari berikut ini yang merupakan bagian dari "Vulnerability Management Lifecycle"? {
+    ~Hanya melakukan scan setahun sekali.
+    =Discovery, Prioritization, Assessment, Remediation, Verification.
+    ~Menghapus semua log setelah scan.
+    ~Membeli hardware baru setiap kali ada celah.
+}
+
+// Soal 75
+::D6Q75:: Apa tujuan dari "Compliance Testing"? {
+    ~Menemukan bug di dalam kode.
+    =Memastikan sistem atau organisasi mematuhi hukum, regulasi, dan kebijakan yang berlaku (seperti PCI-DSS atau GDPR).
+    ~Meningkatkan penjualan produk.
+    ~Menguji kekuatan fisik gembok.
+}
+
+// Soal 76
+::D6Q76:: "Risk-based Testing" memprioritaskan pengujian pada... {
+    ~Fitur yang paling mudah dibuat.
+    =Area aplikasi yang memiliki probabilitas kegagalan tinggi dan dampak bisnis yang besar.
+    ~Fitur yang paling jarang digunakan.
+    ~Bagian aplikasi yang memiliki warna paling cerah.
+}
+
+// Soal 77
+::D6Q77:: Apa itu "Burp Suite"? {
+    ~Pakaian resmi untuk auditor.
+    =Platform terintegrasi untuk melakukan pengujian keamanan aplikasi web.
+    ~Layanan penyimpanan cloud.
+    ~Jenis database baru.
+}
+
+// Soal 78
+::D6Q78:: "Combinatorial Testing" digunakan untuk menguji... {
+    ~Satu parameter saja.
+    =Interaksi antara berbagai parameter input untuk menemukan bug yang muncul dalam kombinasi tertentu.
+    ~Kecepatan mengetik pengguna.
+    ~Kekuatan sinyal Wi-Fi.
+}
+
+// Soal 79
+::D6Q79:: Manakah dari berikut ini yang merupakan indikator bahwa sebuah Penetration Test berhasil? {
+    ~Penyerang berhasil menghancurkan server target.
+    =Laporan memberikan panduan yang jelas untuk memperbaiki celah yang ditemukan dan meningkatkan postur keamanan.
+    ~Tidak ditemukan satu pun celah pada sistem.
+    ~Pengujian selesai lebih cepat dari jadwal.
+}
+
+// Soal 80
+::D6Q80:: Apa fungsi dari "Hashing" pada file log audit? {
+    ~Mengompresi ukuran log.
+    =Menjamin integritas log sehingga perubahan sekecil apa pun pada log dapat dideteksi.
+    ~Menyembunyikan isi log dari admin.
+    ~Mengubah log menjadi gambar.
+}
+
+// Soal 81
+::D6Q81:: "Interface Testing" sangat penting dalam arsitektur... {
+    ~Mainframe tunggal.
+    =Microservices dan API, di mana banyak sistem saling bergantung satu sama lain.
+    ~Komputer tanpa koneksi jaringan.
+    ~Sistem operasi yang sudah mati.
+}
+
+// Soal 82
+::D6Q82:: Apa yang dimaksud dengan "Zero-Knowledge Team" dalam latihan simulasi serangan? {
+    ~Tim yang tidak tahu cara menggunakan komputer.
+    =Tim pertahanan (Blue Team) yang tidak diberi tahu tentang rencana serangan simulasi (Red Team).
+    ~Tim yang tidak dibayar.
+    ~Tim yang hanya terdiri dari robot.
+}
+
+// Soal 83
+::D6Q83:: "Security Training and Awareness" dievaluasi efektivitasnya melalui... {
+    ~Jumlah komputer yang dibeli.
+    =Penurunan jumlah insiden keamanan yang disebabkan oleh kesalahan manusia (seperti keberhasilan phishing).
+    ~Kecepatan internet di kantor.
+    ~Warna poster keamanan di dinding.
+}
+
+// Soal 84
+::D6Q84:: Manakah yang merupakan contoh "Administrative Security Assessment"? {
+    ~Penetration Testing.
+    =Review kebijakan, prosedur, dan pemeriksaan latar belakang (background checks).
+    ~Scanning port firewall.
+    ~Menguji sensor gerak.
+}
+
+// Soal 85
+::D6Q85:: Apa itu "CVSS" (Common Vulnerability Scoring System)? {
+    ~Sistem untuk menghitung gaji.
+    =Standar industri untuk mengukur tingkat keparahan (severity) dari kerentanan keamanan perangkat lunak.
+    ~Nama aplikasi antivirus.
+    ~Sistem operasi untuk router.
+}
+
+// Soal 86
+::D6Q86:: "Dynamic Analysis" pada malware dilakukan dengan cara... {
+    ~Membaca kode assembly tanpa menjalankan file.
+    =Menjalankan malware di lingkungan terisolasi (sandbox) untuk mengamati perilakunya.
+    ~Melihat ikon file malware.
+    ~Menghapus malware langsung dari disk.
+}
+
+// Soal 87
+::D6Q87:: Apa tujuan utama dari "Data Flow Coverage" dalam pengujian kode? {
+    ~Menghitung bandwidth data.
+    =Memastikan bahwa jalur pergerakan data dari input hingga output telah diuji secara memadai.
+    ~Mencegah data keluar ke internet.
+    ~Menghapus duplikasi data.
+}
+
+// Soal 88
+::D6Q88:: Manakah dari berikut ini yang merupakan laporan SOC yang paling tepat untuk diberikan kepada calon pelanggan yang ingin melihat detail keamanan operasional? {
+    ~SOC 1
+    =SOC 2 Type II
+    ~SOC 3
+    ~SOC 1 Type I
+}
+
+// Soal 89
+::D6Q89:: Apa itu "OVAL" (Open Vulnerability and Assessment Language)? {
+    ~Bahasa pemrograman baru untuk web.
+    =Standar terbuka untuk mempromosikan konten keamanan yang terbuka dan dapat dioperasikan secara otomatis.
+    ~Singkatan dari antivirus gratis.
+    ~Nama protokol enkripsi.
+}
+
+// Soal 90
+::D6Q90:: "Separation of Environments" berarti memisahkan antara... {
+    ~Lantai satu dan lantai dua.
+    =Lingkungan Pengembangan (Dev), Pengujian (Test), dan Produksi (Prod).
+    ~Kabel listrik dan kabel data.
+    ~Laptop pribadi dan laptop kantor.
+}
+
+// Soal 91
+::D6Q91:: Apa risiko melakukan "Vulnerability Scan" pada sistem medis atau industri yang sensitif? {
+    ~Hasil scan akan salah.
+    =Lalu lintas scan dapat menyebabkan sistem yang rapuh (legacy) mengalami crash atau malfungsi.
+    ~Data akan terhapus secara otomatis.
+    ~Scanner akan terkena virus.
+}
+
+// Soal 92
+::D6Q92:: "Threat Modeling" sebaiknya dilakukan pada fase mana dalam SDLC? {
+    ~Setelah aplikasi rilis.
+    =Fase desain atau tahap awal pengembangan.
+    ~Hanya saat terjadi insiden.
+    ~Saat menghapus aplikasi.
+}
+
+// Soal 93
+::D6Q93:: Manakah dari berikut ini yang merupakan contoh "Internal Monitoring"? {
+    ~Membaca berita di internet.
+    =Menganalisis log akses server internal dan aktivitas database.
+    ~Memasang CCTV di parkiran umum.
+    ~Melihat website kompetitor.
+}
+
+// Soal 94
+::D6Q94:: "Misuse Testing" berfokus pada... {
+    ~Cara menggunakan software dengan benar.
+    =Skenario di mana pengguna atau penyerang sengaja mencoba merusak atau menyalahgunakan fungsi sistem.
+    ~Menghitung jumlah user aktif.
+    ~Memperbaiki tampilan menu.
+}
+
+// Soal 95
+::D6Q95:: Apa yang dimaksud dengan "Audit Trail"? {
+    ~Jalan menuju ruang audit.
+    =Catatan kronologis aktivitas sistem yang memungkinkan rekonstruksi peristiwa di masa lalu.
+    ~Daftar pertanyaan untuk auditor.
+    ~Sertifikat hasil audit.
+}
+
+// Soal 96
+::D6Q96:: "Sampling" dalam audit digunakan ketika... {
+    ~Populasi data sangat kecil.
+    =Populasi data terlalu besar untuk diperiksa satu per satu secara manual.
+    ~Auditor tidak tahu cara membaca data.
+    ~Data sudah dihapus oleh admin.
+}
+
+// Soal 97
+::D6Q97:: Apa fungsi dari "Vulnerability Disclosure Policy" (VDP)? {
+    ~Menyembunyikan celah dari publik.
+    =Memberikan mekanisme bagi peneliti keamanan untuk melaporkan celah yang ditemukan secara aman dan legal.
+    ~Menjual celah ke dark web.
+    ~Memberikan hadiah uang tanpa syarat.
+}
+
+// Soal 98
+::D6Q98:: "Red Team" dalam latihan keamanan berperan sebagai... {
+    ~Pihak yang memperbaiki sistem.
+    =Pihak penyerang yang mensimulasikan musuh nyata untuk menguji pertahanan organisasi.
+    ~Pihak yang mengawasi jalannya tes.
+    ~Pihak yang membayar biaya pengujian.
+}
+
+// Soal 99
+::D6Q99:: Apa tujuan dari "Log Retention Policy"? {
+    ~Menghapus semua log secepat mungkin.
+    =Menentukan berapa lama data log harus disimpan untuk memenuhi kebutuhan hukum, regulasi, dan investigasi.
+    ~Mengganti nama file log setiap hari.
+    ~Menyimpan log di media sosial.
+}
+
+// Soal 100
+::D6Q100:: Langkah terakhir dalam "Incident Response Testing" adalah... {
+    ~Mematikan semua komputer.
+    =Fase "Lessons Learned" untuk mengidentifikasi area perbaikan berdasarkan hasil latihan.
+    ~Menyalahkan karyawan yang melakukan kesalahan.
+    ~Menghapus semua bukti pengujian.
+}

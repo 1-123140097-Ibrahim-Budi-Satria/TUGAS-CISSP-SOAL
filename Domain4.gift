@@ -1,0 +1,799 @@
+// Soal 1
+::D4Q1:: Model OSI terdiri dari berapa lapisan (layer)? {
+    ~4
+    ~5
+    =7
+    ~9
+}
+
+// Soal 2
+::D4Q2:: Protokol IP (Internet Protocol) bekerja pada lapisan OSI yang mana? {
+    ~Data Link (Layer 2)
+    =Network (Layer 3)
+    ~Transport (Layer 4)
+    ~Session (Layer 5)
+}
+
+// Soal 3
+::D4Q3:: Manakah dari protokol berikut yang bersifat "connection-oriented" dan menyediakan pengiriman data yang andal? {
+    ~UDP
+    =TCP
+    ~ICMP
+    ~ARP
+}
+
+// Soal 4
+::D4Q4:: Apa fungsi utama dari protokol ARP (Address Resolution Protocol)? {
+    ~Mengubah nama domain menjadi alamat IP
+    =Memetakan alamat IP menjadi alamat fisik (MAC address)
+    ~Mengirim email secara aman
+    ~Mengelola sesi antara dua aplikasi
+}
+
+// Soal 5
+::D4Q5:: Serangan "Smurf" memanfaatkan protokol apa untuk membanjiri target dengan lalu lintas ICMP? {
+    ~TCP
+    ~UDP
+    =ICMP
+    ~IGMP
+}
+
+// Soal 6
+::D4Q6:: Manakah dari berikut ini yang merupakan alamat MAC yang valid? {
+    ~192.168.1.1
+    =00:0A:95:9D:68:16
+    ~2001:db8::ff00:42:8329
+    ~http://www.google.com
+}
+
+// Soal 7
+::D4Q7:: Protokol mana yang digunakan untuk mentransfer file secara aman melalui SSH? {
+    ~FTP
+    ~TFTP
+    =SFTP
+    ~HTTP
+}
+
+// Soal 8
+::D4Q8:: Apa perbedaan utama antara IPv4 dan IPv6? {
+    ~IPv4 menggunakan alamat 64-bit, IPv6 menggunakan 128-bit
+    =IPv4 menggunakan alamat 32-bit, IPv6 menggunakan 128-bit
+    ~IPv4 lebih aman secara default daripada IPv6
+    ~IPv6 tidak mendukung protokol routing
+}
+
+// Soal 9
+::D4Q9:: Manakah dari berikut ini yang merupakan contoh dari "Three-Way Handshake" TCP yang benar? {
+    ~SYN, ACK, FIN
+    =SYN, SYN-ACK, ACK
+    ~SYN, SYN, ACK
+    ~FIN, ACK, FIN-ACK
+}
+
+// Soal 10
+::D4Q10:: Perangkat jaringan yang bekerja pada Layer 2 dan membuat tabel alamat MAC untuk meneruskan frame hanya ke port yang dituju disebut... {
+    ~Hub
+    ~Router
+    =Switch
+    ~Repeater
+}
+
+// Soal 11
+::D4Q11:: Apa risiko utama dari penggunaan protokol Telnet? {
+    ~Terlalu lambat
+    =Mengirim data, termasuk password, dalam bentuk teks biasa (cleartext)
+    ~Hanya bisa digunakan di lingkungan Linux
+    ~Membutuhkan sertifikat SSL yang mahal
+}
+
+// Soal 12
+::D4Q12:: Protokol DNS menggunakan port standar nomor berapa? {
+    ~22
+    ~25
+    =53
+    ~80
+}
+
+// Soal 13
+::D4Q13:: Apa yang dimaksud dengan "Air Gap" dalam keamanan jaringan? {
+    ~Menggunakan Wi-Fi dengan antena tinggi
+    =Isolasi fisik total sebuah jaringan dari jaringan luar atau internet
+    ~Menggunakan firewall berbasis cloud
+    ~Menggunakan kabel serat optik di bawah tanah
+}
+
+// Soal 14
+::D4Q14:: Manakah dari protokol berikut yang digunakan untuk sinkronisasi waktu antar perangkat di jaringan? {
+    ~SNMP
+    =NTP
+    ~SMTP
+    ~DHCP
+}
+
+// Soal 15
+::D4Q15:: Serangan "Man-in-the-Middle" (MitM) di jaringan lokal sering kali diawali dengan teknik... {
+    ~SQL Injection
+    =ARP Poisoning
+    ~Brute Force
+    ~Buffer Overflow
+}
+
+// Soal 16
+::D4Q16:: Apa fungsi dari protokol HTTPS dibandingkan dengan HTTP biasa? {
+    ~HTTPS lebih cepat
+    =HTTPS mengenkripsi komunikasi menggunakan SSL/TLS
+    ~HTTPS hanya untuk website perbankan
+    ~HTTPS tidak memerlukan alamat IP
+}
+
+// Soal 17
+::D4Q17:: Manakah dari standar Wi-Fi berikut yang paling aman saat ini? {
+    ~WEP
+    ~WPA
+    ~WPA2
+    =WPA3
+}
+
+// Soal 18
+::D4Q18:: Port nomor 443 digunakan secara standar oleh protokol... {
+    ~SSH
+    ~SMTP
+    =HTTPS
+    ~RDP
+}
+
+// Soal 19
+::D4Q19:: Apa kegunaan dari VLAN (Virtual Local Area Network)? {
+    ~Meningkatkan kecepatan fisik kabel
+    =Membagi satu switch fisik menjadi beberapa domain siaran (broadcast domain) secara logis
+    ~Menghubungkan dua benua melalui satelit
+    ~Menggantikan peran router sepenuhnya
+}
+
+// Soal 20
+::D4Q20:: Protokol mana yang digunakan oleh firewall "Stateful Inspection" untuk melacak status koneksi? {
+    ~Hanya Layer 1
+    ~Hanya Layer 2
+    =Layer 3 dan Layer 4 (dan terkadang Layer 7)
+    ~Hanya Layer 7
+}
+
+// Soal 21
+::D4Q21:: Apa itu "Pharming"? {
+    ~Mencuri data dari server pertanian
+    =Mengarahkan pengguna ke situs web palsu dengan memanipulasi entri DNS atau file host
+    ~Mengirim email spam massal
+    ~Menghancurkan perangkat keras server secara fisik
+}
+
+// Soal 22
+::D4Q22:: Manakah dari berikut ini yang merupakan jangkauan alamat IP privat kelas C? {
+    ~10.0.0.0 - 10.255.255.255
+    ~172.16.0.0 - 172.31.255.255
+    =192.168.0.0 - 192.168.255.255
+    ~224.0.0.0 - 239.255.255.255
+}
+
+// Soal 23
+::D4Q23:: Protokol SSH (Secure Shell) secara standar berjalan di port... {
+    ~21
+    =22
+    ~23
+    ~25
+}
+
+// Soal 24
+::D4Q24:: Apa fungsi dari "Firewall DMZ" (Demilitarized Zone)? {
+    ~Untuk mematikan semua koneksi internet
+    =Sebagai area antara jaringan internal yang aman dan jaringan luar yang tidak tepercaya untuk menempatkan server publik
+    ~Untuk menyimpan cadangan data
+    ~Untuk mengenkripsi lalu lintas Wi-Fi
+}
+
+// Soal 25
+::D4Q25:: Manakah dari berikut ini yang merupakan protokol "Distance Vector" dalam routing? {
+    ~OSPF
+    =RIP
+    ~BGP
+    ~IS-IS
+}
+
+// Soal 26
+::D4Q26:: Apa yang dimaksud dengan "Denial of Service" (DoS)? {
+    ~Mencuri password admin
+    =Upaya melumpuhkan layanan atau sistem agar tidak dapat diakses oleh pengguna yang sah
+    ~Mengubah tampilan halaman website
+    ~Menyadap percapan telepon VoIP
+}
+
+// Soal 27
+::D4Q27:: Protokol SNMP (Simple Network Management Protocol) digunakan untuk... {
+    ~Mengirim file besar
+    =Memantau dan mengelola perangkat jaringan
+    ~Browsing internet secara anonim
+    ~Mengenkripsi hard drive
+}
+
+// Soal 28
+::D4Q28:: Manakah dari lapisan OSI berikut yang bertanggung jawab untuk kompresi dan enkripsi data? {
+    ~Application (Layer 7)
+    =Presentation (Layer 6)
+    ~Session (Layer 5)
+    ~Transport (Layer 4)
+}
+
+// Soal 29
+::D4Q29:: Apa perbedaan antara "Hub" dan "Switch"? {
+    ~Hub lebih pintar dari Switch
+    =Hub mengirim data ke semua port (broadcast), Switch mengirim data ke port tujuan tertentu (unicast)
+    ~Switch bekerja pada Layer 3, Hub pada Layer 2
+    ~Tidak ada perbedaan fungsional
+}
+
+// Soal 30
+::D4Q30:: Protokol VPN mana yang bekerja pada Layer 2 dan dikembangkan oleh Microsoft serta Cisco? {
+    ~IPsec
+    =PPTP
+    ~L2TP
+    ~OpenVPN
+}
+
+// Soal 31
+::D4Q31:: Apa fungsi dari "Sequence Number" dalam segmen TCP? {
+    ~Untuk menentukan harga paket
+    =Untuk memastikan paket disusun kembali dalam urutan yang benar di sisi penerima
+    ~Untuk mengenkripsi isi paket
+    ~Untuk menentukan rute tercepat
+}
+
+// Soal 32
+::D4Q32:: Serangan "Fraggle" mirip dengan serangan Smurf, tetapi menggunakan protokol... {
+    ~TCP
+    =UDP
+    ~ICMP
+    ~ARP
+}
+
+// Soal 33
+::D4Q33:: Manakah dari berikut ini yang merupakan kelemahan utama standar enkripsi WEP pada Wi-Fi? {
+    ~Kuncinya terlalu panjang
+    =Penggunaan Initialization Vector (IV) yang terlalu pendek dan statis sehingga mudah ditebak
+    ~Membutuhkan server RADIUS
+    ~Hanya bisa digunakan oleh perangkat Apple
+}
+
+// Soal 34
+::D4Q34:: Apa fungsi dari "Default Gateway"? {
+    ~Halaman login Wi-Fi
+    =Alamat router yang digunakan perangkat untuk mengirim data ke luar jaringan lokal
+    ~Alamat server DNS perusahaan
+    ~Alamat fisik kartu jaringan
+}
+
+// Soal 35
+::D4Q35:: "Multiplexing" dalam telekomunikasi adalah... {
+    ~Menghapus data yang berulang
+    =Menggabungkan beberapa sinyal data menjadi satu saluran transmisi tunggal
+    ~Mengirim data ke banyak orang sekaligus
+    ~Menggunakan dua firewall secara bersamaan
+}
+
+// Soal 36
+::D4Q36:: Protokol mana yang digunakan untuk mengalokasikan alamat IP secara otomatis ke perangkat di jaringan? {
+    ~DNS
+    =DHCP
+    ~LDAP
+    ~ICMP
+}
+
+// Soal 37
+::D4Q37:: "Bluejacking" adalah serangan pada Bluetooth yang melibatkan... {
+    ~Mencuri semua kontak di HP
+    =Mengirim pesan yang tidak diinginkan (spam) ke perangkat Bluetooth lain
+    ~Menyadap pembicaraan telepon
+    ~Mematikan baterai HP secara paksa
+}
+
+// Soal 38
+::D4Q38:: Manakah dari berikut ini yang merupakan contoh media transmisi "Guided"? {
+    ~Satelit
+    =Kabel Twisted Pair (UTP)
+    ~Gelombang Mikro (Microwave)
+    ~Inframerah
+}
+
+// Soal 39
+::D4Q39:: Apa itu "Network Address Translation" (NAT)? {
+    ~Mengubah alamat MAC menjadi alamat IP
+    =Memungkinkan banyak perangkat di jaringan lokal menggunakan satu alamat IP publik untuk akses internet
+    ~Mengenali nama komputer di jaringan
+    ~Memblokir situs web berbahaya
+}
+
+// Soal 40
+::D4Q40:: Lapisan OSI yang menangani pengalamatan fisik dan deteksi kesalahan pada media adalah... {
+    ~Physical (Layer 1)
+    =Data Link (Layer 2)
+    ~Network (Layer 3)
+    ~Transport (Layer 4)
+}
+
+// Soal 41
+::D4Q41:: Protokol IPsec dalam mode "Transport" mengenkripsi bagian mana dari paket? {
+    =Hanya payload (data), bukan IP header
+    ~Seluruh paket termasuk IP header
+    ~Hanya alamat tujuan
+    ~Hanya alamat asal
+}
+
+// Soal 42
+::D4Q42:: Serangan "DNS Cache Poisoning" bertujuan untuk... {
+    ~Mematikan server DNS
+    =Memasukkan entri palsu ke dalam cache server DNS untuk mengalihkan lalu lintas
+    ~Mencuri database nama domain
+    ~Mempercepat akses ke internet
+}
+
+// Soal 43
+::D4Q43:: Apa perbedaan utama antara IPv4 Unicast dan Multicast? {
+    ~Unicast dikirim ke semua orang, Multicast ke satu orang
+    =Unicast dikirim ke satu tujuan spesifik, Multicast dikirim ke sekelompok tujuan tertentu
+    ~Multicast hanya untuk alamat IP kelas A
+    ~Unicast tidak memerlukan router
+}
+
+// Soal 44
+::D4Q44:: "Content Delivery Network" (CDN) membantu keamanan dengan cara... {
+    ~Mengenkripsi email pengguna
+    =Mendistribusikan konten di banyak server global untuk mengurangi beban server utama dan memitigasi serangan DDoS
+    ~Menghapus virus di komputer klien
+    ~Menyimpan password di cloud
+}
+
+// Soal 45
+::D4Q45:: Protokol mana yang paling sering digunakan untuk komunikasi VoIP? {
+    ~HTTP
+    =SIP (Session Initiation Protocol)
+    ~BGP
+    ~POP3
+}
+
+// Soal 46
+::D4Q46:: Apa fungsi dari "Switch Port Security"? {
+    ~Meningkatkan kecepatan port
+    =Membatasi jumlah alamat MAC yang boleh terhubung ke sebuah port switch
+    ~Mengaktifkan Wi-Fi pada switch
+    ~Menghapus virus pada kabel LAN
+}
+
+// Soal 47
+::D4Q47:: "Honeytoken" dalam keamanan jaringan adalah... {
+    ~Mata uang digital rahasia
+    =Data palsu yang ditempatkan di jaringan untuk mendeteksi akses tidak sah (seperti akun user palsu di database)
+    ~Alat untuk mempercepat login
+    ~Kabel jaringan berwarna emas
+}
+
+// Soal 48
+::D4Q48:: Serangan "SYN Flood" menargetkan kelemahan pada... {
+    ~Protokol UDP
+    =Proses Three-Way Handshake pada TCP
+    ~Sistem operasi Windows saja
+    ~Kecepatan fiber optik
+}
+
+// Soal 49
+::D4Q49:: Teknologi "SD-WAN" (Software-Defined Wide Area Network) memungkinkan... {
+    ~Koneksi internet tanpa kabel sama sekali
+    =Pengelolaan jaringan luas (WAN) secara terpusat dan cerdas melalui perangkat lunak
+    ~Kecepatan download tak terbatas
+    ~Penggunaan satu alamat IP untuk seluruh dunia
+}
+
+// Soal 50
+::D4Q50:: Apa itu "Egress Filtering"? {
+    ~Memblokir lalu lintas yang masuk ke jaringan
+    =Memeriksa dan membatasi lalu lintas yang keluar dari jaringan internal menuju internet
+    ~Membersihkan email dari lampiran berbahaya
+    ~Menghapus log yang sudah tua
+}
+
+// Soal 51
+::D4Q51:: Protokol mana yang digunakan oleh utilitas "traceroute" untuk memetakan jalur paket di jaringan? {
+    ~TCP
+    ~SNMP
+    =ICMP (atau UDP pada beberapa sistem)
+    ~SSH
+}
+
+// Soal 52
+::D4Q52:: Apa perbedaan antara "In-band" dan "Out-of-band" management? {
+    ~In-band lebih aman daripada Out-of-band.
+    =In-band menggunakan jaringan produksi yang sama, Out-of-band menggunakan jalur komunikasi terdedikasi yang terpisah.
+    ~In-band hanya untuk perangkat Cisco.
+    ~Out-of-band hanya bisa dilakukan secara fisik di depan perangkat.
+}
+
+// Soal 53
+::D4Q53:: Manakah dari berikut ini yang merupakan serangan pada lapisan Data Link (Layer 2)? {
+    ~IP Spoofing
+    =MAC Flooding
+    ~Buffer Overflow
+    ~SQL Injection
+}
+
+// Soal 54
+::D4Q54:: Apa fungsi utama dari protokol TLS (Transport Layer Security)? {
+    ~Menentukan rute tercepat paket.
+    =Menyediakan privasi dan integritas data antara dua aplikasi yang berkomunikasi.
+    ~Memberikan alamat IP otomatis.
+    ~Mengompresi gambar di website.
+}
+
+// Soal 55
+::D4Q55:: "Screened Subnet" adalah arsitektur firewall yang menggunakan... {
+    ~Hanya satu router.
+    =Dua router penyaring dan satu bastion host untuk membuat DMZ.
+    ~Hanya perangkat lunak antivirus.
+    ~Koneksi VPN tanpa enkripsi.
+}
+
+// Soal 56
+::D4Q56:: Manakah dari berikut ini yang merupakan protokol routing "Link-State"? {
+    ~RIP
+    ~BGP
+    =OSPF
+    ~EGP
+}
+
+// Soal 57
+::D4Q57:: Apa itu "Microsegmentation"? {
+    ~Membagi hard drive menjadi partisi kecil.
+    =Membagi jaringan menjadi segmen-segmen sangat kecil hingga level beban kerja individual untuk meningkatkan keamanan.
+    ~Menggunakan kabel jaringan yang sangat pendek.
+    ~Membatasi jumlah karakter dalam email.
+}
+
+// Soal 58
+::D4Q58:: Protokol SSH beroperasi secara standar pada port... {
+    ~21
+    =22
+    ~23
+    ~25
+}
+
+// Soal 59
+::D4Q59:: Apa risiko utama dari serangan "Wardriving"? {
+    ~Pencurian mobil perusahaan.
+    =Penemuan dan eksploitasi jaringan nirkabel (Wi-Fi) yang tidak aman dari kendaraan yang bergerak.
+    ~Kerusakan pada kabel bawah laut.
+    ~Serangan virus melalui USB.
+}
+
+// Soal 60
+::D4Q60:: Manakah dari berikut ini yang merupakan standar untuk kontrol akses jaringan berbasis port? {
+    ~IEEE 802.11
+    =IEEE 802.1X
+    ~IEEE 802.3
+    ~IEEE 802.15
+}
+
+// Soal 61
+::D4Q61:: Apa fungsi dari "Split Tunneling" dalam VPN? {
+    ~Membagi koneksi internet menjadi dua jalur yang lebih cepat.
+    =Memungkinkan pengguna mengakses internet publik dan VPN kantor secara bersamaan melalui jalur yang berbeda.
+    ~Memutuskan koneksi VPN secara otomatis.
+    ~Mengenkripsi data dua kali.
+}
+
+// Soal 62
+::D4Q62:: Protokol mana yang digunakan untuk resolusi nama host menjadi alamat IP di internet? {
+    ~DHCP
+    ~ARP
+    =DNS
+    ~RIP
+}
+
+// Soal 63
+::D4Q63:: Serangan "Session Hijacking" terjadi ketika penyerang... {
+    ~Menebak password pengguna.
+    =Mengambil alih sesi komunikasi yang sudah terotentikasi antara klien dan server.
+    ~Mematikan server secara paksa.
+    ~Mengubah tampilan website.
+}
+
+// Soal 64
+::D4Q64:: Apa perbedaan utama antara IPv4 dan IPv6 dalam hal keamanan? {
+    ~IPv4 tidak bisa dienkripsi.
+    =IPsec dirancang sebagai bagian integral (built-in) dari IPv6, sedangkan pada IPv4 merupakan tambahan.
+    ~IPv6 menggunakan enkripsi asimetris secara default.
+    ~IPv4 lebih tahan terhadap serangan DDoS.
+}
+
+// Soal 65
+::D4Q65:: "Bastion Host" adalah komputer di jaringan yang... {
+    ~Digunakan untuk bermain game.
+    =Didesain khusus untuk menahan serangan dan biasanya merupakan satu-satunya titik akses dari internet ke DMZ.
+    ~Menyimpan cadangan data seluruh perusahaan.
+    ~Hanya memiliki satu port USB.
+}
+
+// Soal 66
+::D4Q66:: Manakah yang merupakan contoh dari "Packet Switching"? {
+    ~Jaringan telepon tradisional (PSTN).
+    =Internet (TCP/IP).
+    ~Koneksi point-to-point kabel serial.
+    ~Sistem interkom gedung.
+}
+
+// Soal 67
+::D4Q67:: Apa kegunaan utama dari protokol Kerberos? {
+    ~Enkripsi seluruh hard drive.
+    =Layanan otentikasi terpusat menggunakan tiket (tickets) untuk Single Sign-On (SSO).
+    ~Mengelola database karyawan.
+    ~Memblokir lalu lintas spam.
+}
+
+// Soal 68
+::D4Q68:: Serangan "Reflection Attack" pada DDoS biasanya memanfaatkan protokol... {
+    ~TCP
+    =UDP (seperti DNS atau NTP)
+    ~SSH
+    ~HTTPS
+}
+
+// Soal 69
+::D4Q69:: Lapisan OSI yang bertanggung jawab untuk dialog antara aplikasi dan manajemen sesi adalah... {
+    ~Transport
+    =Session
+    ~Presentation
+    ~Application
+}
+
+// Soal 70
+::D4Q70:: Apa itu "Software-Defined Networking" (SDN)? {
+    ~Jaringan yang hanya menggunakan laptop.
+    =Arsitektur yang memisahkan bidang kontrol (control plane) dari bidang data (data plane) untuk manajemen pusat.
+    ~Sistem operasi khusus untuk switch.
+    ~Metode untuk mengunduh kabel jaringan.
+}
+
+// Soal 71
+::D4Q71:: Standar enkripsi nirkabel WPA2 menggunakan algoritma... {
+    ~DES
+    ~RC4
+    =AES (dengan protokol CCMP)
+    ~3DES
+}
+
+// Soal 72
+::D4Q72:: Apa fungsi dari protokol BGP (Border Gateway Protocol)? {
+    ~Menentukan rute tercepat di dalam kantor.
+    =Protokol routing eksterior yang digunakan untuk pertukaran informasi routing antar ISP di internet.
+    ~Menerjemahkan alamat IP lokal ke publik.
+    ~Mengatur waktu di server.
+}
+
+// Soal 73
+::D4Q73:: "Converged Protocols" seperti FCoE (Fibre Channel over Ethernet) bertujuan untuk... {
+    ~Meningkatkan konsumsi daya.
+    =Menjalankan lalu lintas penyimpanan (Storage) dan data normal di atas infrastruktur Ethernet yang sama.
+    ~Menghilangkan kebutuhan akan kabel serat optik.
+    ~Mencegah serangan virus di server.
+}
+
+// Soal 74
+::D4Q74:: Serangan "Bluesnarfing" berbeda dengan Bluejacking karena... {
+    ~Bluesnarfing hanya mengirim pesan iklan.
+    =Bluesnarfing melibatkan pengambilan data secara ilegal (seperti kontak atau SMS) dari perangkat Bluetooth.
+    ~Bluejacking lebih berbahaya daripada Bluesnarfing.
+    ~Tidak ada perbedaan antara keduanya.
+}
+
+// Soal 75
+::D4Q75:: Apa fungsi dari "Load Balancer"? {
+    ~Menambah berat server.
+    =Mendistribusikan lalu lintas jaringan ke beberapa server untuk mengoptimalkan sumber daya dan ketersediaan.
+    ~Mengenkripsi data di hard drive.
+    ~Menghapus email spam.
+}
+
+// Soal 76
+::D4Q76:: Manakah dari berikut ini yang merupakan alamat IP Multicast? {
+    ~127.0.0.1
+    ~192.168.1.1
+    =224.0.0.1
+    ~255.255.255.255
+}
+
+// Soal 77
+::D4Q77:: "Extensible Authentication Protocol" (EAP) paling sering digunakan dalam lingkungan... {
+    ~Server database.
+    =Keamanan jaringan nirkabel (Wi-Fi) perusahaan.
+    ~Sistem pemadam kebakaran.
+    ~Manajemen printer.
+}
+
+// Soal 78
+::D4Q78:: Apa itu "Network Access Control" (NAC)? {
+    ~Sistem untuk mematikan komputer dari jarak jauh.
+    =Solusi yang memeriksa kesehatan dan identitas perangkat sebelum diizinkan terhubung ke jaringan.
+    ~Daftar alamat web yang boleh diakses karyawan.
+    ~Alat untuk menghitung jumlah kabel di rak.
+}
+
+// Soal 79
+::D4Q79:: Protokol IMAP lebih disukai daripada POP3 karena... {
+    ~IMAP lebih tua.
+    =IMAP memungkinkan sinkronisasi email di beberapa perangkat dan email tetap tersimpan di server.
+    ~POP3 membutuhkan bandwidth yang lebih besar.
+    ~IMAP tidak menggunakan password.
+}
+
+// Soal 80
+::D4Q80:: Serangan "Amplification Attack" bekerja dengan cara... {
+    ~Meningkatkan kecepatan prosesor target.
+    =Mengirim permintaan kecil yang menghasilkan respon sangat besar ke alamat IP target.
+    ~Menghapus data di server secara perlahan.
+    ~Mencuri kunci enkripsi melalui suara kipas server.
+}
+
+// Soal 81
+::D4Q81:: "Firewall Application-Level Gateway" (Proxy) bekerja pada lapisan OSI nomor... {
+    ~3
+    ~4
+    ~5
+    =7
+}
+
+// Soal 82
+::D4Q82:: Apa yang dimaksud dengan "Encapsulation" dalam model OSI? {
+    ~Menyembunyikan kabel di dalam pipa.
+    =Proses menambahkan informasi header (dan trailer) ke data saat berpindah dari lapisan atas ke lapisan bawah.
+    ~Menghapus data yang tidak penting.
+    ~Menggabungkan dua server menjadi satu.
+}
+
+// Soal 83
+::D4Q83:: Manakah yang merupakan contoh media transmisi "Unguided"? {
+    ~Kabel Serat Optik
+    =Sinyal Satelit
+    ~Kabel Coaxial
+    ~Kabel UTP Cat 6
+}
+
+// Soal 84
+::D4Q84:: Apa fungsi dari "Intrusion Prevention System" (IPS) dibandingkan IDS? {
+    ~IPS hanya memantau lalu lintas.
+    =IPS dapat mendeteksi sekaligus mengambil tindakan otomatis untuk menghentikan serangan.
+    ~IDS lebih mahal daripada IPS.
+    ~IPS tidak memerlukan pembaruan tanda tangan (signature).
+}
+
+// Soal 85
+::D4Q85:: Serangan "ARP Poisoning" dapat dimitigasi dengan menggunakan... {
+    ~Antivirus yang kuat.
+    =Dynamic ARP Inspection (DAI) pada switch.
+    ~Mengganti kabel jaringan.
+    ~Menambah kapasitas RAM server.
+}
+
+// Soal 86
+::D4Q86:: Apa itu "Virtual Private Network" (VPN)? {
+    ~Jaringan fisik yang hanya untuk satu orang.
+    =Saluran komunikasi terenkripsi (tunnel) yang dibangun di atas infrastruktur jaringan publik.
+    ~Situs web yang menyediakan proxy gratis.
+    ~Koneksi internet tanpa menggunakan router.
+}
+
+// Soal 87
+::D4Q87:: Protokol mana yang digunakan oleh web browser untuk mengambil konten dari web server secara standar? {
+    ~FTP
+    ~SNMP
+    =HTTP/HTTPS
+    ~SMTP
+}
+
+// Soal 88
+::D4Q88:: Apa tujuan utama dari "Network Segmentation"? {
+    ~Mempermudah pengaturan meja kantor.
+    =Membatasi ruang gerak penyerang (lateral movement) dan mengurangi dampak jika terjadi pelanggaran.
+    ~Meningkatkan jumlah alamat IP yang tersedia.
+    ~Mengurangi penggunaan listrik di ruang server.
+}
+
+// Soal 89
+::D4Q89:: "Multiplexing" menggunakan pembagian waktu disebut... {
+    ~FDM
+    =TDM
+    ~WDM
+    ~CDM
+}
+
+// Soal 90
+::D4Q90:: Manakah dari berikut ini yang merupakan ancaman bagi infrastruktur "Software-Defined" (SDN)? {
+    ~Kurangnya kabel fisik.
+    =Kompromi pada pengontrol pusat (Centralized Controller) yang dapat melumpuhkan seluruh jaringan.
+    ~Terlalu banyak admin jaringan.
+    ~Tidak adanya dukungan untuk IPv6.
+}
+
+// Soal 91
+::D4Q91:: Serangan "Man-in-the-Middle" (MitM) paling sulit dilakukan jika komunikasi menggunakan... {
+    ~Alamat IP statis.
+    =Enkripsi ujung-ke-ujung (End-to-End Encryption) dengan verifikasi kunci.
+    ~Kabel serat optik.
+    ~Firewall generasi terbaru.
+}
+
+// Soal 92
+::D4Q92:: Apa fungsi dari "Forward Proxy"? {
+    ~Melindungi server dari serangan luar.
+    =Bertindak atas nama klien untuk mengakses sumber daya di internet.
+    ~Menyimpan database perusahaan.
+    ~Mengatur kecepatan download secara otomatis.
+}
+
+// Soal 93
+::D4Q93:: "Li-Fi" adalah teknologi transmisi data yang menggunakan... {
+    ~Gelombang radio.
+    =Cahaya tampak (Visible Light Communication).
+    ~Suara ultrasonik.
+    ~Panas tubuh manusia.
+}
+
+// Soal 94
+::D4Q94:: Manakah dari berikut ini yang merupakan contoh protokol Layer 4 (Transport)? {
+    ~IP dan ICMP
+    =TCP dan UDP
+    ~HTTP dan FTP
+    ~Ethernet dan Wi-Fi
+}
+
+// Soal 95
+::D4Q95:: Apa risiko utama dari "Default Passwords" pada router dan switch? {
+    ~Perangkat akan cepat panas.
+    =Mudah ditebak oleh penyerang melalui pencarian otomatis atau daftar publik.
+    ~Kecepatan internet akan menurun 50%.
+    ~Garansi perangkat akan hangus.
+}
+
+// Soal 96
+::D4Q96:: "VLAN Hopping" adalah serangan di mana penyerang... {
+    ~Mencuri switch fisik.
+    =Berusaha mengirim paket ke VLAN yang seharusnya tidak dapat mereka akses.
+    ~Mengubah nama jaringan Wi-Fi.
+    ~Menghapus log di router.
+}
+
+// Soal 97
+::D4Q97:: Protokol mana yang sering digunakan untuk manajemen jarak jauh perangkat Unix/Linux secara aman? {
+    ~Telnet
+    ~RDP
+    =SSH
+    ~VNC
+}
+
+// Soal 98
+::D4Q98:: "Content Filtering" pada firewall biasanya digunakan untuk... {
+    ~Memeriksa kecepatan internet.
+    =Membatasi akses ke situs web berdasarkan kategori atau konten (seperti judi atau porno).
+    ~Menghitung jumlah klik mouse.
+    ~Mengubah resolusi monitor pengguna.
+}
+
+// Soal 99
+::D4Q99:: Apa itu "Anycast" routing? {
+    ~Mengirim data ke semua orang di dunia.
+    =Mengirim data ke tujuan terdekat di antara sekelompok server yang memiliki alamat yang sama.
+    ~Mengirim data secara acak.
+    ~Mengirim data hanya ke server di Amerika.
+}
+
+// Soal 100
+::D4Q100:: Langkah pertama yang paling krusial dalam mengamankan jaringan nirkabel adalah... {
+    ~Mengubah warna router.
+    =Mengganti kredensial administratif default dan menggunakan enkripsi yang kuat (WPA3).
+    ~Menonaktifkan lampu LED pada router.
+    ~Membeli antena yang paling pendek.
+}
